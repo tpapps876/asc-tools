@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Load Takedown</title>
+<meta name="author" content="TPS Structures Ltd (Software tools division)">
+<meta name="copyright" content="© 2026 TPS Structures Ltd (Software tools division). All rights reserved. Licensed for use by Ascenditur Ltd; ownership remains with TPS Structures Ltd.">
+<!-- Load Takedown v1.0. © 2026 TPS Structures Ltd (Software tools division). All rights reserved. Licensed for use by Ascenditur Ltd; ownership remains with TPS Structures Ltd. -->
+<style>/*CSS*/</style>
+</head>
+<body>
+<header class="topbar no-print">
+  <div class="brand"><span class="logo">A</span><div><b>Load Takedown</b><small id="projName">Untitled project</small></div></div>
+  <nav id="tabs">
+    <span class="navgrp">Input</span>
+    <button data-tab="project"><i>1</i>Project</button>
+    <button data-tab="levels"><i>2</i>Levels</button>
+    <button data-tab="members"><i>3</i>Members</button>
+    <button data-tab="keyplan"><i>4</i>Keyplan</button>
+    <button data-tab="loads"><i>5</i>Loads</button>
+    <span class="navgrp">Output</span>
+    <button data-tab="takedown">Takedown</button>
+    <button data-tab="results">Summary</button>
+    <button data-tab="report">Report</button>
+    <button data-tab="revisions">Revisions</button>
+  </nav>
+  <div class="searchbox"><input id="search" type="search" placeholder="Find member: C12, B/3, wall" autocomplete="off"><span id="searchCount"></span></div>
+  <div class="actions">
+    <div class="menu"><button id="btnFile">File ▾</button>
+      <div class="menu-list" id="fileMenu" hidden>
+        <button id="btnNew">New project</button>
+        <button id="btnOpen">Open project (.ltd.json)…</button>
+        <button id="btnSave">Save project <span class="kbd">Ctrl+S</span></button>
+        <button id="btnFolder">Set project folder (job's LTD folder)…</button>
+        <hr>
+        <button id="btnLegacy">Import spreadsheet (new or old LTD sheet)…</button>
+        <button id="btnImpReact">Import reactions (RAM / Tekla / CSV)…</button>
+        <hr>
+        <button id="btnExcel">Export spreadsheet (.xlsx)</button>
+        <button id="btnPrint2">Print / save PDF report</button>
+      </div></div>
+    <button id="btnExcel2" title="Export the Load Takedown spreadsheet">Excel</button>
+    <button id="btnPrint" class="primary" title="Print or save the calc as PDF">PDF</button>
+  </div>
+</header>
+<div id="statusbar" class="no-print"></div>
+<main id="main" class="no-print"></main>
+<div id="report" class="print-only"></div>
+<div id="modal" class="modal no-print" hidden><div class="modal-box"><button class="modal-x" data-act="closeModal">&times;</button><div id="modalBody"></div></div></div>
+<input type="file" id="fileOpen" accept=".json,.ltd" hidden>
+<input type="file" id="fileLegacy" accept=".xlsx,.xlsm" hidden>
+<input type="file" id="fileDxf" accept=".dxf" hidden>
+<input type="file" id="fileImg" accept="image/*,.pdf" hidden>
+<input type="file" id="fileCsv" accept=".csv,.txt,.tsv,.prn,.rpt,.xlsx,.xlsm" hidden>
+<script>/*LIBS*/</script>
+<script>/*APP*/</script>
+</body>
+</html>

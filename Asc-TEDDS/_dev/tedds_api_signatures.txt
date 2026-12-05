@@ -1,0 +1,2031 @@
+﻿## Tedds.TeddsCalcIA.dll  (Tedds.TeddsCalcIA, Version=27.0.1.19, Culture=neutral, PublicKeyToken=null)
+### enum Tekla.Structural.InteropAssemblies.TeddsCalc.CalcErrorType  
+    ErrorSystem=0, ErrorExpression=1, ErrorVariables=2, ErrorUnits=3, ErrorFilter=4
+### enum Tekla.Structural.InteropAssemblies.TeddsCalc.CalcProgressEvent  
+    ProgressReset=0, ProgressSetPos=1, ProgressSetText=2, ProgressDisable=3, ProgressEnable=4, ProgressGetStatus=5, ProgressAddOutput=6, ProgressClearOutput=7, ProgressFinished=8, ProgressSetDestroyOnFinish=9, ProgressSetHideOnFinish=10, ProgressShow=11, ProgressHide=12
+### enum Tekla.Structural.InteropAssemblies.TeddsCalc.CalcStatus  
+    NotInitialized=0, Ok=1, Interrupted=2, Aborted=-1
+### interface Tekla.Structural.InteropAssemblies.TeddsCalc.Calculator GUID=A43BFA70-9E47-464F-91D0-38BE504BB3B7 CoClass=Tekla.Structural.InteropAssemblies.TeddsCalc.CalculatorClass
+### class Tekla.Structural.InteropAssemblies.TeddsCalc.CalculatorClass GUID=17FD44A6-7A17-43DC-BDAB-2D2B253A0DA4 
+    Void add_Calculated(ICalculatorExEvents_CalculatedEventHandler )
+    Void add_CalculatingError(ICalculatorExEvents_CalculatingErrorEventHandler )
+    Void add_CalculatingProgress(ICalculatorExEvents_CalculatingProgressEventHandler )
+    Void add_UndefinedVariable(ICalculatorExEvents_UndefinedVariableEventHandler )
+    Void add_UndefinedVariable2(ICalculatorExEvents_UndefinedVariable2EventHandler )
+    Void Attach(Int32 process, Object pLicenseService)
+    Boolean Calculate(Object wordApplication, String itemRtf, String variables, String sectionName, Int32 sectionId, Int32 width, Int32 height)
+    prop Boolean CalculatedEvents {get;set}
+    Boolean CalculateRtf(String templateRtf, String itemRtf, String variables, Int32 width, Int32 height, String sectionName, Int32 sectionId)
+    prop Boolean CalculatingErrorEvents {get;set}
+    prop Boolean CalculatingProgressEvents {get;set}
+    Void CloseProgressLog()
+    Boolean ConfirmLocaleChange(UInt32 teddsLocale, UInt32 documentLocale, out UInt32& changeLocale)
+    Void CopyOutputToClipboard([opt] OutputFormat format)
+    Void EndCalculating()
+    Void FinishProgress()
+    prop IFunctions Functions {get}
+    String GetOutput([opt] OutputFormat format)
+    String GetVariables([opt] VariableFormat format)
+    String GetVariables2([opt] VariableFormat format, [opt] Boolean includeTemporaryVariables)
+    String GetVariables3([opt] VariableFormat format, [opt] Boolean includeTemporaryVariables, [opt] Boolean includeModifiedAttribute)
+    prop CalcStatus ICalculatorEx_Status {get}
+    prop Int32 ICalculatorEx_WindowHandle {get}
+    Void Initialize([opt] String inputRtf, [opt] String variables, [opt] String sectionName, [opt] Int32 sectionId, [opt] Int32 pageWidth, [opt] Int32 pageHeight)
+    Void InitializeCalc(String calcFileName, String calcItemName, [opt] String variables, [opt] String sectionName, [opt] Int32 sectionId, [opt] Int32 pageWidth, [opt] Int32 pageHeight)
+    Void InitializeCalculator([opt] String variables, [opt] String sectionName, [opt] Int32 sectionId, [opt] Int32 pageWidth, [opt] Int32 pageHeight)
+    Void InitializeProgressWindow(String statusText)
+    prop Boolean IsProgressLogEnabled {get;set}
+    prop Boolean IsProgressLogVisible {get}
+    Int32 MessageBoxError(String error)
+    Int32 MessageBoxQuestion(String message)
+    prop Int32 ProgressLogWindowHandle {get}
+    Void remove_Calculated(ICalculatorExEvents_CalculatedEventHandler )
+    Void remove_CalculatingError(ICalculatorExEvents_CalculatingErrorEventHandler )
+    Void remove_CalculatingProgress(ICalculatorExEvents_CalculatingProgressEventHandler )
+    Void remove_UndefinedVariable(ICalculatorExEvents_UndefinedVariableEventHandler )
+    Void remove_UndefinedVariable2(ICalculatorExEvents_UndefinedVariable2EventHandler )
+    Void SetForegroundWindow(Int32 WindowHandle)
+    Void SetOwnerWindow(Int32 ownerWindowHandle)
+    Void SetProgressText(String text)
+    Void SetVariables(String variables, [opt] VariableFormat format)
+    Void ShowProgressLog(Boolean visible)
+    Boolean StartCalculating(String itemRtf, [opt] String variables, [opt] String sectionName, [opt] Int32 sectionId, [opt] Int32 pageWidth, [opt] Int32 pageHeight)
+    prop CalcStatus Status {get}
+    prop Boolean UndefinedVariableEvents {get;set}
+    prop Int32 VersionLibraryMajor {get}
+    prop Int32 VersionLibraryMinor {get}
+    prop Int32 VersionMajor {get}
+    prop Int32 VersionMinor {get}
+    prop Int32 WindowHandle {get}
+### enum Tekla.Structural.InteropAssemblies.TeddsCalc.CalcValueFormat  
+    Fixed=0, Scientific=1, General=2, Engineering=3, InputOutput=4, UserInput=5
+### enum Tekla.Structural.InteropAssemblies.TeddsCalc.CalcValueType  
+    Number=1, String=2, Expression=3
+### interface Tekla.Structural.InteropAssemblies.TeddsCalc.ICalculator GUID=A43BFA70-9E47-464F-91D0-38BE504BB3B7 
+    prop Boolean CalculatedEvents {get;set}
+    prop Boolean CalculatingErrorEvents {get;set}
+    prop Boolean CalculatingProgressEvents {get;set}
+    Void CopyOutputToClipboard([opt] OutputFormat format)
+    Void EndCalculating()
+    prop IFunctions Functions {get}
+    String GetOutput([opt] OutputFormat format)
+    String GetVariables([opt] VariableFormat format)
+    String GetVariables2([opt] VariableFormat format, [opt] Boolean includeTemporaryVariables)
+    String GetVariables3([opt] VariableFormat format, [opt] Boolean includeTemporaryVariables, [opt] Boolean includeModifiedAttribute)
+    Void Initialize([opt] String inputRtf, [opt] String variables, [opt] String sectionName, [opt] Int32 sectionId, [opt] Int32 pageWidth, [opt] Int32 pageHeight)
+    Void InitializeCalc(String calcFileName, String calcItemName, [opt] String variables, [opt] String sectionName, [opt] Int32 sectionId, [opt] Int32 pageWidth, [opt] Int32 pageHeight)
+    Void InitializeCalculator([opt] String variables, [opt] String sectionName, [opt] Int32 sectionId, [opt] Int32 pageWidth, [opt] Int32 pageHeight)
+    Void SetForegroundWindow(Int32 WindowHandle)
+    Void SetOwnerWindow(Int32 ownerWindowHandle)
+    Void SetVariables(String variables, [opt] VariableFormat format)
+    Boolean StartCalculating(String itemRtf, [opt] String variables, [opt] String sectionName, [opt] Int32 sectionId, [opt] Int32 pageWidth, [opt] Int32 pageHeight)
+    prop CalcStatus Status {get}
+    prop Boolean UndefinedVariableEvents {get;set}
+    prop Int32 VersionLibraryMajor {get}
+    prop Int32 VersionLibraryMinor {get}
+    prop Int32 VersionMajor {get}
+    prop Int32 VersionMinor {get}
+    prop Int32 WindowHandle {get}
+### interface Tekla.Structural.InteropAssemblies.TeddsCalc.ICalculatorEx GUID=60DE2654-AF34-45EA-932F-9DCBDD5AA6F1 
+    Void Attach(Int32 process, Object pLicenseService)
+    Boolean Calculate(Object wordApplication, String itemRtf, String variables, String sectionName, Int32 sectionId, Int32 width, Int32 height)
+    Boolean CalculateRtf(String templateRtf, String itemRtf, String variables, Int32 width, Int32 height, String sectionName, Int32 sectionId)
+    Void CloseProgressLog()
+    Boolean ConfirmLocaleChange(UInt32 teddsLocale, UInt32 documentLocale, out UInt32& changeLocale)
+    Void FinishProgress()
+    Void InitializeProgressWindow(String statusText)
+    prop Boolean IsProgressLogEnabled {get;set}
+    prop Boolean IsProgressLogVisible {get}
+    Int32 MessageBoxError(String error)
+    Int32 MessageBoxQuestion(String message)
+    prop Int32 ProgressLogWindowHandle {get}
+    Void SetProgressText(String text)
+    Void ShowProgressLog(Boolean visible)
+    prop CalcStatus Status {get}
+    prop Int32 WindowHandle {get}
+### interface Tekla.Structural.InteropAssemblies.TeddsCalc.ICalculatorExEvents GUID=B4B78AC5-96AE-477B-9CB2-EDAA4C8CA224 
+    Void Calculated(Expresso expresso, ExprRTFFilter dataFilter, ExprOutputs outputs, String variableXml)
+    Void CalculatingError(CalcErrorType errorType, UInt32 errorCode, String context, String message, String Expression, UInt32 options, out CalcStatus& Status)
+    Void CalculatingProgress(CalcProgressEvent progressEvent, UInt32 progressValue, String text, out CalcStatus& Status)
+    Void UndefinedVariable(String variableName, out String& value)
+    Void UndefinedVariable2(String variableName, out String& value, out String& attributes)
+### class Tekla.Structural.InteropAssemblies.TeddsCalc.ICalculatorExEvents_CalculatedEventHandler  
+    Void Invoke(Expresso expresso, ExprRTFFilter dataFilter, ExprOutputs outputs, String variableXml)
+### class Tekla.Structural.InteropAssemblies.TeddsCalc.ICalculatorExEvents_CalculatingErrorEventHandler  
+    Void Invoke(CalcErrorType errorType, UInt32 errorCode, String context, String message, String Expression, UInt32 options, out CalcStatus& Status)
+### class Tekla.Structural.InteropAssemblies.TeddsCalc.ICalculatorExEvents_CalculatingProgressEventHandler  
+    Void Invoke(CalcProgressEvent progressEvent, UInt32 progressValue, String text, out CalcStatus& Status)
+### interface Tekla.Structural.InteropAssemblies.TeddsCalc.ICalculatorExEvents_Event  
+    Void add_Calculated(ICalculatorExEvents_CalculatedEventHandler )
+    Void add_CalculatingError(ICalculatorExEvents_CalculatingErrorEventHandler )
+    Void add_CalculatingProgress(ICalculatorExEvents_CalculatingProgressEventHandler )
+    Void add_UndefinedVariable(ICalculatorExEvents_UndefinedVariableEventHandler )
+    Void add_UndefinedVariable2(ICalculatorExEvents_UndefinedVariable2EventHandler )
+    Void remove_Calculated(ICalculatorExEvents_CalculatedEventHandler )
+    Void remove_CalculatingError(ICalculatorExEvents_CalculatingErrorEventHandler )
+    Void remove_CalculatingProgress(ICalculatorExEvents_CalculatingProgressEventHandler )
+    Void remove_UndefinedVariable(ICalculatorExEvents_UndefinedVariableEventHandler )
+    Void remove_UndefinedVariable2(ICalculatorExEvents_UndefinedVariable2EventHandler )
+### class Tekla.Structural.InteropAssemblies.TeddsCalc.ICalculatorExEvents_SinkHelper  
+    Void Calculated(Expresso , ExprRTFFilter , ExprOutputs , String )
+    Void CalculatingError(CalcErrorType , UInt32 , String , String , String , UInt32 , ref CalcStatus& )
+    Void CalculatingProgress(CalcProgressEvent , UInt32 , String , ref CalcStatus& )
+    Void UndefinedVariable(String , ref String& )
+    Void UndefinedVariable2(String , ref String& , ref String& )
+### class Tekla.Structural.InteropAssemblies.TeddsCalc.ICalculatorExEvents_UndefinedVariable2EventHandler  
+    Void Invoke(String variableName, out String& value, out String& attributes)
+### class Tekla.Structural.InteropAssemblies.TeddsCalc.ICalculatorExEvents_UndefinedVariableEventHandler  
+    Void Invoke(String variableName, out String& value)
+### interface Tekla.Structural.InteropAssemblies.TeddsCalc.ICalcValue GUID=3BB02AA0-9A66-4BB8-8C5E-F1592BB372E9 
+    prop Double Degrees {get}
+    prop Boolean IsDimensionless {get}
+    prop Double Length {get}
+    prop Double Mass {get}
+    prop Double Time {get}
+    Boolean ToBool()
+    Double ToDouble([opt] String units)
+    Int32 ToInt()
+    String ToString([opt] String units, [opt] CalcValueFormat format, [opt] Int32 precision)
+    prop CalcValueType Type {get}
+### interface Tekla.Structural.InteropAssemblies.TeddsCalc.IFunctions GUID=F0594F84-29A0-4D1E-A80D-A2151FC5C080 
+    Int32 AddSection()
+    ICalcValue Eval(String Expression)
+    ICalcValue GetVar(String name)
+    Boolean SetSection([opt] Int32 sectionId, [opt] String name)
+    ICalcValue SetVar(String name, Object value, [opt] String units, [opt] String attributes)
+    ICalcValue SetVarExpr(String name, String value, [opt] String attributes)
+    Boolean VarExists(String name)
+### enum Tekla.Structural.InteropAssemblies.TeddsCalc.OutputFormat  
+    Rtf=1, Pdf=2
+### enum Tekla.Structural.InteropAssemblies.TeddsCalc.VariableFormat  
+    Xml=1
+## Tedds.TeddsIA.dll  (Tedds.TeddsIA, Version=27.0.1.19, Culture=neutral, PublicKeyToken=null)
+### enum Tekla.Structural.InteropAssemblies.Tedds.__MIDL___MIDL_itf_Tedds_0001_0043_0001  
+    TEDDS_DISPID_APPLICATION_PROJECT_CREATED=1000, TEDDS_DISPID_APPLICATION_PROJECT_OPENED=1001, TEDDS_DISPID_APPLICATION_PROJECT_CLOSED=1002, TEDDS_DISPID_APPLICATION_DOCUMENT_EXPORTED=1003, TEDDS_DISPID_APPLICATION_PROJECT_BIMPROJECT_MODIFIED=1004
+### interface Tekla.Structural.InteropAssemblies.Tedds._IApplicationEvents GUID=D52FB66D-1A36-46A9-A24B-C859D951E16C 
+    Void DocumentExported(Document pDocument, String bstrFileName)
+    Void ProjectBimProjectModified(Project pProject)
+    Void ProjectClosed()
+    Void ProjectCreated(Project pProject)
+    Void ProjectOpened(Project pProject)
+### class Tekla.Structural.InteropAssemblies.Tedds._IApplicationEvents_DocumentExportedEventHandler  
+    Void Invoke(Document pDocument, String bstrFileName)
+### interface Tekla.Structural.InteropAssemblies.Tedds._IApplicationEvents_Event  
+    Void add_DocumentExported(_IApplicationEvents_DocumentExportedEventHandler )
+    Void add_ProjectBimProjectModified(_IApplicationEvents_ProjectBimProjectModifiedEventHandler )
+    Void add_ProjectClosed(_IApplicationEvents_ProjectClosedEventHandler )
+    Void add_ProjectCreated(_IApplicationEvents_ProjectCreatedEventHandler )
+    Void add_ProjectOpened(_IApplicationEvents_ProjectOpenedEventHandler )
+    Void remove_DocumentExported(_IApplicationEvents_DocumentExportedEventHandler )
+    Void remove_ProjectBimProjectModified(_IApplicationEvents_ProjectBimProjectModifiedEventHandler )
+    Void remove_ProjectClosed(_IApplicationEvents_ProjectClosedEventHandler )
+    Void remove_ProjectCreated(_IApplicationEvents_ProjectCreatedEventHandler )
+    Void remove_ProjectOpened(_IApplicationEvents_ProjectOpenedEventHandler )
+### class Tekla.Structural.InteropAssemblies.Tedds._IApplicationEvents_ProjectBimProjectModifiedEventHandler  
+    Void Invoke(Project pProject)
+### class Tekla.Structural.InteropAssemblies.Tedds._IApplicationEvents_ProjectClosedEventHandler  
+    Void Invoke()
+### class Tekla.Structural.InteropAssemblies.Tedds._IApplicationEvents_ProjectCreatedEventHandler  
+    Void Invoke(Project pProject)
+### class Tekla.Structural.InteropAssemblies.Tedds._IApplicationEvents_ProjectOpenedEventHandler  
+    Void Invoke(Project pProject)
+### class Tekla.Structural.InteropAssemblies.Tedds._IApplicationEvents_SinkHelper  
+    Void DocumentExported(Document , String )
+    Void ProjectBimProjectModified(Project )
+    Void ProjectClosed()
+    Void ProjectCreated(Project )
+    Void ProjectOpened(Project )
+### interface Tekla.Structural.InteropAssemblies.Tedds._ITeddsDocumentEvents GUID=25604515-01F5-45BC-98B4-36215B097995 
+### interface Tekla.Structural.InteropAssemblies.Tedds._ITeddsDocumentEvents_Event  
+### class Tekla.Structural.InteropAssemblies.Tedds._ITeddsDocumentEvents_SinkHelper  
+### interface Tekla.Structural.InteropAssemblies.Tedds.Application GUID=3FC73A07-DFAD-4E0E-BDE6-06C76189C2D7 CoClass=Tekla.Structural.InteropAssemblies.Tedds.ApplicationClass
+### class Tekla.Structural.InteropAssemblies.Tedds.ApplicationClass GUID=B345976B-33BB-4C09-8C66-E150CB6DCA66 
+    Void Activate()
+    prop Document ActiveDocument {get}
+    Void add_DocumentExported(_IApplicationEvents_DocumentExportedEventHandler )
+    Void add_ProjectBimProjectModified(_IApplicationEvents_ProjectBimProjectModifiedEventHandler )
+    Void add_ProjectClosed(_IApplicationEvents_ProjectClosedEventHandler )
+    Void add_ProjectCreated(_IApplicationEvents_ProjectCreatedEventHandler )
+    Void add_ProjectOpened(_IApplicationEvents_ProjectOpenedEventHandler )
+    prop String Build {get}
+    prop Documents Documents {get}
+    prop Int32 height {get;set}
+    prop Int32 left {get;set}
+    Void Move(Int32 left, Int32 top)
+    prop Project Project {get}
+    Void Quit(Boolean saveChanges)
+    Void remove_DocumentExported(_IApplicationEvents_DocumentExportedEventHandler )
+    Void remove_ProjectBimProjectModified(_IApplicationEvents_ProjectBimProjectModifiedEventHandler )
+    Void remove_ProjectClosed(_IApplicationEvents_ProjectClosedEventHandler )
+    Void remove_ProjectCreated(_IApplicationEvents_ProjectCreatedEventHandler )
+    Void remove_ProjectOpened(_IApplicationEvents_ProjectOpenedEventHandler )
+    Void Resize(Int32 width, Int32 height)
+    prop Int32 top {get;set}
+    prop String Version {get}
+    prop Int32 VersionLibraryMajor {get}
+    prop Int32 VersionLibraryMinor {get}
+    prop Int32 VersionMajor {get}
+    prop Int32 VersionMinor {get}
+    prop Boolean Visible {get;set}
+    prop Int32 width {get;set}
+    prop Int32 WindowHandle {get}
+    prop TdsWindowState WindowState {get;set}
+### interface Tekla.Structural.InteropAssemblies.Tedds.BimProject GUID=C23A165F-6CE4-4DC3-9B00-D5CE48B8E2CE CoClass=Tekla.Structural.InteropAssemblies.Tedds.BimProjectClass
+### class Tekla.Structural.InteropAssemblies.Tedds.BimProjectClass GUID=D6991ABF-548D-4011-BBB1-3732DE400E00 
+    prop String ModelId {get;set}
+    prop String projectId {get}
+    prop String serviceId {get}
+### interface Tekla.Structural.InteropAssemblies.Tedds.Document GUID=1FCCA60C-A5D2-4443-8C10-86CDAC078D3E CoClass=Tekla.Structural.InteropAssemblies.Tedds.DocumentClass
+### class Tekla.Structural.InteropAssemblies.Tedds.DocumentClass GUID=F314EBE3-188B-4DCD-9A84-3F503253AA1D 
+    Void Activate()
+    prop String BimObjectId {get;set}
+    prop Object CalcItem {get}
+    Void Calculate()
+    TdsCalcStatus Calculate2()
+    Void Close([opt] Object saveChanges)
+    prop String FullName {get}
+    prop String Name {get}
+    prop String Path {get}
+    Void Save()
+    Void SaveAs([opt] Object fileName)
+    Void SaveAsPdf([opt] Object fileName)
+    prop Boolean Saved {get;set}
+    prop String VariablesXml {get;set}
+### interface Tekla.Structural.InteropAssemblies.Tedds.Documents GUID=D32BF2E9-32B1-4AF6-9BD3-B99375160F39 CoClass=Tekla.Structural.InteropAssemblies.Tedds.DocumentsClass
+### class Tekla.Structural.InteropAssemblies.Tedds.DocumentsClass GUID=91FB8FC3-A460-463A-877E-60BA31ED18D8 
+    Document Add()
+    Document Add2(String libraryFileName, String libraryItemName, String VariablesXml)
+    Document Add3(String documentName, String libraryFileName, String libraryItemName, String VariablesXml, String outputRtf)
+    Void Close(Boolean saveChanges)
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    prop Document Item[Object identifier] {get}
+    Document Open(String filePath)
+    Void Save()
+### interface Tekla.Structural.InteropAssemblies.Tedds.IApplication GUID=3FC73A07-DFAD-4E0E-BDE6-06C76189C2D7 
+    Void Activate()
+    prop Document ActiveDocument {get}
+    prop String Build {get}
+    prop Documents Documents {get}
+    prop Int32 height {get;set}
+    prop Int32 left {get;set}
+    Void Move(Int32 left, Int32 top)
+    prop Project Project {get}
+    Void Quit(Boolean saveChanges)
+    Void Resize(Int32 width, Int32 height)
+    prop Int32 top {get;set}
+    prop String Version {get}
+    prop Int32 VersionLibraryMajor {get}
+    prop Int32 VersionLibraryMinor {get}
+    prop Int32 VersionMajor {get}
+    prop Int32 VersionMinor {get}
+    prop Boolean Visible {get;set}
+    prop Int32 width {get;set}
+    prop Int32 WindowHandle {get}
+    prop TdsWindowState WindowState {get;set}
+### interface Tekla.Structural.InteropAssemblies.Tedds.IBimProject GUID=C23A165F-6CE4-4DC3-9B00-D5CE48B8E2CE 
+    prop String ModelId {get;set}
+    prop String projectId {get}
+    prop String serviceId {get}
+### interface Tekla.Structural.InteropAssemblies.Tedds.ILibraryCalcItem GUID=84B74D1B-31D3-40C2-81EE-94F858688A45 
+    prop String CalcName {get}
+    prop String fileName {get}
+    prop String ItemName {get}
+### interface Tekla.Structural.InteropAssemblies.Tedds.ILibraryCalcItemConstruct GUID=94AFCE60-96AD-4026-B5F3-48163E9F9F61 
+    Object CreateLibraryCalcItem(String bstrFileName, String bstrItemName, String bstrCalcName, ref Guid& riid)
+### interface Tekla.Structural.InteropAssemblies.Tedds.ILibraryCalcItemInitialize GUID=5446C14F-7D2A-4651-A835-A8B7057912C0 
+    Void InitLibraryCalcItem(String bstrFileName, String bstrItemName, String bstrCalcName)
+### interface Tekla.Structural.InteropAssemblies.Tedds.IProjectFileItem GUID=68E2AC83-2CAF-47C1-A8EE-0A9B9DF5AB16 
+    prop String FullName {get}
+    prop Boolean IsFolder {get}
+    prop String Name {get;set}
+    Document Open()
+    prop ProjectFolderItem ParentFolder {get}
+    prop String Path {get}
+### interface Tekla.Structural.InteropAssemblies.Tedds.IProjectFileItemConstruct GUID=F5E5A660-07C7-421F-A8D2-04753781D2E0 
+    Object CreateProjectFileItem(UInt32 treeItem, ref Guid& riid)
+### interface Tekla.Structural.InteropAssemblies.Tedds.IProjectFileItemInitialize GUID=B63BE292-40A7-4280-A277-0D22E37BF66F 
+    Void InitProjectFileItem(UInt32 treeItem)
+### interface Tekla.Structural.InteropAssemblies.Tedds.IProjectFolderItem GUID=A278C4DE-B4E1-43E3-953C-52D7DEEF5DE4 
+    prop Boolean IsFolder {get}
+    prop ProjectItems Items {get}
+    prop String Name {get;set}
+    prop ProjectFolderItem ParentFolder {get}
+### interface Tekla.Structural.InteropAssemblies.Tedds.IProjectFolderItemConstruct GUID=F46CAA4E-F008-428D-97CE-FD2920A8A649 
+    Object CreateProjectFolderItem(UInt32 treeItem, ref Guid& riid)
+### interface Tekla.Structural.InteropAssemblies.Tedds.IProjectFolderItemInitialize GUID=C73C559C-BD54-43A7-AC82-C078C1A975DB 
+    Void InitProjectFolderItem(UInt32 treeItem)
+### interface Tekla.Structural.InteropAssemblies.Tedds.IProjectItem GUID=BC4771FB-813C-4E41-9234-8C11CE562B3F 
+    prop Boolean IsFolder {get}
+    prop String Name {get;set}
+    prop ProjectFolderItem ParentFolder {get}
+    Void Remove()
+### interface Tekla.Structural.InteropAssemblies.Tedds.IProjectItems GUID=B3615A46-EED5-4307-9067-0041FE522FBB 
+    ProjectFileItem AddDocument(Document Document)
+    ProjectFileItem AddFile(String filePath)
+    ProjectFolderItem AddFolder(String Name)
+    Void AddFromPath(String filePath)
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    prop IProjectItem Item[Object identifier] {get}
+    Void Remove(Object Item)
+### interface Tekla.Structural.InteropAssemblies.Tedds.IProjectItemsConstruct GUID=6F642C43-9763-41CF-B349-5C4D2D549C40 
+    Object CreateProjectItems(UInt32 parentTreeItem, ref Guid& riid)
+### interface Tekla.Structural.InteropAssemblies.Tedds.IProjectItemsInitialize GUID=971A5487-A0BA-4628-B3E6-4313416AAB73 
+    Void InitProjectItems(UInt32 parentTreeItem)
+### interface Tekla.Structural.InteropAssemblies.Tedds.ITedds GUID=BB2FD0BD-798A-4931-8672-079935D7E380 
+### interface Tekla.Structural.InteropAssemblies.Tedds.ITeddsDocument GUID=1FCCA60C-A5D2-4443-8C10-86CDAC078D3E 
+    Void Activate()
+    prop String BimObjectId {get;set}
+    prop Object CalcItem {get}
+    Void Calculate()
+    TdsCalcStatus Calculate2()
+    Void Close([opt] Object saveChanges)
+    prop String FullName {get}
+    prop String Name {get}
+    prop String Path {get}
+    Void Save()
+    Void SaveAs([opt] Object fileName)
+    Void SaveAsPdf([opt] Object fileName)
+    prop Boolean Saved {get;set}
+    prop String VariablesXml {get;set}
+### interface Tekla.Structural.InteropAssemblies.Tedds.ITeddsDocuments GUID=D32BF2E9-32B1-4AF6-9BD3-B99375160F39 
+    Document Add()
+    Document Add2(String libraryFileName, String libraryItemName, String VariablesXml)
+    Document Add3(String documentName, String libraryFileName, String libraryItemName, String VariablesXml, String outputRtf)
+    Void Close(Boolean saveChanges)
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    prop Document Item[Object identifier] {get}
+    Document Open(String filePath)
+    Void Save()
+### interface Tekla.Structural.InteropAssemblies.Tedds.ITeddsProject GUID=6C1BC9B4-CBD7-428D-AB64-8063A6FDED60 
+    prop BimProject BimProject {get}
+    Void Calculate()
+    Void Close([opt] Object saveChanges)
+    prop String FullName {get}
+    prop Boolean IsOpen {get}
+    prop String Name {get}
+    Void New(String Name)
+    Void Open(String fileName)
+    prop String Path {get}
+    prop ProjectFolderItem RootFolder {get}
+    Void Save()
+    Void SaveAs([opt] Object fileName)
+    String[] SaveAsPdf(String folderName, Object options)
+    prop Boolean Saved {get;set}
+    Void SendToWord(Boolean loadTedds)
+    Void SetBimProject(String serviceId, String projectId)
+### interface Tekla.Structural.InteropAssemblies.Tedds.LibraryCalcItem GUID=84B74D1B-31D3-40C2-81EE-94F858688A45 CoClass=Tekla.Structural.InteropAssemblies.Tedds.LibraryCalcItemClass
+### class Tekla.Structural.InteropAssemblies.Tedds.LibraryCalcItemClass GUID=B02CE317-F90A-4F37-B7FF-B04B256708EF 
+    prop String CalcName {get}
+    prop String fileName {get}
+    prop String ItemName {get}
+### interface Tekla.Structural.InteropAssemblies.Tedds.Project GUID=6C1BC9B4-CBD7-428D-AB64-8063A6FDED60 CoClass=Tekla.Structural.InteropAssemblies.Tedds.ProjectClass
+### class Tekla.Structural.InteropAssemblies.Tedds.ProjectClass GUID=DED3FD03-1B71-4543-BDC7-789B860F7E2D 
+    prop BimProject BimProject {get}
+    Void Calculate()
+    Void Close([opt] Object saveChanges)
+    prop String FullName {get}
+    prop Boolean IsOpen {get}
+    prop String Name {get}
+    Void New(String Name)
+    Void Open(String fileName)
+    prop String Path {get}
+    prop ProjectFolderItem RootFolder {get}
+    Void Save()
+    Void SaveAs([opt] Object fileName)
+    String[] SaveAsPdf(String folderName, Object options)
+    prop Boolean Saved {get;set}
+    Void SendToWord(Boolean loadTedds)
+    Void SetBimProject(String serviceId, String projectId)
+### interface Tekla.Structural.InteropAssemblies.Tedds.ProjectFileItem GUID=68E2AC83-2CAF-47C1-A8EE-0A9B9DF5AB16 CoClass=Tekla.Structural.InteropAssemblies.Tedds.ProjectFileItemClass
+### class Tekla.Structural.InteropAssemblies.Tedds.ProjectFileItemClass GUID=A58FC10F-2E6E-40C2-A725-EF8593602863 
+    prop String FullName {get}
+    prop Boolean IProjectItem_IsFolder {get}
+    prop String IProjectItem_Name {get;set}
+    prop ProjectFolderItem IProjectItem_ParentFolder {get}
+    prop Boolean IsFolder {get}
+    prop String Name {get;set}
+    Document Open()
+    prop ProjectFolderItem ParentFolder {get}
+    prop String Path {get}
+    Void Remove()
+### interface Tekla.Structural.InteropAssemblies.Tedds.ProjectFolderItem GUID=A278C4DE-B4E1-43E3-953C-52D7DEEF5DE4 CoClass=Tekla.Structural.InteropAssemblies.Tedds.ProjectFolderItemClass
+### class Tekla.Structural.InteropAssemblies.Tedds.ProjectFolderItemClass GUID=5B36309D-9B00-4F65-8B00-AC4576001DD0 
+    prop Boolean IProjectItem_IsFolder {get}
+    prop String IProjectItem_Name {get;set}
+    prop ProjectFolderItem IProjectItem_ParentFolder {get}
+    prop Boolean IsFolder {get}
+    prop ProjectItems Items {get}
+    prop String Name {get;set}
+    prop ProjectFolderItem ParentFolder {get}
+    Void Remove()
+### interface Tekla.Structural.InteropAssemblies.Tedds.ProjectItem GUID=BC4771FB-813C-4E41-9234-8C11CE562B3F CoClass=Tekla.Structural.InteropAssemblies.Tedds.ProjectItemClass
+### class Tekla.Structural.InteropAssemblies.Tedds.ProjectItemClass GUID=4C354D5D-429F-4D5D-94E2-A98722F4E7AA 
+    prop Boolean IsFolder {get}
+    prop String Name {get;set}
+    prop ProjectFolderItem ParentFolder {get}
+    Void Remove()
+### interface Tekla.Structural.InteropAssemblies.Tedds.ProjectItems GUID=B3615A46-EED5-4307-9067-0041FE522FBB CoClass=Tekla.Structural.InteropAssemblies.Tedds.ProjectItemsClass
+### class Tekla.Structural.InteropAssemblies.Tedds.ProjectItemsClass GUID=B6A0EC09-2376-4F37-859F-E0BFCC0AFDFC 
+    ProjectFileItem AddDocument(Document Document)
+    ProjectFileItem AddFile(String filePath)
+    ProjectFolderItem AddFolder(String Name)
+    Void AddFromPath(String filePath)
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    prop IProjectItem Item[Object identifier] {get}
+    Void Remove(Object Item)
+### enum Tekla.Structural.InteropAssemblies.Tedds.TdsCalcStatus  
+    tdsStatusNotInitialized=0, tdsStatusOk=1, tdsStatusInterrupted=2, tdsStatusAborted=-1
+### enum Tekla.Structural.InteropAssemblies.Tedds.TdsProjectSavePdf  
+    TdsProjectSavePdfOneFilePerDocument=1, TdsProjectSavePdfToDocumentFolder=2, TdsProjectSavePdfHideOptions=4, TdsProjectSavePdfHideProgress=8, TdsProjectSavePdfInsertDocPageBreaks=16
+### enum Tekla.Structural.InteropAssemblies.Tedds.TdsWindowState  
+    tdsWindowStateNormal=0, tdsWindowStateMaximize=1, tdsWindowStateMinimize=2
+### enum Tekla.Structural.InteropAssemblies.Tedds.TEDDS_DISPIDS_APPLICATION_EVENTS  
+    TEDDS_DISPID_APPLICATION_PROJECT_CREATED=1000, TEDDS_DISPID_APPLICATION_PROJECT_OPENED=1001, TEDDS_DISPID_APPLICATION_PROJECT_CLOSED=1002, TEDDS_DISPID_APPLICATION_DOCUMENT_EXPORTED=1003, TEDDS_DISPID_APPLICATION_PROJECT_BIMPROJECT_MODIFIED=1004
+## Tedds.Interop.dll  (Tedds.Interop, Version=27.0.1.19, Culture=neutral, PublicKeyToken=null)
+### class Tekla.Structural.InteropAssemblies.AssemblyResolver  
+    AssemblyName AssemblyName(ResolveEventArgs args)
+    IDisposable DependencyResolver([opt] Boolean ignoreVersion)
+    IDisposable ReflectionDependencyResolver([opt] Boolean ignoreVersion)
+    IDisposable ReflectionResolver(Func`2 locator, [opt] Boolean ignoreVersion)
+    IDisposable Resolver(Func`2 locator, [opt] Boolean ignoreVersion)
+### class Tekla.Structural.InteropAssemblies.CalculationOptions  
+    prop UnitType BaseUnits {get;set}
+    prop String Country {get;set}
+    prop Boolean DeleteTemporaryVariables {get;set}
+    prop ProgressHandlerType ProgressHandler {get;set}
+    prop Boolean PromptOnCalculationError {get;set}
+    prop ExpressoResultFormat ResultsFormat {get;set}
+    prop Int32 ResultsPrecision {get;set}
+    prop Boolean ShowDataGraphs {get;set}
+    prop Boolean ShowDataLists {get;set}
+    prop Boolean ShowDataTables {get;set}
+### class Tekla.Structural.InteropAssemblies.Clipboard2  
+    Void AddText(IntPtr parent, String text, String format, Boolean clear, [opt] Boolean clone)
+    String GetText(IntPtr parent, String format)
+    Boolean Try(Action method, [opt] Int32 retryCount, [opt] Action retryDelegate, [opt] Boolean error)
+    Boolean Try(Action method, [opt] Int32 retryCount, [opt] Action retryDelegate, [opt] Boolean error)
+    TType Try(Func`1 method, [opt] Int32 retryCount, [opt] Action retryDelegate, [opt] Func`2 successCheck, [opt] Boolean error)
+    TType Try(Func`1 method, [opt] Int32 retryCount, [opt] Action retryDelegate, [opt] Func`2 successCheck, [opt] Boolean error)
+### class Tekla.Structural.InteropAssemblies.CommonOptions  
+    String FormatHeaderDate(DateTime date)
+    prop String HeaderDateFormat {get;set}
+    prop String HeaderLogo {get;set}
+    Void Load()
+    Void Save()
+    prop Boolean UpdateCalculateDate {get;set}
+### class Tekla.Structural.InteropAssemblies.ConfirmOverwrite  
+### class Tekla.Structural.InteropAssemblies.ContactCSC  
+    Void SendFeedback(String protocol, String command, String context)
+    Void SendFeedback(String context)
+    Void SendSupport(String protocol, String command, String context)
+    Void SendSupport(String context)
+### class Tekla.Structural.InteropAssemblies.Controls.AXHostCore`1  
+    prop Boolean Focused {get}
+    prop Font Font {get;set}
+### class Tekla.Structural.InteropAssemblies.Controls.AXHostCore`3  
+### class Tekla.Structural.InteropAssemblies.Controls.DataSetControl  
+    prop Int32 AppearanceCtrl {get;set}
+    prop Int32 AutoExpand {get;set}
+    prop Color BackColor {get;set}
+    prop BorderStyle Border {get;set}
+    prop Int32 BorderStyleCtrl {get;set}
+    prop DataSets DataSets {get;set}
+    prop Appearance DisplayStyle {get;set}
+    prop Boolean Enabled {get;set}
+    prop String FileName {get;set}
+    prop Color ForeColor {get;set}
+    prop Boolean FullRowSelect {get;set}
+    prop Boolean HasButtons {get;set}
+    prop Boolean HasLines {get;set}
+    prop Boolean HotTracking {get;set}
+    prop Boolean LinesAtRoot {get;set}
+    prop Boolean LongNames {get;set}
+    prop Boolean MergeGroups {get;set}
+    prop Object SelectedNode {get;set}
+    prop Boolean ShowHiddenText {get;set}
+    prop Boolean ShowIcons {get;set}
+    prop Boolean ShowRootLevel {get;set}
+    prop Boolean SingleExpand {get;set}
+### class Tekla.Structural.InteropAssemblies.Controls.DataSetCtrlEventMultiCaster  
+    Void ItemExecuted(Object nodeDataSet)
+    Void ItemSelected(Object nodeDataSet)
+    Void ItemTracked(Object nodeDataSet)
+### class Tekla.Structural.InteropAssemblies.Controls.DataViewControl  
+    prop Object ActiveControl {get}
+    prop Int32 AppearanceCtrl {get;set}
+    prop Color BackColor {get;set}
+    prop BorderStyle Border {get;set}
+    prop Int32 BorderStyleCtrl {get;set}
+    Void Clear()
+    prop Appearance DisplayStyle {get;set}
+    prop Boolean Enabled {get;set}
+    prop String FileName {get;set}
+    prop Color ForeColor {get;set}
+    Object GetDataControl(Object format)
+    prop Boolean IsEmpty {get}
+    prop String ItemName {get;set}
+    prop String NoDataText {get;set}
+    Void SetClipData(ClipData data)
+    Void SetDataItem(DataItem item)
+    Void SetDrawing(IExpresso expresso, Int32 id)
+    Void SetDrawing(IExpresso expresso)
+    Void SetItem(String fileName, String itemName)
+### class Tekla.Structural.InteropAssemblies.Controls.EventMultiCaster`1  
+    Void Initialize(AxHost host)
+### class Tekla.Structural.InteropAssemblies.Controls.ExprTextEditControl  
+    prop Boolean AcceptsReturn {get;set}
+    prop Boolean AcceptsTab {get;set}
+    prop Int32 AppearanceCtrl {get;set}
+    prop Color BackColor {get;set}
+    prop BorderStyle Border {get;set}
+    prop Int32 BorderStyleCtrl {get;set}
+    prop Appearance DisplayStyle {get;set}
+    prop Boolean Enabled {get;set}
+    prop Font Font {get;set}
+    prop Color ForeColor {get;set}
+    prop Boolean GreekButton {get;set}
+    prop Boolean GridNavigate {get;set}
+    prop Boolean HideSelection {get;set}
+    prop Boolean Multiline {get;set}
+    prop ScrollBars ScrollBars {get;set}
+    prop Int32 ScrollBarsCtrl {get;set}
+    prop Int32 SelectionLength {get;set}
+    prop Int32 SelectionStart {get;set}
+    prop Boolean SubscriptButton {get;set}
+    prop Boolean SuperscriptButton {get;set}
+    prop Boolean SyntaxColor {get;set}
+    prop String Text {get;set}
+    prop Boolean UnitsButton {get;set}
+    prop Boolean ViewFormatted {get;set}
+### interface Tekla.Structural.InteropAssemblies.Controls.ExprTextEditControlEvents  
+    Void FireSelectionChanged()
+    Void FireTextChanged()
+### class Tekla.Structural.InteropAssemblies.Controls.ExprTextEditCtrlEventMultiCaster  
+    Void SelChanged()
+    Void TextChanged()
+### interface Tekla.Structural.InteropAssemblies.Controls.ICustomCommandEvents  
+    Void FireCustomCommand(Int32 commandId)
+### interface Tekla.Structural.InteropAssemblies.Controls.IDataSetControlEvents  
+    Void FireItemExecuted(Object nodeDataSet)
+    Void FireItemSelected(Object nodeDataSet)
+    Void FireItemTracked(Object nodeDataSet)
+### interface Tekla.Structural.InteropAssemblies.Controls.IEventMultiCaster  
+    Void Initialize(AxHost host)
+### class Tekla.Structural.InteropAssemblies.Controls.InfoControl  
+    prop StringAlignment Alignment {get;set}
+    prop Int16 AlignmentCtrl {get;set}
+    prop Color BackColor {get;set}
+    prop BorderStyle Border {get;set}
+    prop Int32 BorderStyleCtrl {get;set}
+    prop Color ForeColor {get;set}
+    prop String Text {get;set}
+    prop String TextRTF {get;set}
+### class Tekla.Structural.InteropAssemblies.Controls.MetafileViewControl  
+    prop Int32 AppearanceCtrl {get;set}
+    prop Boolean AspectRatio {get;set}
+    prop Color BackColor {get;set}
+    prop BorderStyle Border {get;set}
+    prop Int32 BorderStyleCtrl {get;set}
+    prop Boolean CanCopy {get}
+    prop Boolean CanPaste {get}
+    Boolean CanViewClipFormat(Int32 format)
+    prop Boolean CanZoomPrevious {get}
+    Void Clear()
+    Void Copy([opt] Boolean enhancedMetafile, [opt] Boolean metafile)
+    prop Appearance DisplayStyle {get;set}
+    prop IntPtr EMFHandle {get;set}
+    prop Boolean FitToWindow {get;set}
+    prop Color ForeColor {get;set}
+    prop Boolean GdiPlus {get;set}
+    ClipData GetClipData()
+    Point GetOffset()
+    prop Boolean IsImageValid {get;set}
+    prop Boolean IsMove {get;set}
+    prop Metafile Metafile {get;set}
+    prop Point Offset {get;set}
+    Void Paste()
+    prop Boolean ReadOnly {get;set}
+    Int32 RegisterCustomCommand(String commandText, Action command)
+    Int32 RegisterCustomCommand(String commandText)
+    Void SetClipData(ClipData data, [opt] Object priorityFormat)
+    Void SetClipData(ClipData data, [opt] String format)
+    Void SetClipData(ClipData data, [opt] Int32 format)
+    Void SetOffset(Point offset)
+    Void SetPreviousOffset()
+    prop Single ZoomFactor {get;set}
+    Void ZoomIn()
+    Void ZoomOut()
+    Void ZoomPrevious()
+    Void ZoomToFit()
+### class Tekla.Structural.InteropAssemblies.Controls.WMFViewCtrlEventMultiCaster  
+    Void CustomCommand(Int32 commandId)
+### class Tekla.Structural.InteropAssemblies.CSCInstalled  
+    String ProductVersion(String productName)
+### class Tekla.Structural.InteropAssemblies.CurrentProfile  
+    prop Boolean AlwaysShowTeddsTab {get;set}
+    prop Boolean AutoCloseLog {get;set}
+    prop Boolean CacheLibraries {get;set}
+    prop String CalcProjectFolder {get}
+    prop Nullable`1 CalcSectionCopyCloneClipboard {get}
+    prop Boolean CalculateShowFieldResults {get;set}
+    prop String DefaultLibraryFileName {get;set}
+    prop String DefaultLibraryPath {get}
+    prop String DefaultTeddsForWordTemplate {get;set}
+    prop String DefaultTeddsTemplate {get;set}
+    prop String DocumentDirectory {get;set}
+    prop Boolean DrawBendingMomentOnCompressionFace {get;set}
+    String GetApplicationKey(TeddsApplication application)
+    String GetName(Boolean allowCreate)
+    prop Boolean IsNew {get;set}
+    prop String Key {get}
+    prop Boolean LaunchLasOnStartup {get;set}
+    prop Boolean PdfConvertEmfToBitmap {get;set}
+    prop Int32 PdfEmfToBitmapScale {get;set}
+    prop String ProfileName {get;set}
+    prop String PublishingFolder {get}
+    prop Boolean ShowAllUnits {get;set}
+    prop Boolean ShowSolverIndices {get;set}
+    prop Boolean ShowTeddsDeveloperTab {get;set}
+    prop Boolean ShowTeddsTemplateTab {get;set}
+    prop Boolean ShowTeklaOnlinePane {get;set}
+    prop Boolean UpdateSolverDrawingDuringEdit {get;set}
+    prop Boolean UseDataListCache {get;set}
+    prop Boolean UseLegacyDataLists {get;set}
+    prop String UserExcelDirectory {get;set}
+    prop String UserLibraryDirectory {get;set}
+    prop String UserName {get;set}
+    prop Boolean UseTeddsLoader {get;set}
+    prop Boolean WarnCalcSectionDuplicates {get;set}
+### class Tekla.Structural.InteropAssemblies.DataLibraryDialogs  
+    Boolean SelectCalcItem(IntPtr parentWindow, String libraryName, ref String& itemName, [opt] String dialogTitle, [opt] Boolean saveItem)
+    Boolean SelectCalcLibrary(IntPtr parentWindow, ref String& libraryName, [opt] String dialogTitle, [opt] Boolean saveLibrary, [opt] Boolean systemDirectories, [opt] Boolean userDirectories, [opt] Boolean usePlaceholders)
+    Boolean SelectCalcLibraryItem(IntPtr parentWindow, ref String& libraryName, ref String& itemName, [opt] String dialogTitle, [opt] Boolean save, [opt] Boolean systemDirectories, [opt] Boolean userDirectories, [opt] Boolean usePlaceholders)
+    Boolean SelectCalcSet(IntPtr parentWindow, ref String& fileName, [opt] String dialogTitle, [opt] Boolean systemSets, [opt] Boolean userSets)
+### class Tekla.Structural.InteropAssemblies.DataList  
+    String GetFile(IExpresso expresso)
+    IEnumerable`1 GetPageNames(String dataList)
+    Dictionary`2 GetVariables(IExpresso expresso, String dataList, String page, String selection, [opt] Boolean quotes)
+    Boolean SelectItem(IWin32Window parent, String dataList, String prompt, ref String& page, ref String& selection, [opt] IncludePageHandler includePageHandler, [opt] Func`3 variableHandler)
+    Boolean Show(IExpresso expresso, IWin32Window parent, String dataList, ref String& page, ref String& selection, [opt] Func`3 variableHandler, [opt] String prompt, [opt] IncludePageHandler includePageHandler)
+### class Tekla.Structural.InteropAssemblies.DataList+IncludePageHandler  
+    IAsyncResult BeginInvoke(IntPtr dataListWindow, String pageTitle, String abbreviatedPageTitle, AsyncCallback callback, Object object)
+    Boolean EndInvoke(IAsyncResult result)
+    Boolean Invoke(IntPtr dataListWindow, String pageTitle, String abbreviatedPageTitle)
+### class Tekla.Structural.InteropAssemblies.Dialogs  
+    Void About(IntPtr parent, String title, Icon icon, String orderNo)
+    Boolean AppOptions(IntPtr parentHandle, TeddsApplication application, Object wordApplication)
+    Void BetaWarning(IntPtr parent)
+    Boolean CalcOptions(IntPtr parentHandle, TeddsApplication application)
+    String CalcSectionTitle(IntPtr parent, String title)
+    Boolean CalcSectionTitle(IntPtr parent, ref String& title, ref Boolean& newSection, ref PageBreak& pageBreak)
+    Boolean EditHeaderT4W(IntPtr parentWindow, String template, HeaderProperties properties, Action`1 propertyGetter)
+    TeddsQuestionBoxResult QuestionBox(IntPtr parent, String message, String title, TeddsQuestionBoxResult defaultButton)
+    Nullable`1 SelectDocumentContext(IntPtr parent, String title, String description)
+    DialogResult SelectProfile(Form parent, TeddsApplication application, Icon icon)
+    DialogResult SelectProfile(IntPtr parent, TeddsApplication application, Icon icon)
+    DialogResult SetupWizard(IntPtr parent)
+    DialogResult SetupWizard(Control parent)
+    IDisposable Splash()
+    DialogResult ViewCalcItem(String title, String libraryName, String itemName, Boolean branded, Boolean showCloseButton, Int32 timeout)
+### enum Tekla.Structural.InteropAssemblies.DocumentContext  
+    Selection=0, CalcSection=1, Document=2
+### class Tekla.Structural.InteropAssemblies.ExprCharToken  
+    IEnumerable`1 GetChars(String expressionText)
+### class Tekla.Structural.InteropAssemblies.ExpressionSymbols  
+    prop Char Decimal {get;set}
+    Boolean Equals(Object obj)
+    prop Char ExpressionDelimiter {get;set}
+    Int32 GetHashCode()
+    prop Char ListSeparator {get;set}
+### class Tekla.Structural.InteropAssemblies.Expresso  
+    Boolean Calculate(IntPtr parent, Object wordApplication, String itemRtf, String variables, Size pageSize, String sectionName, Int32 sectionId)
+    ExpressoValue Call(IExpresso expresso, ExprFunc func, IExpressoType[] args)
+    ExpressoValue Call(IExpresso expresso, ExprFunc func, IExprValue[] args)
+    Boolean CallField(IExpresso expresso, ExprSub field, IExprValue[] args)
+    Void CloseCalculator()
+    Void CloseProgressLog()
+    Boolean DataListShow(IExpresso expresso, IWin32Window parent, String dataList, ref String& page, ref String& selection, [opt] Func`3 variableHandler, [opt] String prompt, [opt] IncludePageHandler includePageHandler)
+    Void Deinitialize()
+    Void EndCalculating()
+    String[] EvaluateTextToArray(IExpresso expresso, String expression)
+    String[] EvaluateTextToArray(IExpresso expresso, String expression, Char listSeperator)
+    String EvaluateTextToString(IExpresso expresso, String expression)
+    Void FinishProgress()
+    String FormatFunctionCall([opt] String function, String[] args)
+    String GetDataListFile(IExpresso expresso)
+    Dictionary`2 GetDataListVariables(IExpresso expresso, String dataList, String page, String selection, [opt] Boolean quotes)
+    IExprDimValue GetUnit(IExpresso expresso, String unit)
+    Void Initialize()
+    Void InitializeProgressWindow(String statusText)
+    prop Boolean IsProgressLogEnabled {get;set}
+    prop Boolean IsProgressLogVisible {get;set}
+    Boolean IsValidVariableName(String name)
+    Void SetProgressText(String text)
+    prop String Variables {get}
+### class Tekla.Structural.InteropAssemblies.ExpressoDialogs  
+    VariableDialogResults ShowVariables(IntPtr parent, IntPtr documentInstance, IntPtr systemInstance, String section, Int32 id, String fontName, Int16 pointSize, VariableDialogOptions options)
+### class Tekla.Structural.InteropAssemblies.ExpressoDrawing  
+    ExpressoDrawing Attach(IExpresso expresso, Int32 id)
+    ExpressoDrawing Attach(IExpresso expresso)
+    ExpressoDrawing Create(IExpresso expresso)
+    ExpressoDrawing Create(IExpresso expresso, Double width, Double height)
+    Int32 CreatePath(String name)
+    Int32 CreatePath()
+    Boolean CreateTransform([opt] Boolean append)
+    Boolean DestroyTransform()
+    prop ExpressoStringOrientation DimensionStringOrientation {set}
+    Boolean DrawArc(Double x, Double y, Double width, Double height, Double start, Double sweep)
+    Boolean DrawDimension(Double x0, Double y0, Double x1, Double y1, Object[] xyDimension)
+    Boolean DrawDimension(Double x0, Double y0, Double x1, Double y1, String dimension1)
+    Boolean DrawDimension(Double x0, Double y0, Double x1, Double y1)
+    Boolean DrawDimension(Double x0, Double y0, Double x1, Double y1, Double[] xyPairs)
+    Boolean DrawEllipse(Double x, Double y, Double width, Double height)
+    Boolean DrawLabel(Double x1, Double y1, Double x2, Double y2, String label)
+    Boolean DrawLine(IEnumerable`1 xyPairs, Int32 count)
+    Boolean DrawLine(Double[] xyPairs)
+    Boolean DrawPath([opt] Double x, [opt] Double z, [opt] Double scaleX, [opt] Double scaleY, [opt] Double angle)
+    Boolean DrawPolygon(Double[] xyPairs)
+    Boolean DrawPolygon(IEnumerable`1 xyPairs, Int32 count)
+    Boolean DrawRectangle(Double x, Double y, Double width, Double height)
+    Boolean DrawString(Double x, Double y, String text, Double angle, Double maxWidth)
+    Boolean DrawString(Double x, Double y, String text, [opt] Double angle)
+    prop ClipData EnhancedMetafile {get}
+    String ExpressoString(Double value, String units, String precision, String outputUnits, [opt] Boolean showOutputUnits)
+    String ExpressoString(Double value, String units, [opt] String format)
+    prop Color FillColor {set}
+    Boolean FillEllipse(Double x, Double y, Double width, Double height)
+    Boolean FillPolygon(IEnumerable`1 xyPairs, Int32 count)
+    Boolean FillPolygon(Double[] xyPairs)
+    Boolean FillRectangle(Double x, Double y, Double width, Double height)
+    prop Color FontColor {set}
+    prop IExpresso Handle {get}
+    prop Int32 Id {get;set}
+    prop ExpressoStringOrientation LabelStringOrientation {set}
+    prop Double LineCapSize {set}
+    prop Color LineColor {set}
+    prop Double LogicalPixelSize {get}
+    Double MeasureStringHeight(String text)
+    Double MeasureStringWidth(String text)
+    Boolean SetActivePath(Int32 index)
+    Boolean SetActivePath(String name)
+    Boolean SetArcAlignment(ExpressoDrawingAlignment textAlignment, [opt] ExpressoDrawingAlignment lineAlignment)
+    Boolean SetDimensionAlignment(ExpressoDrawingAlignment alignment, [opt] Double margin)
+    Boolean SetDimensionLineCap(LineCap start, LineCap end)
+    Boolean SetEllipseAlignment(ExpressoDrawingAlignment textAlignment, [opt] ExpressoDrawingAlignment lineAlignment)
+    Boolean SetFillColor(Color color, [opt] Int32 alpha)
+    Boolean SetFillStyle([opt] HatchStyle style)
+    Boolean SetFillStyle(ExpressoFillStyle style)
+    Boolean SetFont(String font, Double size, FontStyle style)
+    Boolean SetFont(String font)
+    Boolean SetFont(String font, Double size)
+    Boolean SetFontColor(Color color, [opt] Int32 alpha)
+    Boolean SetLabelLineCap(LineCap start, LineCap end)
+    Boolean SetLabelStringAlignment(ExpressoDrawingAlignment textAlignment, [opt] ExpressoDrawingAlignment lignAlignment)
+    Boolean SetLineCap(LineCap start, LineCap end)
+    Boolean SetLineColor(Color color, [opt] Int32 alpha)
+    Boolean SetLineWidth(Double width)
+    Boolean SetStringAlignment(ExpressoDrawingAlignment textAlignment, [opt] ExpressoDrawingAlignment lineAlignment)
+    Boolean SetStringOrientation([opt] ExpressoStringOrientation orientation)
+    Boolean TransformRotate(Double angle, [opt] Double x, [opt] Double y)
+    prop Double TransformRotation {get}
+    Boolean TransformScale([opt] Double x, [opt] Double y)
+    prop Double TransformScaleFactorX {get}
+    prop Double TransformScaleFactorY {get}
+    Boolean TransformTranslate(Double x, Double y)
+### enum Tekla.Structural.InteropAssemblies.ExpressoDrawingAlignment  
+    Near=0, Center=1, Centre=1, Far=2, Auto=3, Default=-1
+### enum Tekla.Structural.InteropAssemblies.ExpressoFillStyle  
+    WoodEndGrain=101, Concrete=102, Brick=103, Sand=104, Clay=105, Rubble=106, Silt=107, SiltySand=108, Gravel=109, Peat=110
+### enum Tekla.Structural.InteropAssemblies.ExpressoInputOption  
+    NotDefined=0, Always=1, Default=2
+### enum Tekla.Structural.InteropAssemblies.ExpressoResultFormat  
+    Fixed=0, Scientific=1, General=2, Engineering=3
+### class Tekla.Structural.InteropAssemblies.ExpressoString  
+    prop ExpressoType Type {get}
+### enum Tekla.Structural.InteropAssemblies.ExpressoStringOrientation  
+    Horizontal=0, Parallel=1, Perpendicular=2, AutoFit=3, Vertical=4
+### class Tekla.Structural.InteropAssemblies.ExpressoText  
+    Bitmap CreateBitmap(String expressoText, String fontName, Int32 point, Int32 width, Int32 height, Color text, Color background)
+    Bitmap CreateTransparentBitmap(String expressoText, String fontName, Int32 point, Int32 width, Int32 height, Color text, Color background)
+    Void DrawExpressionText(Graphics graphics, String expression, Font font, Brush brush, Rectangle bounds, StringFormat format)
+    Void DrawExpressionText(Graphics graphics, String expression, Font font, Brush brush, PointF point, StringFormat format)
+    String GetRtf(String expressionText, Font font)
+    SizeF MeasureString(Graphics graphics, String expression, Font font, StringFormat format)
+### enum Tekla.Structural.InteropAssemblies.ExpressoType  
+    Unknown=0, Number=1, String=2, Error=3, Expression=4, Unit=5
+### class Tekla.Structural.InteropAssemblies.ExpressoValue  
+    ExpressoValue CreateLength(Double value)
+    prop ExpressoType Type {get}
+### class Tekla.Structural.InteropAssemblies.ExprFunc  
+    IAsyncResult BeginInvoke(ref ExpressoValue& result, IntPtr args, IntPtr expresso, AsyncCallback callback, Object object)
+    Boolean EndInvoke(ref ExpressoValue& result, IAsyncResult __result)
+    Boolean Invoke(ref ExpressoValue& result, IntPtr args, IntPtr expresso)
+### class Tekla.Structural.InteropAssemblies.ExprStringToken  
+    IEnumerable`1 GetStrings(String expressionText)
+### class Tekla.Structural.InteropAssemblies.ExprSub  
+    IAsyncResult BeginInvoke(IntPtr args, IntPtr expresso, AsyncCallback callback, Object object)
+    Boolean EndInvoke(IAsyncResult result)
+    Boolean Invoke(IntPtr args, IntPtr expresso)
+### class Tekla.Structural.InteropAssemblies.ExprTextToken`1  
+    prop Boolean IsOverwriteSymbol {get}
+    prop String Overwrite {get}
+    prop TType Text {get}
+    prop ExprTextTokenType TokenType {get}
+### enum Tekla.Structural.InteropAssemblies.ExprTextTokenType  
+    Normal=0, Symbol=1, Superscript=2, Subscript=3, Overwrite=4, SuperSymbol=5, SubSymbol=6, Invalid=-1
+### class Tekla.Structural.InteropAssemblies.HeaderProperties  
+    prop IHeaderProperty Address1 {get;set}
+    prop IHeaderProperty Address2 {get;set}
+    prop IHeaderProperty Address3 {get;set}
+    prop IHeaderProperty ApprovedBy {get;set}
+    prop IHeaderProperty ApprovedDate {get;set}
+    prop IHeaderProperty CalcBy {get;set}
+    prop IHeaderProperty CalcDate {get;set}
+    prop IHeaderProperty CalcFor {get;set}
+    prop IHeaderProperty CheckedBy {get;set}
+    prop IHeaderProperty CheckedDate {get;set}
+    prop IHeaderProperty Client {get;set}
+    Void Clone(HeaderProperties properties)
+    HeaderProperties Clone()
+    prop IHeaderProperty Company {get;set}
+    prop IHeaderProperty DrawingRef {get;set}
+    prop IEnumerable`1 Fields {get}
+    prop IHeaderProperty Item[String name] {get;set}
+    prop IHeaderProperty JobNo {get;set}
+    prop IHeaderProperty Logo {get;set}
+    prop IHeaderProperty PagePrefix {get;set}
+    prop IHeaderProperty Part {get;set}
+    prop IHeaderProperty Project {get;set}
+    prop IHeaderProperty Revision {get;set}
+    prop IHeaderProperty StartPageNo {get;set}
+    prop IHeaderProperty Structure {get;set}
+### class Tekla.Structural.InteropAssemblies.HeaderProperty  
+    prop Boolean IsDisabled {get}
+    prop String Label {get;set}
+    prop String Value {get;set}
+### interface Tekla.Structural.InteropAssemblies.IExpressoType  
+    prop ExpressoType Type {get}
+### interface Tekla.Structural.InteropAssemblies.IHeaderProperties GUID=D7DF0B25-E57B-466D-9630-AC6A73E935D5 
+    prop IHeaderProperty Address1 {get;set}
+    prop IHeaderProperty Address2 {get;set}
+    prop IHeaderProperty Address3 {get;set}
+    prop IHeaderProperty ApprovedBy {get;set}
+    prop IHeaderProperty ApprovedDate {get;set}
+    prop IHeaderProperty CalcBy {get;set}
+    prop IHeaderProperty CalcDate {get;set}
+    prop IHeaderProperty CalcFor {get;set}
+    prop IHeaderProperty CheckedBy {get;set}
+    prop IHeaderProperty CheckedDate {get;set}
+    prop IHeaderProperty Client {get;set}
+    prop IHeaderProperty Company {get;set}
+    prop IHeaderProperty DrawingRef {get;set}
+    IEnumerator GetEnumerator()
+    prop IHeaderProperty Item[String name] {get;set}
+    prop IHeaderProperty JobNo {get;set}
+    prop IHeaderProperty Logo {get;set}
+    prop IHeaderProperty PagePrefix {get;set}
+    prop IHeaderProperty Part {get;set}
+    prop IHeaderProperty Project {get;set}
+    prop IHeaderProperty Revision {get;set}
+    prop IHeaderProperty StartPageNo {get;set}
+    prop IHeaderProperty Structure {get;set}
+### interface Tekla.Structural.InteropAssemblies.IHeaderProperty GUID=9FE9337F-94E0-46E3-913B-CF1C69BE2444 
+    prop Boolean IsDisabled {get}
+    prop String Label {get;set}
+    prop String Value {get;set}
+### class Tekla.Structural.InteropAssemblies.InputWizardOptions  
+    Void Load()
+    prop Boolean LogCalculatingLibItems {get;set}
+    prop Rectangle NotesBounds {get;set}
+    Void Save()
+    prop Boolean ShowCalcOptions {get;set}
+    prop Boolean ShowNotes {get;set}
+    prop Boolean ShowQuickCalc {get;set}
+    prop Boolean ShowSketch {get;set}
+    prop Rectangle SketchBounds {get;set}
+    prop Rectangle WizardBounds {get;set}
+### enum Tekla.Structural.InteropAssemblies.LineCap  
+    None=0, Bar=1, InternalArrow=2, BarInternalArrow=3, ExternalArrow=4, BarExternalArrow=5, AutoArrow=6, BarAutoArrow=7, SlashedBar=8, Square=9, Circle=10
+### class Tekla.Structural.InteropAssemblies.Locales  
+    TeddsLocaleId ChangeLocale(IntPtr parent, String documentLocale)
+    String GetProductName(TeddsLocaleId locale)
+    String GetProductVersion(TeddsLocaleId locale)
+    Boolean IsInstalled(TeddsLocaleId localeId)
+    prop String Locale {get}
+    prop Int32 LocaleCount {get}
+    prop TeddsLocaleId LocaleId {get;set}
+    prop Dictionary`2 LocaleNames {get}
+    String ToLocaleString(TeddsLocaleId locale)
+### enum Tekla.Structural.InteropAssemblies.PageBreak  
+    Page=0, NextSection=2, ContinuousSection=3, EvenSection=4, OddSection=5, None=-1
+### class Tekla.Structural.InteropAssemblies.Placeholders  
+    String Insert(String placeholder, String text)
+    String Substitute(String text)
+### enum Tekla.Structural.InteropAssemblies.ProgressHandlerType  
+    ProgressBox=0, ProgressLog=1, ProgressCursor=2
+### class Tekla.Structural.InteropAssemblies.ProgressWindow  
+    prop Boolean AutoClose {get}
+    Void Close(IntPtr parent)
+    Void Finish(IntPtr parent)
+    Void Initialize(IntPtr parent, String statusText)
+    Boolean IsVisible(IntPtr parent)
+    prop ProgressHandlerType ProgressHandler {get;set}
+    Void SetText(IntPtr parent, String text)
+    Void Show(IntPtr parent, Boolean visible)
+### class Tekla.Structural.InteropAssemblies.RecentCalcItem  
+    prop String DisplayName {get;set}
+    prop String FileName {get;set}
+    prop String ItemName {get;set}
+    prop String Publisher {get;set}
+### class Tekla.Structural.InteropAssemblies.Settings  
+    prop String AppDataPath {get}
+    prop String AppPath {get}
+    prop String AppPath64 {get}
+    prop Boolean CurrentProfileExists {get}
+    prop String DatabasePath {get}
+    prop String DataGraphPath {get}
+    prop String DataListPath {get}
+    prop String DataTablePath {get}
+    prop Boolean DebugMode {get;set}
+    prop Char DecimalSymbol {get}
+    prop Char ExpressionDelimiter {get}
+    prop ExpressionSymbols ExpressionSymbols {get}
+    prop UnitType ExpressoUnits {get}
+    Int32 GetApplicationUsage(TeddsApplication application)
+    String GetHelpFilePath(TeddsApplication application)
+    String GetTemplatePath(TeddsApplication application)
+    Void IncrementApplicationUsage(TeddsApplication application)
+    prop Char ListSeparator {get}
+    prop String RootKey {get}
+    prop CultureInfo TeddsCulture {get}
+    prop String VersionKey {get}
+### class Tekla.Structural.InteropAssemblies.SketchViewerOptions  
+    prop Color DrawingBackgroundColor {get;set}
+    Void Load()
+    prop IEnumerable`1 RecentFiles {get;set}
+    Void Save()
+    prop Boolean TopMost {get;set}
+### class Tekla.Structural.InteropAssemblies.StartWizard  
+    Boolean RegisterCommand(String title, String description, String cmd, String args, String icon)
+    Boolean UnregisterCommand(String title)
+### class Tekla.Structural.InteropAssemblies.StartWizardOptions  
+    Void Load()
+    Void Save()
+    prop String TeddsStartArgs {get;set}
+    prop TeddsStartupAction TeddsStartupAction {get;set}
+### enum Tekla.Structural.InteropAssemblies.TeddsApplication  
+    TeddsForWord=0, LibraryAccessSystem=1, DataGraph=2, DataTable=3, SectionDesigner=4, SketchViewer=5, Tedds=6, TeddsStartWizard=7, TeddsLite=8, System=9, ExpressionPad=10, TeddsTrial=11, CalcDesigner=12, InterfaceDesigner=13, TeddsEducation=14, TeddsForWordEducation=15, TeddsPartner=16, TeddsForWordPartner=17, TeddsForWordTrial=18, Undefined=-1
+### enum Tekla.Structural.InteropAssemblies.TeddsApplicationRunnning  
+    ThisApp=0, AnyExceptThisApp=1
+### class Tekla.Structural.InteropAssemblies.TeddsApps  
+    Void InstallDeveloperTutorials(IntPtr parent, TeddsApplication application)
+    Void ShowDeveloperTutorials(IntPtr parent, TeddsApplication application)
+    Void ShowELearningFirstSteps(IntPtr parent, TeddsApplication application)
+    Void ShowFunctionReference(IntPtr parent, TeddsApplication application)
+    Void ShowLearningFirstSteps(IntPtr parent, TeddsApplication application)
+    Void ShowLibraryDocumentation(IntPtr parent, TeddsApplication application)
+    Void ShowQuickStartGuide(IntPtr parent, TeddsApplication application)
+    Void ShowReleaseNotes(IntPtr parent, TeddsApplication application)
+### enum Tekla.Structural.InteropAssemblies.TeddsContactType  
+    Support=1, Sales=2, Support2=3, Sales2=4
+### class Tekla.Structural.InteropAssemblies.TeddsField  
+    Void Insert(Object word, TeddsApplication application, String variablesXml, String sectionName, Int32 sectionId)
+### enum Tekla.Structural.InteropAssemblies.TeddsLocaleId GUID=C0DEBE23-79B8-4ED7-ADBA-5A6A068F553E 
+    Global=0, GB=1, US=2, CA=3, AU=4, AS=5, FR=6, DE=7, ES=8, XX=9, EU=10, Invalid=-1
+### class Tekla.Structural.InteropAssemblies.TeddsOptions  
+    Void Load()
+    prop IEnumerable`1 RecentCalcItems {get;set}
+    prop IEnumerable`1 RecentFiles {get;set}
+    prop IEnumerable`1 RecentProjects {get;set}
+    Void Save()
+### class Tekla.Structural.InteropAssemblies.TeddsProfileData  
+    Void ProcessEvent(Dictionary`2 eventProperties)
+### enum Tekla.Structural.InteropAssemblies.TeddsQuestionBoxResult  
+    None=0, OK=1, Cancel=2, Abort=3, Retry=4, Ignore=5, Yes=6, No=7, YesToAll=12, NoToAll=13
+### enum Tekla.Structural.InteropAssemblies.TeddsStartupAction  
+    Nothing=0, StartPage=1, NewCalculation=2
+### class Tekla.Structural.InteropAssemblies.TeddsVersion  
+    prop Int32 Build {get}
+    String CheckWordIsUpdated()
+    prop Int32 LibraryBuild {get}
+    prop Int32 LibraryMajor {get}
+    prop Int32 LibraryMinor {get}
+    prop String LibraryVersion {get}
+    prop Int32 Major {get}
+    prop Int32 MarketingVersion {get}
+    prop Int32 Minor {get}
+    prop String SoftwareVersion {get}
+    prop Double Word {get}
+### class Tekla.Structural.InteropAssemblies.TranosListener  
+    Void Dispose()
+    prop Boolean IsUsageLoggingEnabled {get}
+    Void Loaded()
+    Void LogEvent(String schema, String eventName, Dictionary`2 properties)
+    Void LogException(Exception exception, String action, String value)
+    Void LogUsage(String action, String value)
+    Void Shutdown()
+### enum Tekla.Structural.InteropAssemblies.UnitType GUID=6E455778-C286-49C5-80AA-A64E73D946E2 
+    SI=0, US=1, Invalid=-1
+### class Tekla.Structural.InteropAssemblies.UserInfo  
+    prop String Address1 {get}
+    prop String Address2 {get}
+    prop String Address3 {get}
+    prop String Company {get}
+### enum Tekla.Structural.InteropAssemblies.VariableDialogOptions  
+    None=0, Edit=1, SingleSelect=16, MultipleSelect=32, ReturnName=256, ReturnValue=512, ReturnAssign=1024
+### enum Tekla.Structural.InteropAssemblies.VariableDialogResults  
+    None=0, Modified=1, Selected=2
+### class Tekla.Structural.InteropAssemblies.VariableFile  
+    Void Clean(IntPtr parent, String path, Int32[] sectionIds)
+    String GetXml(IntPtr parent, String path, TeddsApplication application)
+    String ImportXml(TeddsApplication application, IntPtr parent, String xml, String path, [opt] IExprOverwrite confirmOverwrite)
+    Boolean SetXml(IntPtr parent, String path, String xml, TeddsApplication application)
+    String XmlAddSection(TeddsApplication application, IntPtr parent, String xml, ref Int32& newSectionId)
+    Void XmlCopySection(TeddsApplication application, IntPtr parent, String path, String name, Int32 id, Boolean clear, Boolean clone)
+    String XmlCutSection(TeddsApplication application, IntPtr parent, String xml, String name, Int32 id, Boolean clear, Boolean clone)
+    String XmlPasteSection(TeddsApplication application, IntPtr parent, String xml, Int32 id, [opt] IExprOverwrite confirmOverwrite)
+    String XmlRemoveSection(TeddsApplication application, IntPtr parent, String xml, Int32 id)
+    String XmlRemoveUnusedSections(TeddsApplication application, IntPtr parent, String xml, Int32[] sectionIds)
+    String XmlShowVariables(TeddsApplication application, IntPtr parentWindow, String xml, String sectionName, Int32 sectionId, String fontName, Int16 pointSize, VariableDialogOptions options, ref VariableDialogResults& dialogResult)
+### class Tekla.Structural.InteropAssemblies.WordInterop  
+    Void ImportTeddsDocument(IntPtr parent, Object wordInstance, TeddsApplication application)
+### interface Trimble.Analytics.Proxy.IAnalyticsProxy  
+    Void CommitEvent(TEvent trackedEvent)
+    Void CommitEvent(String schema, String action, Dictionary`2 properties)
+    Void PushEvents()
+    Void SessionInfo(String sessionIdentifier, String applicationVersion, String activeSettingsRegion, String licenseEdition, String application)
+    IDisposable StartApplicationSession()
+## Tedds.Application.dll  (Tedds.Application, Version=27.0.1.19, Culture=neutral, PublicKeyToken=null)
+### class CSCWorld.Common.CSCApplication.AppModel  
+    prop Version AssemblyVersion {get}
+    Boolean CloseAllDocuments()
+    prop String Company {get}
+    prop String Copyright {get}
+    IDocument CreateDocument()
+    IDocument CreateDocument(Object[] items)
+    prop IDocument CurrentDocument {get}
+    prop String Description {get}
+    prop Boolean Developer {get}
+    prop IList`1 Documents {get}
+    prop Version FileVersion {get}
+    prop Boolean Mdi {get;set}
+    IDocument OpenDocument(String path, Stream stream)
+    IDocument OpenDocument(String path)
+     OpenDocuments(String path)
+    IDocument[] OpenDocuments(String[] paths)
+    prop String Product {get}
+    Void RegisterDocumentType(Type documentType)
+    prop ApplicationSettingsBase Settings {get}
+    prop String Title {get}
+    prop String Trademark {get}
+    prop String WorkingFolder {get;set}
+### class CSCWorld.Common.CSCApplication.AppView  
+### class CSCWorld.Common.CSCApplication.Commands.Command  
+    Void Execute()
+### class CSCWorld.Common.CSCApplication.Commands.CommandUI  
+    prop Boolean Checked {get;set}
+    prop Boolean Enabled {get;set}
+    prop String Id {get;set}
+    prop Image Image {get;set}
+    Object Launch([opt] Object data)
+    prop Keys ShortcutKeys {get;set}
+    prop String Text {get;set}
+    prop String ToolTip {get;set}
+    prop Boolean Visible {get;set}
+### class CSCWorld.Common.CSCApplication.Commands.CommandUIEventArgs  
+### class CSCWorld.Common.CSCApplication.Commands.CommandUIManager  
+    Boolean CanExtend(Object extendee)
+    CommandUI GetAction(Component component)
+    Boolean GetActionUseImage(Component component)
+    Boolean GetActionUseText(Component component)
+    prop List`1 Items {get}
+    Void SetAction(Component component, CommandUI action)
+    Void SetActionUseImage(Component component, Boolean value)
+    Void SetActionUseText(Component component, Boolean value)
+    Void Update()
+### class CSCWorld.Common.CSCApplication.Commands.EventCollectionEditor  
+### interface CSCWorld.Common.CSCApplication.Commands.ICommandUI  
+    prop Boolean Checked {get;set}
+    prop Boolean Enabled {get;set}
+    prop Image Image {get;set}
+    prop Keys ShortcutKeys {get;set}
+    prop String Text {get;set}
+    prop String ToolTip {get;set}
+    prop Boolean Visible {get;set}
+### class CSCWorld.Common.CSCApplication.Commands.MacroCommand  
+    Void Add(Command command)
+    Void Execute()
+    prop Boolean IsEmpty {get}
+    Void Undo()
+### class CSCWorld.Common.CSCApplication.Commands.UndoableCommand  
+    Void Undo()
+### class CSCWorld.Common.CSCApplication.CSCApp  
+    Void About()
+    Void ArrangeViews()
+    prop Version AssemblyVersion {get}
+    Void CascadeViews()
+    Void ClearProgress()
+    Void CloseAllDocuments()
+    prop String Company {get}
+    prop String Copyright {get}
+    prop IDocument CurrentDocument {get}
+    prop String Description {get}
+    prop Boolean Developer {get}
+    prop IList`1 Documents {get}
+    prop Version FileVersion {get}
+    Void Find(Boolean forward)
+    Void Find()
+    prop String FindText {get}
+    ApplicationContext GetContext(SplashForm splash, Type[] comTypes)
+    ApplicationContext GetContext(Boolean showSplash, Type[] comTypes)
+    ApplicationContext GetContext(Type[] comTypes)
+    ICSCApp Initialize()
+    prop ICSCApp Instance {get;set}
+    prop Boolean Mdi {get;set}
+    IDocument NewDocument(Object data)
+    IDocument NewDocument()
+    IDocument OpenDocument()
+    IDocument OpenDocument(String path)
+    IDocument[] OpenDocuments(String[] paths)
+    Void Options()
+    prop String Product {get}
+    Void Register(CSCApp application)
+    Void RequestHelp(String topic)
+    Void SetProgress(Int32 progress, Int32 maxProgress)
+    Void SetStatusMessage(String text)
+    prop ApplicationSettingsBase Settings {get}
+    Void Show(IntPtr handle)
+    DialogResult ShowDialog(IntPtr handle)
+    Void TileViewsH()
+    Void TileViewsV()
+    prop String Trademark {get}
+    Void Unregister(CSCApp application)
+    prop String WorkingFolder {get;set}
+    prop String Xml {get;set}
+### class CSCWorld.Common.CSCApplication.CSCApp`1  
+### class CSCWorld.Common.CSCApplication.CSCAppInterop GUID=1C33E85D-5CEA-4864-BFD0-BA6F28D19C3C 
+    Void Activate()
+    Void CloseAllDocuments()
+    prop Int32 DocumentCount {get}
+    IDocInterop Open(String path)
+    Boolean Quit()
+    Void Show(IntPtr handle)
+    DialogResult ShowDialog(IntPtr handle)
+    prop String Xml {get;set}
+### class CSCWorld.Common.CSCApplication.CSCAppInterop`1  
+### class CSCWorld.Common.CSCApplication.CSCApplicationEventLogTraceListener  
+    Void TraceData(TraceEventCache eventCache, String source, TraceEventType eventType, Int32 id, Object[] data)
+    Void TraceData(TraceEventCache eventCache, String source, TraceEventType eventType, Int32 id, Object data)
+    Void TraceEvent(TraceEventCache eventCache, String source, TraceEventType eventType, Int32 id, String format, Object[] args)
+    Void TraceEvent(TraceEventCache eventCache, String source, TraceEventType eventType, Int32 id, String message)
+    Void Write(String message)
+    Void WriteLine(String message)
+### class CSCWorld.Common.CSCApplication.Documents.DocInterop`1 GUID=30E0DF75-2FAF-486E-A394-BC85B9B938BA 
+    Boolean Close()
+### class CSCWorld.Common.CSCApplication.Documents.DocModel  
+    prop String Title {get}
+### class CSCWorld.Common.CSCApplication.Documents.Document`1  
+    prop Boolean CanRedo {get}
+    prop Boolean CanUndo {get}
+    Void Copy([opt] Object itemToCopy)
+    Void Cut([opt] Object itemToCut)
+    Void EndMacroCommand()
+    DocView NewView()
+    Void Paste([opt] Object itemToPaste)
+    Void Print()
+    Void PrintPreview()
+    Void Redo()
+    prop String SelectedText {get}
+    Void StartMacroCommand()
+    Void Undo()
+### class CSCWorld.Common.CSCApplication.Documents.DocView  
+    prop CommandUI ActionCopy {get}
+    prop CommandUI ActionCut {get}
+    prop CommandUI ActionNewView {get}
+    prop CommandUI ActionPaste {get}
+    prop CommandUI ActionPrint {get}
+    prop CommandUI ActionPrintPreview {get}
+    prop CommandUI ActionRedo {get}
+    prop CommandUI ActionSave {get}
+    prop CommandUI ActionSaveAs {get}
+    prop CommandUI ActionSaveAsCloud {get}
+    prop CommandUI ActionUndo {get}
+    prop IDocument Document {get}
+    prop String SelectedText {get}
+    prop Object Selection {get}
+### interface CSCWorld.Common.CSCApplication.Documents.IDocInterop GUID=859F72C0-CDC3-4CE8-A26C-EC040ED4449B 
+    Boolean Close()
+### interface CSCWorld.Common.CSCApplication.Documents.IDocument  
+    prop Boolean CanRedo {get}
+    prop Boolean CanUndo {get}
+    Void Copy([opt] Object itemToCopy)
+    Void Cut([opt] Object itemToCut)
+    Void EndMacroCommand()
+    Boolean Find(CancellationToken token)
+    DocView NewView()
+    Void Paste([opt] Object itemToPaste)
+    Void Print()
+    Void PrintPreview()
+    Void Redo()
+    prop String SelectedText {get}
+    Void StartMacroCommand()
+    Void Undo()
+### interface CSCWorld.Common.CSCApplication.Documents.ISerializableDocInterop GUID=80E2BD5B-2792-4021-BC8B-5930505ABAFB 
+    Boolean Close()
+    Boolean Save()
+    Boolean SaveAs(String path)
+### interface CSCWorld.Common.CSCApplication.Documents.ISerializableDocument  
+    prop String FilePath {get}
+    prop Boolean Modified {get}
+    Boolean Save()
+    Boolean SaveAs(String path)
+    Boolean SaveAs()
+### class CSCWorld.Common.CSCApplication.Documents.SerializableDocInterop GUID=1AE21B8A-10AB-4C6F-81CB-0B7578FBF0BC 
+    Boolean Save()
+    Boolean SaveAs(String path)
+### class CSCWorld.Common.CSCApplication.Documents.SerializableDocModel  
+    prop String FilePath {get}
+    MemoryStream GetStreamData()
+    prop Boolean Modified {get}
+    prop String Title {get}
+### class CSCWorld.Common.CSCApplication.Documents.SerializableDocument`1  
+    prop String FilePath {get}
+    prop Boolean Modified {get}
+    Boolean Save()
+    Boolean SaveAs(String path)
+    Boolean SaveAs()
+### class CSCWorld.Common.CSCApplication.Documents.XmlSerializableDocModel  
+    XmlSchema GetSchema()
+    Void ReadXml(XmlReader reader)
+    Void WriteXml(XmlWriter writer)
+### class CSCWorld.Common.CSCApplication.Documents.XmlSerializableDocument`1  
+    XmlSchema GetSchema()
+    Void ReadXml(XmlReader reader)
+    Void WriteXml(XmlWriter writer)
+### class CSCWorld.Common.CSCApplication.DragDrop.DragDropHelper  
+### class CSCWorld.Common.CSCApplication.DragDrop.DragDropImageHelper  
+    prop Int32 Index {get;set}
+    Void SetKey(String key)
+    Boolean SetPosition(Point position)
+    Boolean SetVisible(Boolean visible)
+### class CSCWorld.Common.CSCApplication.DragDrop.DragDropManager  
+    Void Initialize(DragDropHelper helper)
+    Void InitializeDragDrop(TreeView treeView, [opt] Boolean allowDrop)
+    Void InitializeDragDrop(ListView listView, [opt] Boolean allowDrop)
+    Void InitializeDragDrop(Control control, [opt] Boolean allowDrop)
+### class CSCWorld.Common.CSCApplication.DragDrop.ExtendedItemDragEventArgs  
+    prop DragDropEffects AllowedEffects {get;set}
+    prop IDataObject Data {get;set}
+### class CSCWorld.Common.CSCApplication.ExceptionHandling.ActionException  
+### class CSCWorld.Common.CSCApplication.ExceptionHandling.AppMessageExceptionHandler  
+    Exception HandleException(Exception exception, Guid handlingInstanceId)
+### class CSCWorld.Common.CSCApplication.ExceptionHandling.ExceptionHandlerCore  
+    Exception HandleException(Exception exception, Guid handlingInstanceId)
+### class CSCWorld.Common.CSCApplication.ExceptionHandling.ExceptionPolicies  
+    Boolean HandleWithActionPolicy(Exception actionException)
+    Boolean HandleWithInitializationPolicy(Exception exception)
+    Boolean HandleWithInvalidXmlPolicy(Exception exception)
+    Boolean HandleWithPolicy(Exception exception, String policyName)
+    Void HandleWithUnhandledExceptionPolicy(Exception unhandledException)
+### class CSCWorld.Common.CSCApplication.ExceptionHandling.InvalidXmlHandler  
+    Exception HandleException(Exception exception, Guid handlingInstanceId)
+### class CSCWorld.Common.CSCApplication.FindData  
+    Boolean Contains(String text)
+    prop Nullable`1 FinishedDocument {get;set}
+    prop Boolean Forward {get;set}
+    TType GetPosition(IDocument document)
+    TType GetStartPosition(IDocument document, TType currentPosition)
+    prop Boolean MatchCase {get;set}
+    prop String Text {get;set}
+### interface CSCWorld.Common.CSCApplication.IApplicationInfo  
+    prop Version AssemblyVersion {get}
+    prop String Company {get}
+    prop String Copyright {get}
+    prop String Description {get}
+    prop Boolean Developer {get}
+    prop Version FileVersion {get}
+    prop Boolean Mdi {get;set}
+    prop String Product {get}
+    prop ApplicationSettingsBase Settings {get}
+    prop String Title {get}
+    prop String Trademark {get}
+    prop String WorkingFolder {get;set}
+### interface CSCWorld.Common.CSCApplication.ICSCApp  
+    Void About()
+    Void ArrangeViews()
+    Void CascadeViews()
+    Void ClearProgress()
+    Void CloseAllDocuments()
+    prop IDocument CurrentDocument {get}
+    prop IList`1 Documents {get}
+    Void Find()
+    Void Find(Boolean forward)
+    prop String FindText {get}
+    IDocument NewDocument(Object data)
+    IDocument NewDocument()
+    IDocument OpenDocument(String path)
+    IDocument OpenDocument()
+    IDocument[] OpenDocuments(String[] paths)
+    Void Options()
+    Void SetProgress(Int32 progress, Int32 maxProgress)
+    Void SetStatusMessage(String text)
+    Void Show([opt] IntPtr handle)
+    DialogResult ShowDialog(IntPtr handle)
+    Void TileViewsH()
+    Void TileViewsV()
+    prop String Xml {get;set}
+### interface CSCWorld.Common.CSCApplication.ICSCAppEvents GUID=EC13CE9D-64AB-41EB-AD8A-DC3DB65C57F1 
+    Void OnActivated()
+    Void OnClosed(DialogResult result)
+### interface CSCWorld.Common.CSCApplication.ICSCAppInterop GUID=02347464-55F6-4F43-AD43-D31533DA864F 
+    Void Activate()
+    Void CloseAllDocuments()
+    prop Int32 DocumentCount {get}
+    IDocInterop Open(String path)
+    Boolean Quit()
+    Void Show(IntPtr handle)
+    DialogResult ShowDialog(IntPtr handle)
+    prop String Xml {get;set}
+### interface CSCWorld.Common.CSCApplication.IFileTypeRegistrationInformation  
+    prop ICollection`1 Commands {get}
+    prop String Description {get}
+    prop String Extension {get}
+    prop String Icon {get}
+    prop String ProgId {get}
+    prop Boolean UnregisterExtension {get}
+    prop Boolean UnregisterProgId {get}
+### interface CSCWorld.Common.CSCApplication.IFindPosition  
+    prop String Text {get}
+### interface CSCWorld.Common.CSCApplication.IModel  
+    prop String Title {get}
+### interface CSCWorld.Common.CSCApplication.IPresenter  
+    Void Activate()
+    Boolean Close()
+    prop String Title {get}
+### interface CSCWorld.Common.CSCApplication.IRegistrationInformation  
+    prop ICollection`1 FileTypesInfo {get}
+    prop IStartWizardRegistrationInformation StartWizInfo {get}
+### interface CSCWorld.Common.CSCApplication.ISearchableView  
+    prop IFindPosition CurrentFindPosition {get;set}
+    IFindPosition Find(CancellationToken token, IFindPosition start)
+### interface CSCWorld.Common.CSCApplication.ISearchableView`1  
+    prop TFindPosition CurrentFindPosition {get;set}
+### interface CSCWorld.Common.CSCApplication.IShellCommand  
+    prop String Command {get}
+    prop String Id {get}
+    prop String Label {get}
+### interface CSCWorld.Common.CSCApplication.IStartWizardRegistrationInformation  
+    prop String Args {get}
+    prop String Cmd {get}
+    prop String Description {get}
+    prop String Icon {get}
+    prop String Title {get}
+### class CSCWorld.Common.CSCApplication.LoggingPolicies  
+    Void LogAction(String actionName)
+    Void LogDevelopmentMessage(String message)
+### class CSCWorld.Common.CSCApplication.MruHandler  
+    Void Add(String path)
+### class CSCWorld.Common.CSCApplication.Presenter`2  
+    Void Activate()
+    Boolean Close()
+    prop String Title {get}
+### class CSCWorld.Common.CSCApplication.ProgressEventArgs  
+    prop Boolean Enabled {get}
+    prop Int32 Max {get}
+    prop Int32 Progress {get}
+### class CSCWorld.Common.CSCApplication.SplashForm  
+### class CSCWorld.Common.CSCApplication.ToolStripMruItem  
+    prop BindingContext BindingContext {get;set}
+    prop Int32 CompactVersionLength {get;set}
+    prop ControlBindingsCollection DataBindings {get;set}
+    prop String Extensions {get;set}
+    prop String FileNotFoundMessage {get;set}
+    prop String FileNotFoundTitle {get;set}
+    prop String Files {get;set}
+    prop Int32 MaxItems {get;set}
+    prop Boolean ShowCompactVersion {get;set}
+### class CSCWorld.Common.CSCApplication.View  
+    prop String FormLocationSetting {get;set}
+    prop String FormSizeSetting {get;set}
+    prop String FormStateSetting {get;set}
+## Tedds.RtfToPdfIA.dll  (Tedds.RtfToPdfIA, Version=27.0.1.19, Culture=neutral, PublicKeyToken=null)
+### interface Tekla.Structural.InteropAssemblies.RtfToPdf.IRtfToPdf GUID=EB2C2D68-CE5A-4BB5-80B6-2783EEC1A6A6 
+    String CreatePdf(String rtf, [opt] Boolean convertEmftoBmp, [opt] Int32 nEmftoBmpScale)
+    Void CreatePdfFile(String rtf, String filePath, [opt] Boolean convertEmftoBmp, [opt] Int32 nEmftoBmpScale)
+### interface Tekla.Structural.InteropAssemblies.RtfToPdf.RtfToPdf GUID=EB2C2D68-CE5A-4BB5-80B6-2783EEC1A6A6 CoClass=Tekla.Structural.InteropAssemblies.RtfToPdf.RtfToPdfClass
+### class Tekla.Structural.InteropAssemblies.RtfToPdf.RtfToPdfClass GUID=429C09A1-8C62-40DB-A6B4-53CFD9663E12 
+    String CreatePdf(String rtf, [opt] Boolean convertEmftoBmp, [opt] Int32 nEmftoBmpScale)
+    Void CreatePdfFile(String rtf, String filePath, [opt] Boolean convertEmftoBmp, [opt] Int32 nEmftoBmpScale)
+## Tedds.ExpressoLibIA.dll  (Tedds.ExpressoLibIA, Version=27.0.1.19, Culture=neutral, PublicKeyToken=null)
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL___MIDL_itf_ExpressoLib_0000_0000_0001  
+    eotInvalid=0, eotDouble=10, eotTextExpr=11, eotDataLibraryItem=12, eotFileASCII=13, eotError=14, eotTextRTF=15, eotTextExprEnhanced=16, eotFileRTF=19, eotEMF=30
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL___MIDL_itf_ExpressoLib_0001_0070_0001  
+    EXPRVALUE_E_TYPE_INVALID=-2147220353, EXPRVALUE_E_VALUE_INVALID=-2147220352, EXPRVALUE_E_CLIP_OPEN=-2147220351
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL___MIDL_itf_ExpressoLib_0001_0070_0002  
+    evtInvalid=0, evtDimReal=1, evtString=2, evtExpression=3
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL___MIDL_itf_ExpressoLib_0001_0070_0003  
+    EXPRVALUE_DISPID_VALUE=1, EXPRVALUE_DISPID_TYPE=2, EXPRVALUE_DISPID_PARENT=3, EXPRVALUE_DISPID_PROPERTYNOTIFYSINK=4, EXPRVALUE_DISPID_COPY=5, EXPRVALUE_DISPID_SETINVALID=6, EXPRVALUE_DISPID_SETSTRING=7, EXPRVALUE_DISPID_SETDIMVALUE=8, EXPRVALUE_DISPID_SETNUMBER=9, EXPRVALUE_DISPID_SETEXPRESSION=10
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL_IExpresso_0002  
+    emiNone=0, emiWarning=1, emiInfo=2, emiQuestion=3, emiError=4
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL_IExpresso_0003  
+    eooDiscard=0, eooAppend=1, eooReplace=2
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL_IExpresso_0004  
+    esContinue=0, esAbort=1, esInterrupt=2
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL_IExpresso_0005  
+    edtClipboard=0, edtFile=1, edtCommand=2, edtScript=3, edtInterface=4, edtInvalid=-1
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL_IExpresso_0007  
+    eeoShowAll=0, eeoHideContinue=1, eeoHideAbort=2, eeoShowInterrupt=3, eeoHideInterrupt=4, eeoShowAbort=5, eeoShowContinue=6, eeoHideAll=7
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL_IExpresso_0008  
+    eltShow=1, eltMessage=2, eltError=3, eltInput=4, eltCall=5, eltNewVariable=6, eltModifyVariable=7, eltSection=8, eltShellExecute=9, eltUser=10, eltWarning=11, eltEvalCalcItem=12
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL_IExprOverwrite_0001  
+    eorCancel=2, eorOverwrite=6, eorNo=7, eorOverwriteAll=12, eorNoToAll=13
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.__MIDL_IExprVariableFile_0002  
+    evfTEDDSFORWORD=0, evfLAS=1, evfDATAGRAPH=2, evfDATATABLE=3, evfSECTIONDESIGNER=4, evfSKETCHVIEW=5, evfTEDDS=6, evfTEDDSSTARTWIZARD=7, evfTEDDSLITE=8, evfSYSTEM=9, evfEXPRESSIONPAD=10, evfTEDDSTRIAL=11, evfCALCDESIGNER=12, evfINTERFACEDESIGNER=13, evfTEDDSEDUCATION=14, evfTEDDSFORWORDEDUCATION=15, evfTEDDSPARTNER=16, evfTEDDSFORWORDPARTNER=17, evfTEDDSFORWORDTRIAL=18, evfTEDDSAPP_UNDEFINED=-1
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.ExprDataType  
+    edtClipboard=0, edtFile=1, edtCommand=2, edtScript=3, edtInterface=4, edtInvalid=-1
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprDimensions GUID=016B1031-A3FD-4A39-8DA9-0B3424682679 CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprDimensionsClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprDimensionsClass GUID=BE431534-281D-4930-9384-97BE2BABC977 
+    prop Double Degrees {get;set}
+    Boolean Dimensionless()
+    Void Get(out Double& Mass, out Double& Length, out Double& Time, out Double& Degrees)
+    Void InitExprDimensions(Object Parent, IExprDimensionsValidater pValidater, Double Mass, Double Length, Double Time, Double Degrees)
+    Boolean IsEqual(ExprDimensions Dimensions)
+    prop Double Length {get;set}
+    prop Double Mass {get;set}
+    prop Object Parent {get}
+    Void Set([opt] Double Mass, [opt] Double Length, [opt] Double Time, [opt] Double Degrees)
+    prop Double Time {get;set}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprDimValue GUID=8B6CBB9E-74DA-4792-A695-8F49FFF0F6BD CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprDimValueClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprDimValueClass GUID=F095B9E2-D8E5-41D9-82A1-485D30EF3631 
+    prop ExprDimensions Dimensions {get}
+    Void Get(out Double& Number, out Double& Mass, out Double& Length, out Double& Time, out Double& Degrees)
+    prop Double Number {get;set}
+    prop Object Parent {get}
+    prop IPropertyNotifySink PropertyNotifySink {get}
+    Void Set(Double Number, [opt] Double Mass, [opt] Double Length, [opt] Double Time, [opt] Double Degrees)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.Expresso GUID=F49CE25C-DE62-43FF-95B2-1D10351A2133 CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExpressoClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExpressoClass GUID=7F7372A5-2D78-48CF-8CEC-18E38B8F1686 
+    prop Int32 ActiveSectionID {get}
+    prop String ActiveSectionName {get}
+    Void AddDebugText(String Text)
+    Void AddLogText(ExprLogType Type, String Text)
+    Void AddOutputFieldResult(Object result, ExprOutputType Type)
+    Void Attach(Int64 InstanceHandle)
+    Void AttachInstance(Int64 lExprInst)
+    Void ClearUndo(Int32 UndoId)
+    Expresso Clone()
+    Void Close()
+    String ConvertExpressionFormat(String bstrExpressionIn, Int32 cDecimalSymbolIn, Int32 cListSepartorIn, Int32 cExpressionDelimiterIn, Int32 cDecimalSymbolOut, Int32 cListSepartorOut, Int32 cExpressionDelimiterOut)
+    prop Boolean DebugMode {get;set}
+    prop Boolean DebugTrace {get}
+    prop Int16 DecimalSymbol {get}
+    Void Detach(out Int64& plOldInstanceHandle)
+    prop IExprErrorHandler ErrorHandler {get;set}
+    prop ExprExpressoHandlerOption ErrorHandlerOptions {get;set}
+    Boolean EvaluateCondition(String Text)
+    Void EvaluateData(ClipData Data, Object DataFormat, ExprDataType DataType, [opt] ExprOutputOption OutputOption, [opt] out ExprOutputs& Outputs, [opt] out UInt16& OutputObjectId, [opt] String CustomData)
+    Void EvaluateDataFilter(ExprRTFFilter Filter, [opt] ExprOutputOption OutputOption, [opt] out ExprOutputs& Outputs)
+    ExprValue EvaluateExpression(String Expression)
+    Void EvaluateExpressions(String Text)
+    String EvaluateText(String Text)
+    prop Int16 ExpressionDelimiter {get}
+    Void InitInstance(Int64 lExprInst)
+    prop Int64 InstanceHandle {get}
+    prop Boolean IsChild {get}
+    Boolean IsOpen()
+    prop Boolean IsRoot {get}
+    prop Int16 ListSeparator {get}
+    Void Open(IExprErrorHandler ErrorHandler, IExprProgressHandler ProgressHandler)
+    Void Open2(IExprErrorHandler ErrorHandler, IExprProgressHandler ProgressHandler, SByte cDecimalSymbol, SByte cListSeparator, SByte cExpressionDelimiter)
+    Void Open3(IExprErrorHandler ErrorHandler, IExprProgressHandler ProgressHandler, IExprUndefinedVarHandler UndefinedVarHandler, SByte cDecimalSymbol, SByte cListSeparator, SByte cExpressionDelimiter)
+    Void Open4(IExprErrorHandler ErrorHandler, IExprProgressHandler ProgressHandler, IExprUndefinedVarHandler UndefinedVarHandler, ExprOptions options)
+    prop Int32 OwnerWnd {get;set}
+    prop Int32 PageHeight {get}
+    prop Int32 PageWidth {get}
+    prop Expresso Parent {get}
+    Void PopActiveCalcItem()
+    prop IExprProgressHandler ProgressHandler {get;set}
+    Void PushActiveCalcItem(String LibraryFileName, String ItemName, String ItemLongName, String ItemDescription, String ItemVersion, String ItemStatus, String ItemAuthor, DateTime ItemDate, ExprDataType DataType)
+    Void RaiseError(String bstrMessage)
+    Void RaiseErrorCode(Int32 errorCode, String bstrMessage)
+    Void ResetTimer()
+    prop Expresso Root {get}
+    Int32 SaveUndo()
+    String ShowMessage(String Text, [opt] String Title, [opt] ExprMsgIcon Icon, [opt] Object Default, [opt] String Button1, [opt] String Button2)
+    prop ExprStatus Status {get;set}
+    prop ExprVariableFile SystemVariableFile {get}
+    prop IExprUndefinedVarHandler UndefinedVarHandler {get;set}
+    Void Undo(Int32 UndoId)
+    prop ExprUnitFile UnitFile {get}
+    prop ExprVariableFile VariableFile {get}
+    prop Double Version {get}
+    prop Object WordApplication {get;set}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExpressoFactory GUID=A35F91B6-E72D-4580-9740-0F48BE96C394 CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExpressoFactoryClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExpressoFactoryClass GUID=69B04DBE-F620-4F45-9A7E-E70AA530F84C 
+    prop Expresso Active {get}
+    Expresso Create(Boolean LoadExtensionLibs)
+    Expresso Create2(Boolean LoadExtensionLibs, Object pWordApplication)
+    ExprValue CreateExprValue(Object Parent)
+    ExprValue CreateExprValueCStr(Object Parent, ref SByte& str)
+    ExprValue CreateExprValueDimValue(Object Parent, Double dValue, Double dMass, Double dLength, Double dTime, Double dDegrees)
+    ExprValue CreateExprValueString(Object Parent, String str)
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.ExprExpressoHandlerOption  
+    eeoShowAll=0, eeoHideContinue=1, eeoHideAbort=2, eeoShowInterrupt=3, eeoHideInterrupt=4, eeoShowAbort=5, eeoShowContinue=6, eeoHideAll=7
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.ExprLogType  
+    eltShow=1, eltMessage=2, eltError=3, eltInput=4, eltCall=5, eltNewVariable=6, eltModifyVariable=7, eltSection=8, eltShellExecute=9, eltUser=10, eltWarning=11, eltEvalCalcItem=12
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.ExprMsgIcon  
+    emiNone=0, emiWarning=1, emiInfo=2, emiQuestion=3, emiError=4
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOptions GUID=A26B4656-9AAE-4F60-9208-2B3A43A86E96 CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOptionsClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOptionsClass GUID=52B74507-1DA0-49E7-B6AE-F7728ED316DB 
+    prop SByte DecimalSymbol {get;set}
+    prop SByte ExpressionDelimiter {get;set}
+    prop SByte ListSeparator {get;set}
+    prop Boolean ReplaceSymbolAsteriskMultiply {get;set}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOutput GUID=7625641A-BFA3-4234-BA88-5B5DF5E13F7A CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOutputClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOutputClass GUID=37CACA69-CA0A-4B51-8043-A7E94AB09887 
+    Void Copy()
+    prop ExprValue ExprValue {get;set}
+    prop UInt16 ID {get;set}
+    prop UInt16 LineNumber {get;set}
+    prop ExprOutputType Type {get;set}
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOutputOption  
+    eooDiscard=0, eooAppend=1, eooReplace=2
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOutputs GUID=1AC016D3-FBBB-403B-8AC7-8F862A44DE7A CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOutputsClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOutputsClass GUID=EA0246EC-025E-42E1-8BE9-7A10AA4DD862 
+    ExprOutput Add(Int32 ID, Int32 LineNumber, ExprOutputType Type, ExprValue pValue)
+    Void Clear()
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    prop ExprOutput Item[Int32 Index] {get}
+    Void Remove(Object Item)
+    Void Replace(Object Item, ExprOutput ppOutput)
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOutputType  
+    eotInvalid=0, eotDouble=10, eotTextExpr=11, eotDataLibraryItem=12, eotFileASCII=13, eotError=14, eotTextRTF=15, eotTextExprEnhanced=16, eotFileRTF=19, eotEMF=30
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.ExprOverwriteResult  
+    eorCancel=2, eorOverwrite=6, eorNo=7, eorOverwriteAll=12, eorNoToAll=13
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.ExprStatus  
+    esContinue=0, esAbort=1, esInterrupt=2
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprUnit GUID=A780D7D0-43E9-47D2-84E2-51EF8479041D CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprUnitClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprUnitClass GUID=7250FF68-93A2-4509-8804-0440A3A43462 
+    prop Double BaseUnitFactor {get;set}
+    prop ExprDimensions Dimensions {get}
+    prop String Name {get}
+    prop ExprUnits Parent {get}
+    prop Boolean ReadOnly {get}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprUnitFile GUID=71313BD4-77E6-410E-999C-A474BEDC2906 CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprUnitFileClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprUnitFileClass GUID=8EFDED86-414F-47AF-87C6-73C674AEF72F 
+    Void Attach(Int64 InstanceHandle, Boolean ReadOnly)
+    Void Close()
+    Void Detach(out Int64& InstanceHandle)
+    prop String FullName {get;set}
+    prop Boolean IsOpen {get}
+    prop String Name {get}
+    Void Open([opt] String FullName, [opt] Boolean ReadOnly)
+    prop String Path {get}
+    prop Boolean ReadOnly {get}
+    prop ExprUnits Units {get}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprUnits GUID=173CD3F2-4AF8-463B-AD4E-629C948811EA CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprUnitsClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprUnitsClass GUID=77E31DC6-4A89-4FF3-B453-7E03DCDC7868 
+    ExprUnit Add(String Name, [opt] Int32 Mass, [opt] Int32 Length, [opt] Int32 Time, [opt] Int32 Degrees, [opt] Double BaseUnitFactor)
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    prop Int64 InstanceHandle {get;set}
+    prop ExprUnit Item[String bstrName] {get}
+    prop ExprUnitFile Parent {get}
+    prop Boolean ReadOnly {get}
+    Void Remove(String bstrName)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprValue GUID=AA38B4C8-25EA-42E1-9741-3EEC0D171A15 CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprValueClass
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.EXPRVALUE_DISPIDS  
+    EXPRVALUE_DISPID_VALUE=1, EXPRVALUE_DISPID_TYPE=2, EXPRVALUE_DISPID_PARENT=3, EXPRVALUE_DISPID_PROPERTYNOTIFYSINK=4, EXPRVALUE_DISPID_COPY=5, EXPRVALUE_DISPID_SETINVALID=6, EXPRVALUE_DISPID_SETSTRING=7, EXPRVALUE_DISPID_SETDIMVALUE=8, EXPRVALUE_DISPID_SETNUMBER=9, EXPRVALUE_DISPID_SETEXPRESSION=10
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.EXPRVALUE_HRESULTS  
+    EXPRVALUE_E_TYPE_INVALID=-2147220353, EXPRVALUE_E_VALUE_INVALID=-2147220352, EXPRVALUE_E_CLIP_OPEN=-2147220351
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprValueClass GUID=728E2AB4-96E2-4C71-91CE-413349828F5C 
+    Void Copy(UInt32 ClipboardTextFormat)
+    Void InitExprDimValue(Object Parent, Double Value, Double Mass, Double Length, Double Time, Double Degrees)
+    Void InitExprValue(Object Parent, ExprValueType Type, Object Value, Double Mass, Double Length, Double Time, Double Degrees)
+    Void InitExprValueCStr(Object Parent, ExprValueType Type, ref SByte& psz)
+    Void InitExprValueInvalid(Object Parent)
+    Void InitExprValueString(Object Parent, ExprValueType Type, String bstr)
+    prop Object Parent {get}
+    prop IPropertyNotifySink PropertyNotifySink {get}
+    Void SetDimValue(Double dValue, Double dMass, Double dLength, Double dTime, Double dDegrees)
+    Void SetExpression(String string)
+    Void SetInvalid()
+    Void SetNumber(Double dValue)
+    Void SetString(String string)
+    prop ExprValueType Type {get;set}
+    prop Object Value {get;set}
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.ExprValueType  
+    evtInvalid=0, evtDimReal=1, evtString=2, evtExpression=3
+### enum Tekla.Structural.InteropAssemblies.ExpressoLib.EXPRVARFILE_TEDDSAPP  
+    evfTEDDSFORWORD=0, evfLAS=1, evfDATAGRAPH=2, evfDATATABLE=3, evfSECTIONDESIGNER=4, evfSKETCHVIEW=5, evfTEDDS=6, evfTEDDSSTARTWIZARD=7, evfTEDDSLITE=8, evfSYSTEM=9, evfEXPRESSIONPAD=10, evfTEDDSTRIAL=11, evfCALCDESIGNER=12, evfINTERFACEDESIGNER=13, evfTEDDSEDUCATION=14, evfTEDDSFORWORDEDUCATION=15, evfTEDDSPARTNER=16, evfTEDDSFORWORDPARTNER=17, evfTEDDSFORWORDTRIAL=18, evfTEDDSAPP_UNDEFINED=-1
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariable GUID=B16C148D-53EE-4A8A-B70C-B42FBF51EE23 CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableClass GUID=A2D19900-2A63-44CD-8BD4-DF2F5F3D10EA 
+    prop Int32 Attributes {get;set}
+    prop ExprValue ExprValue {get;set}
+    prop Boolean Hidden {get;set}
+    Void InitExprVariable(Int64 HSV, ExprVariables Parent, Boolean ReadOnly, String Name, Int32 SectionID, Int32 Attributes, ExprValueType Type, Object Value, Double Mass, Double Length, Double Time, Double Degrees)
+    prop String Name {get}
+    prop ExprVariables Parent {get}
+    prop Boolean Promoted {get;set}
+    prop IPropertyNotifySink PropertyNotifySink {get}
+    prop Boolean ReadOnly {get;set}
+    prop Boolean SaveAsExpression {get;set}
+    prop Int32 SectionID {get}
+    Void SetAttributes(Object newVal)
+    prop Boolean Temporary {get;set}
+    Void Write()
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableFile GUID=E63BF399-4E88-490A-824D-827D8E576B7D CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableFileClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableFileClass GUID=4F65AEEA-1301-4929-A99A-547741049DCA 
+    Void Attach(Int64 InstanceHandle, Boolean ReadOnly)
+    Void Clean(String FileName, Object SectionIds)
+    Void ClearUndo(Int32 UndoId)
+    Void Close()
+    Void DeleteTempVariables()
+    Int64 Detach()
+    ExprVariable FindVariable(String Name, Int32 SectionID)
+    prop String FullName {get;set}
+    String GetXml(EXPRVARFILE_TEDDSAPP eApplication)
+    String GetXml2(EXPRVARFILE_TEDDSAPP eApplication, Boolean bIncludeTemporary)
+    String GetXml3(EXPRVARFILE_TEDDSAPP eApplication, Boolean bIncludeTemporary, Boolean bIncludeModifiedAttribute)
+    Boolean ImportXml(String xml, EXPRVARFILE_TEDDSAPP eApplication, IExprOverwrite pOverwrite)
+    Void InitExprVariableFile(Int32 OwnerWnd, IExprErrorHandler ErrorHandler)
+    prop Int64 InstanceHandle {get}
+    Boolean IsHiddenVarName(String Name)
+    prop Boolean IsOpen {get}
+    Boolean IsTempVarName(String Name)
+    prop String Name {get}
+    Void Open([opt] String FileName, [opt] Boolean ReadOnly)
+    Void Open2([opt] String FileName, [opt] EXPRVARFILE_TEDDSAPP eApplication, [opt] Boolean ReadOnly)
+    prop Int32 OwnerWnd {get;set}
+    prop String Path {get}
+    prop Boolean ReadOnly {get}
+    prop ExprVariableSections Sections {get}
+    Boolean SetXml(String newXml, EXPRVARFILE_TEDDSAPP eApplication)
+    prop Int32 SynchronizationCode {get;set}
+    Void Undo(Int32 UndoId)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableFileFactory GUID=E4A4A021-6269-4234-BF2F-AA006A853243 CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableFileFactoryClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableFileFactoryClass GUID=1F6B3F6B-F09E-4AFC-975D-7586FB44FD1A 
+    ExprVariableFile Create(Int32 OwnerWnd, IExprErrorHandler ErrorHandler)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariables GUID=ADBB26B1-B457-43FE-9255-E1AADF2D8E8A CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariablesClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariablesClass GUID=F7B3E5F4-7CB2-4604-A719-CFB75154E928 
+    ExprVariable Add(String Name, [opt] ExprValueType Type, [opt] Object Value, [opt] Double Mass, [opt] Double Length, [opt] Double Time, [opt] Double Degrees)
+    ExprVariable Add2(String Name, [opt] ExprValueType Type, [opt] Object Value, [opt] Double Mass, [opt] Double Length, [opt] Double Time, [opt] Double Degrees, [opt] Int32 Attributes)
+    ExprVariable Add3(String Name, [opt] ExprValueType Type, [opt] Object Value, [opt] Double Mass, [opt] Double Length, [opt] Double Time, [opt] Double Degrees, [opt] Int32 Attributes, [opt] Boolean IsSerializing)
+    ExprVariable AddDimReal(String Name, Double Value, Double Mass, Double Length, Double Time, Double Degrees, [opt] Int32 Attributes)
+    ExprVariable AddExpression(String Name, String Expression, [opt] Int32 Attributes)
+    ExprVariable AddExprValue(String Name, ExprValue Value)
+    ExprVariable AddExprValue2(String Name, ExprValue Value, Object Attributes)
+    ExprVariable AddString(String Name, String Value, [opt] Int32 Attributes)
+    Void Clear()
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    Void InitExprVariables(Int64 HSV, ExprVariableSection Parent, Boolean ReadOnly)
+    prop Int64 InstanceHandle {get;set}
+    prop ExprVariable Item[String bstrName] {get}
+    prop ExprVariableSection Parent {get;set}
+    prop Boolean ReadOnly {get;set}
+    Void Remove(String bstrName)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableSection GUID=54CF2973-88A5-4189-92A5-91BC87B6FBDD CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableSectionClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableSectionClass GUID=F7AC331B-8807-46D7-B0EF-30967585DFE7 
+    String GetXml()
+    String GetXml2(String Name)
+    prop Int32 ID {get;set}
+    Void InitExprVariableSection(Int64 HSV, ExprVariableSections Parent, Boolean ReadOnly, Int32 SectionID)
+    prop Int64 InstanceHandle {get;set}
+    prop ExprVariableSections Parent {get;set}
+    prop Boolean ReadOnly {get;set}
+    Int32 SaveUndo()
+    Void SetXml(String newXml)
+    Void SetXml2(String newXml, IExprOverwrite pOverwrite, out String& pSourceName)
+    prop ExprVariables Variables {get}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableSections GUID=3D032E66-4911-4490-BAC4-4E215A6D0299 CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableSectionsClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.ExprVariableSectionsClass GUID=CBBBD2FE-3E99-4247-B00B-27B4E9C21B84 
+    ExprVariableSection Add()
+    ExprVariableSection Add2(Int32 ID)
+    Void Clear()
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    Void InitExprVariableSections(Int64 HSV, ExprVariableFile Parent, Boolean ReadOnly)
+    prop Int64 InstanceHandle {get;set}
+    prop ExprVariableSection Item[Int32 SectionID] {get}
+    prop ExprVariableFile Parent {get;set}
+    prop Boolean ReadOnly {get;set}
+    Void Remove(Int32 lID)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprDimensions GUID=016B1031-A3FD-4A39-8DA9-0B3424682679 
+    prop Double Degrees {get;set}
+    Boolean Dimensionless()
+    Void Get(out Double& Mass, out Double& Length, out Double& Time, out Double& Degrees)
+    Boolean IsEqual(ExprDimensions Dimensions)
+    prop Double Length {get;set}
+    prop Double Mass {get;set}
+    prop Object Parent {get}
+    Void Set([opt] Double Mass, [opt] Double Length, [opt] Double Time, [opt] Double Degrees)
+    prop Double Time {get;set}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprDimensionsConstruct GUID=771C3B2B-C8F7-4705-A725-B54068BF4A1E 
+    Object CreateExprDimensions(Object Parent, IExprDimensionsValidater pValidater, Double Mass, Double Length, Double Time, Double Degrees, ref Guid& Riid)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprDimensionsInitialize GUID=6D2375E3-6E9B-4407-9F6F-E204B74D7291 
+    Void InitExprDimensions(Object Parent, IExprDimensionsValidater pValidater, Double Mass, Double Length, Double Time, Double Degrees)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprDimensionsValidater GUID=C914B73B-A6C7-433C-867B-118DAA71E957 
+    Boolean Validate(Double Mass, Double Length, Double Time, Double Degrees)
+    Boolean ValidateDegrees(Double Degrees)
+    Boolean ValidateLength(Double Length)
+    Boolean ValidateMass(Double Mass)
+    Boolean ValidateTime(Double Time)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprDimValue GUID=8B6CBB9E-74DA-4792-A695-8F49FFF0F6BD 
+    prop ExprDimensions Dimensions {get}
+    Void Get(out Double& Number, out Double& Mass, out Double& Length, out Double& Time, out Double& Degrees)
+    prop Double Number {get;set}
+    prop Object Parent {get}
+    prop IPropertyNotifySink PropertyNotifySink {get}
+    Void Set(Double Number, [opt] Double Mass, [opt] Double Length, [opt] Double Time, [opt] Double Degrees)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprDimValueConstruct GUID=78AD28AB-908D-47D9-A7B9-BCE1CADDD395 
+    Object CreateExprDimValue(Object Parent, Double Value, Double Mass, Double Length, Double Time, Double Degrees, ref Guid& Riid)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprDimValueInitialize GUID=D345BECE-7F7F-4B6F-B309-E7DE4CF30CED 
+    Void InitExprDimValue(Object Parent, Double Value, Double Mass, Double Length, Double Time, Double Degrees)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExpresso GUID=F49CE25C-DE62-43FF-95B2-1D10351A2133 
+    prop Int32 ActiveSectionID {get}
+    prop String ActiveSectionName {get}
+    Void AddDebugText(String Text)
+    Void AddLogText(ExprLogType Type, String Text)
+    Void AddOutputFieldResult(Object result, ExprOutputType Type)
+    Void Attach(Int64 InstanceHandle)
+    Void ClearUndo(Int32 UndoId)
+    Expresso Clone()
+    Void Close()
+    String ConvertExpressionFormat(String bstrExpressionIn, Int32 cDecimalSymbolIn, Int32 cListSepartorIn, Int32 cExpressionDelimiterIn, Int32 cDecimalSymbolOut, Int32 cListSepartorOut, Int32 cExpressionDelimiterOut)
+    prop Boolean DebugMode {get;set}
+    prop Boolean DebugTrace {get}
+    prop Int16 DecimalSymbol {get}
+    Void Detach(out Int64& plOldInstanceHandle)
+    prop IExprErrorHandler ErrorHandler {get;set}
+    prop ExprExpressoHandlerOption ErrorHandlerOptions {get;set}
+    Boolean EvaluateCondition(String Text)
+    Void EvaluateData(ClipData Data, Object DataFormat, ExprDataType DataType, [opt] ExprOutputOption OutputOption, [opt] out ExprOutputs& Outputs, [opt] out UInt16& OutputObjectId, [opt] String CustomData)
+    Void EvaluateDataFilter(ExprRTFFilter Filter, [opt] ExprOutputOption OutputOption, [opt] out ExprOutputs& Outputs)
+    ExprValue EvaluateExpression(String Expression)
+    Void EvaluateExpressions(String Text)
+    String EvaluateText(String Text)
+    prop Int16 ExpressionDelimiter {get}
+    prop Int64 InstanceHandle {get}
+    prop Boolean IsChild {get}
+    Boolean IsOpen()
+    prop Boolean IsRoot {get}
+    prop Int16 ListSeparator {get}
+    Void Open(IExprErrorHandler ErrorHandler, IExprProgressHandler ProgressHandler)
+    Void Open2(IExprErrorHandler ErrorHandler, IExprProgressHandler ProgressHandler, SByte cDecimalSymbol, SByte cListSeparator, SByte cExpressionDelimiter)
+    Void Open3(IExprErrorHandler ErrorHandler, IExprProgressHandler ProgressHandler, IExprUndefinedVarHandler UndefinedVarHandler, SByte cDecimalSymbol, SByte cListSeparator, SByte cExpressionDelimiter)
+    Void Open4(IExprErrorHandler ErrorHandler, IExprProgressHandler ProgressHandler, IExprUndefinedVarHandler UndefinedVarHandler, ExprOptions options)
+    prop Int32 OwnerWnd {get;set}
+    prop Int32 PageHeight {get}
+    prop Int32 PageWidth {get}
+    prop Expresso Parent {get}
+    Void PopActiveCalcItem()
+    prop IExprProgressHandler ProgressHandler {get;set}
+    Void PushActiveCalcItem(String LibraryFileName, String ItemName, String ItemLongName, String ItemDescription, String ItemVersion, String ItemStatus, String ItemAuthor, DateTime ItemDate, ExprDataType DataType)
+    Void RaiseError(String bstrMessage)
+    Void RaiseErrorCode(Int32 errorCode, String bstrMessage)
+    Void ResetTimer()
+    prop Expresso Root {get}
+    Int32 SaveUndo()
+    String ShowMessage(String Text, [opt] String Title, [opt] ExprMsgIcon Icon, [opt] Object Default, [opt] String Button1, [opt] String Button2)
+    prop ExprStatus Status {get;set}
+    prop ExprVariableFile SystemVariableFile {get}
+    prop IExprUndefinedVarHandler UndefinedVarHandler {get;set}
+    Void Undo(Int32 UndoId)
+    prop ExprUnitFile UnitFile {get}
+    prop ExprVariableFile VariableFile {get}
+    prop Double Version {get}
+    prop Object WordApplication {get;set}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExpressoConstruct GUID=B3C45E80-644C-4073-A609-AB26DC7CED11 
+    Object AttachExpresso(Int64 ExpressoInstance, ref Guid& Riid)
+    Object CreateExpresso(Boolean LoadExtensionLibs, ref Guid& Riid)
+    Object CreateExpressoClone(Int64 ExpressoInstance, ref Guid& Riid)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExpressoFactory GUID=A35F91B6-E72D-4580-9740-0F48BE96C394 
+    prop Expresso Active {get}
+    Expresso Create(Boolean LoadExtensionLibs)
+    Expresso Create2(Boolean LoadExtensionLibs, Object pWordApplication)
+    ExprValue CreateExprValue(Object Parent)
+    ExprValue CreateExprValueCStr(Object Parent, ref SByte& str)
+    ExprValue CreateExprValueDimValue(Object Parent, Double dValue, Double dMass, Double dLength, Double dTime, Double dDegrees)
+    ExprValue CreateExprValueString(Object Parent, String str)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExpressoInitialize GUID=31971DDA-D265-4FA2-911F-1A5E592C0A26 
+    Void AttachInstance(Int64 lExprInst)
+    Void InitInstance(Int64 lExprInst)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprOptions GUID=A26B4656-9AAE-4F60-9208-2B3A43A86E96 
+    prop SByte DecimalSymbol {get;set}
+    prop SByte ExpressionDelimiter {get;set}
+    prop SByte ListSeparator {get;set}
+    prop Boolean ReplaceSymbolAsteriskMultiply {get;set}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprOutput GUID=7625641A-BFA3-4234-BA88-5B5DF5E13F7A 
+    Void Copy()
+    prop ExprValue ExprValue {get;set}
+    prop UInt16 ID {get;set}
+    prop UInt16 LineNumber {get;set}
+    prop ExprOutputType Type {get;set}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprOutputs GUID=1AC016D3-FBBB-403B-8AC7-8F862A44DE7A 
+    ExprOutput Add(Int32 ID, Int32 LineNumber, ExprOutputType Type, ExprValue pValue)
+    Void Clear()
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    prop ExprOutput Item[Int32 Index] {get}
+    Void Remove(Object Item)
+    Void Replace(Object Item, ExprOutput ppOutput)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprOverwrite GUID=6CBC6B17-57A7-4A75-AE36-748A92968444 
+    ExprOverwriteResult ConfirmOverwrite(String Name, ExprOverwriteResult current)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprUndefinedVarHandler GUID=B1BDAC57-3A4B-4E66-857D-8E7603602F25 
+    Void Undefined(Int32 Window, Expresso pExresso, String Name, String Section, UInt32 SectionID)
+    prop IntPtr UndefinedVarProc {get;set}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprUnit GUID=A780D7D0-43E9-47D2-84E2-51EF8479041D 
+    prop Double BaseUnitFactor {get;set}
+    prop ExprDimensions Dimensions {get}
+    prop String Name {get}
+    prop ExprUnits Parent {get}
+    prop Boolean ReadOnly {get}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprUnitConstruct GUID=0EA1E784-D58A-4892-B200-891E34994314 
+    Object CreateExprUnit(Int64 InstanceHandle, ExprUnits Parent, String Name, Int32 Mass, Int32 Length, Int32 Time, Int32 Degrees, Double BaseUnitFactor, ref Guid& Riid)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprUnitFile GUID=71313BD4-77E6-410E-999C-A474BEDC2906 
+    Void Attach(Int64 InstanceHandle, Boolean ReadOnly)
+    Void Close()
+    Void Detach(out Int64& InstanceHandle)
+    prop String FullName {get;set}
+    prop Boolean IsOpen {get}
+    prop String Name {get}
+    Void Open([opt] String FullName, [opt] Boolean ReadOnly)
+    prop String Path {get}
+    prop Boolean ReadOnly {get}
+    prop ExprUnits Units {get}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprUnitInitialize GUID=4C948EFA-3A99-44B7-9650-1DED1FF39A8A 
+    Void InitExprUnit(Int64 InstanceHandle, ExprUnits Parent, String Name, Int32 Mass, Int32 Length, Int32 Time, Int32 Degrees, Double BaseUnitFactor)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprUnits GUID=173CD3F2-4AF8-463B-AD4E-629C948811EA 
+    ExprUnit Add(String Name, [opt] Int32 Mass, [opt] Int32 Length, [opt] Int32 Time, [opt] Int32 Degrees, [opt] Double BaseUnitFactor)
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    prop Int64 InstanceHandle {get;set}
+    prop ExprUnit Item[String bstrName] {get}
+    prop ExprUnitFile Parent {get}
+    prop Boolean ReadOnly {get}
+    Void Remove(String bstrName)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprUnitsConstruct GUID=68AC4F20-76AE-489B-AFA8-2FBC500DC7DE 
+    Object CreateExprUnits(Int64 InstanceHandle, ExprUnitFile Parent, Boolean ReadOnly, ref Guid& Riid)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprUnitsInitialize GUID=CD0A1652-7D3C-43B7-BE93-3FED6C3143CB 
+    Void InitExprUnits(Int64 InstanceHandle, ExprUnitFile Parent, Boolean ReadOnly)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprValue GUID=AA38B4C8-25EA-42E1-9741-3EEC0D171A15 
+    Void Copy(UInt32 ClipboardTextFormat)
+    prop Object Parent {get}
+    prop IPropertyNotifySink PropertyNotifySink {get}
+    Void SetDimValue(Double dValue, Double dMass, Double dLength, Double dTime, Double dDegrees)
+    Void SetExpression(String string)
+    Void SetInvalid()
+    Void SetNumber(Double dValue)
+    Void SetString(String string)
+    prop ExprValueType Type {get;set}
+    prop Object Value {get;set}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprValueConstruct GUID=E3992B32-EAE4-4618-87BB-10F2BDF813AB 
+    Object CreateExprDimValue(Object Parent, Double Value, Double Mass, Double Length, Double Time, Double Degrees, ref Guid& Riid)
+    Object CreateExprValue(Object Parent, ExprValueType Type, Object Value, Double Mass, Double Length, Double Time, Double Degrees, ref Guid& Riid)
+    Object CreateExprValueCStr(Object Parent, ExprValueType Type, ref SByte& psz, ref Guid& Riid)
+    Object CreateExprValueInvalid(Object Parent, ref Guid& Riid)
+    Object CreateExprValueString(Object Parent, ExprValueType Type, String bstr, ref Guid& Riid)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprValueInitialize GUID=AF8F4695-1E0E-4044-8B30-0BD75341A24E 
+    Void InitExprDimValue(Object Parent, Double Value, Double Mass, Double Length, Double Time, Double Degrees)
+    Void InitExprValue(Object Parent, ExprValueType Type, Object Value, Double Mass, Double Length, Double Time, Double Degrees)
+    Void InitExprValueCStr(Object Parent, ExprValueType Type, ref SByte& psz)
+    Void InitExprValueInvalid(Object Parent)
+    Void InitExprValueString(Object Parent, ExprValueType Type, String bstr)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariable GUID=B16C148D-53EE-4A8A-B70C-B42FBF51EE23 
+    prop Int32 Attributes {get;set}
+    prop ExprValue ExprValue {get;set}
+    prop Boolean Hidden {get;set}
+    prop String Name {get}
+    prop ExprVariables Parent {get}
+    prop Boolean Promoted {get;set}
+    prop IPropertyNotifySink PropertyNotifySink {get}
+    prop Boolean ReadOnly {get;set}
+    prop Boolean SaveAsExpression {get;set}
+    prop Int32 SectionID {get}
+    Void SetAttributes(Object newVal)
+    prop Boolean Temporary {get;set}
+    Void Write()
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableConstruct GUID=38492F3F-A846-48A9-B9A9-910BCC5CFA98 
+    Object CreateExprVariable(Int64 HSV, ExprVariables Parent, Boolean ReadOnly, String Name, Int32 SectionID, Int32 Attributes, ExprValueType Type, Object Value, Double Mass, Double Length, Double Time, Double Degrees, ref Guid& Riid)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableFile GUID=E63BF399-4E88-490A-824D-827D8E576B7D 
+    Void Attach(Int64 InstanceHandle, Boolean ReadOnly)
+    Void Clean(String FileName, Object SectionIds)
+    Void ClearUndo(Int32 UndoId)
+    Void Close()
+    Void DeleteTempVariables()
+    Int64 Detach()
+    ExprVariable FindVariable(String Name, Int32 SectionID)
+    prop String FullName {get;set}
+    String GetXml(EXPRVARFILE_TEDDSAPP eApplication)
+    String GetXml2(EXPRVARFILE_TEDDSAPP eApplication, Boolean bIncludeTemporary)
+    String GetXml3(EXPRVARFILE_TEDDSAPP eApplication, Boolean bIncludeTemporary, Boolean bIncludeModifiedAttribute)
+    Boolean ImportXml(String xml, EXPRVARFILE_TEDDSAPP eApplication, IExprOverwrite pOverwrite)
+    prop Int64 InstanceHandle {get}
+    Boolean IsHiddenVarName(String Name)
+    prop Boolean IsOpen {get}
+    Boolean IsTempVarName(String Name)
+    prop String Name {get}
+    Void Open([opt] String FileName, [opt] Boolean ReadOnly)
+    Void Open2([opt] String FileName, [opt] EXPRVARFILE_TEDDSAPP eApplication, [opt] Boolean ReadOnly)
+    prop Int32 OwnerWnd {get;set}
+    prop String Path {get}
+    prop Boolean ReadOnly {get}
+    prop ExprVariableSections Sections {get}
+    Boolean SetXml(String newXml, EXPRVARFILE_TEDDSAPP eApplication)
+    prop Int32 SynchronizationCode {get;set}
+    Void Undo(Int32 UndoId)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableFileConstruct GUID=15748340-06C6-4A1C-846F-D8D769A4A0C7 
+    Object CreateExprVariableFile(Int32 OwnerWnd, IExprErrorHandler ErrorHandler, ref Guid& Riid)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableFileFactory GUID=E4A4A021-6269-4234-BF2F-AA006A853243 
+    ExprVariableFile Create(Int32 OwnerWnd, IExprErrorHandler ErrorHandler)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableFileInitialize GUID=8E1A0AE4-1BDB-42CD-9335-C78F1213D905 
+    Void InitExprVariableFile(Int32 OwnerWnd, IExprErrorHandler ErrorHandler)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableInitialize GUID=062026DE-00C7-477F-A3BE-39DEAA037C7D 
+    Void InitExprVariable(Int64 HSV, ExprVariables Parent, Boolean ReadOnly, String Name, Int32 SectionID, Int32 Attributes, ExprValueType Type, Object Value, Double Mass, Double Length, Double Time, Double Degrees)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariables GUID=ADBB26B1-B457-43FE-9255-E1AADF2D8E8A 
+    ExprVariable Add(String Name, [opt] ExprValueType Type, [opt] Object Value, [opt] Double Mass, [opt] Double Length, [opt] Double Time, [opt] Double Degrees)
+    ExprVariable Add2(String Name, [opt] ExprValueType Type, [opt] Object Value, [opt] Double Mass, [opt] Double Length, [opt] Double Time, [opt] Double Degrees, [opt] Int32 Attributes)
+    ExprVariable Add3(String Name, [opt] ExprValueType Type, [opt] Object Value, [opt] Double Mass, [opt] Double Length, [opt] Double Time, [opt] Double Degrees, [opt] Int32 Attributes, [opt] Boolean IsSerializing)
+    ExprVariable AddDimReal(String Name, Double Value, Double Mass, Double Length, Double Time, Double Degrees, [opt] Int32 Attributes)
+    ExprVariable AddExpression(String Name, String Expression, [opt] Int32 Attributes)
+    ExprVariable AddExprValue(String Name, ExprValue Value)
+    ExprVariable AddExprValue2(String Name, ExprValue Value, Object Attributes)
+    ExprVariable AddString(String Name, String Value, [opt] Int32 Attributes)
+    Void Clear()
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    prop Int64 InstanceHandle {get;set}
+    prop ExprVariable Item[String bstrName] {get}
+    prop ExprVariableSection Parent {get;set}
+    prop Boolean ReadOnly {get;set}
+    Void Remove(String bstrName)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariablesConstruct GUID=FFB28C96-7D59-4796-A5A6-78F6D17AA2A6 
+    Object CreateExprVariables(Int64 HSV, ExprVariableSection Parent, Boolean ReadOnly, ref Guid& Riid)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableSection GUID=54CF2973-88A5-4189-92A5-91BC87B6FBDD 
+    String GetXml()
+    String GetXml2(String Name)
+    prop Int32 ID {get;set}
+    prop Int64 InstanceHandle {get;set}
+    prop ExprVariableSections Parent {get;set}
+    prop Boolean ReadOnly {get;set}
+    Int32 SaveUndo()
+    Void SetXml(String newXml)
+    Void SetXml2(String newXml, IExprOverwrite pOverwrite, out String& pSourceName)
+    prop ExprVariables Variables {get}
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableSectionConstruct GUID=0CB905EE-3E29-4DFF-A370-812493BD8CD3 
+    Object CreateExprVariableSection(Int64 HSV, ExprVariableSections Parent, Boolean ReadOnly, Int32 SectionID, ref Guid& Riid)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableSectionInitialize GUID=C473EA8E-E2A3-45A6-BAB9-433C617EFF3D 
+    Void InitExprVariableSection(Int64 HSV, ExprVariableSections Parent, Boolean ReadOnly, Int32 SectionID)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableSections GUID=3D032E66-4911-4490-BAC4-4E215A6D0299 
+    ExprVariableSection Add()
+    ExprVariableSection Add2(Int32 ID)
+    Void Clear()
+    prop Int32 Count {get}
+    IEnumerator GetEnumerator()
+    prop Int64 InstanceHandle {get;set}
+    prop ExprVariableSection Item[Int32 SectionID] {get}
+    prop ExprVariableFile Parent {get;set}
+    prop Boolean ReadOnly {get;set}
+    Void Remove(Int32 lID)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableSectionsConstruct GUID=7E6F2CA7-6ADC-4A99-ADAB-33EB4E95CA56 
+    Object CreateExprVariableSections(Int64 HSV, ExprVariableFile Parent, Boolean ReadOnly, ref Guid& Riid)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariableSectionsInitialize GUID=EF3B1ACC-93DD-47B9-B17F-A7FED37CB4AB 
+    Void InitExprVariableSections(Int64 HSV, ExprVariableFile Parent, Boolean ReadOnly)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IExprVariablesInitialize GUID=B3B05E0B-0E1C-4CE4-B3E6-F97AF33226B2 
+    Void InitExprVariables(Int64 HSV, ExprVariableSection Parent, Boolean ReadOnly)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.IPropertyNotifySink GUID=9BFBBC02-EFF1-101A-84ED-00AA00341D07 
+    Void OnChanged(Int32 dispID)
+    Void OnRequestEdit(Int32 dispID)
+### interface Tekla.Structural.InteropAssemblies.ExpressoLib.UndefinedVarHandlerWrapper GUID=00000000-0000-0000-C000-000000000046 CoClass=Tekla.Structural.InteropAssemblies.ExpressoLib.UndefinedVarHandlerWrapperClass
+### class Tekla.Structural.InteropAssemblies.ExpressoLib.UndefinedVarHandlerWrapperClass GUID=112F3DB2-20C1-49F5-A22B-172A2DC0A5A1 
+## Tedds.LibraryAccessSystemIA.dll  (Tedds.LibraryAccessSystemIA, Version=27.0.1.19, Culture=neutral, PublicKeyToken=null)
+### enum Tekla.Structural.InteropAssemblies.LibraryAccessSystem.__MIDL_ILibraryAccessSystem_0001  
+    lasWindowStateHide=0, lasWindowStateNormal=1, lasWindowStateShowMinimized=2, lasWindowStateMaximize=3, lasWindowStateShowNoActivate=4, lasWindowStateShow=5, lasWindowStateMinimize=6, lasWindowStateShowMinNoActive=7, lasWindowStateShowNA=8, lasWindowStateRestore=9, lasWindowStateShowDefault=10, lasWindowStateForceMinimze=11
+### interface Tekla.Structural.InteropAssemblies.LibraryAccessSystem.ILibraryAccessSystem GUID=AA4A4AEE-D72F-42A9-8C69-9837FE8EA3C4 
+    prop Object ActiveWordApplication {get;set}
+    Void ClearWordApplication()
+    Void LocaleChanged()
+    prop Boolean Minimized {get}
+    Void OpenSet(String set)
+    Void Quit()
+    Void SettingsChanged()
+    Void Show(LasWindowState newVal)
+### enum Tekla.Structural.InteropAssemblies.LibraryAccessSystem.LasWindowState  
+    lasWindowStateHide=0, lasWindowStateNormal=1, lasWindowStateShowMinimized=2, lasWindowStateMaximize=3, lasWindowStateShowNoActivate=4, lasWindowStateShow=5, lasWindowStateMinimize=6, lasWindowStateShowMinNoActive=7, lasWindowStateShowNA=8, lasWindowStateRestore=9, lasWindowStateShowDefault=10, lasWindowStateForceMinimze=11
+### interface Tekla.Structural.InteropAssemblies.LibraryAccessSystem.LibraryAccessSystem GUID=AA4A4AEE-D72F-42A9-8C69-9837FE8EA3C4 CoClass=Tekla.Structural.InteropAssemblies.LibraryAccessSystem.LibraryAccessSystemClass
+### class Tekla.Structural.InteropAssemblies.LibraryAccessSystem.LibraryAccessSystemClass GUID=CAB91925-5E19-4658-8920-76194F9F2850 
+    prop Object ActiveWordApplication {get;set}
+    Void ClearWordApplication()
+    Void LocaleChanged()
+    prop Boolean Minimized {get}
+    Void OpenSet(String set)
+    Void Quit()
+    Void SettingsChanged()
+    Void Show(LasWindowState newVal)
+

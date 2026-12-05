@@ -1,0 +1,20 @@
+ASC-TEDDS - Licence and terms of use
+
+Copyright (c) 2026 TPS Structures Ltd (Software tools division). All rights reserved.
+
+1. Ownership. ASC-TEDDS (the input app, Run TEDDS.exe, its source code, the TEDDS templates supplied with it and this documentation) was developed independently by TPS Structures Ltd and remains the property of TPS Structures Ltd. It was not commissioned or paid for by Ascenditur Ltd or anyone else, and no ownership or intellectual property passes to any user.
+
+2. Free use. TPS Structures Ltd grants Ascenditur Ltd and its staff free, unlimited permission to use ASC-TEDDS on any of Ascenditur Ltd's projects, on as many computers as they like. They may also adapt it for their own internal use. This permission continues for as long as these terms are followed.
+
+3. What is not allowed. Without written agreement from TPS Structures Ltd, nobody may:
+   - sell, license, sublicense, rent or otherwise commercially exploit ASC-TEDDS or any adapted version of it;
+   - give or distribute it to anyone outside Ascenditur Ltd;
+   - claim ownership of it, or remove or alter these notices.
+
+4. No warranty. ASC-TEDDS is provided free and "as is", without warranty of any kind. It prepares inputs for, and runs, Tekla Tedds calculations. It does not replace engineering judgement.
+
+5. Engineer's responsibility. The engineer using ASC-TEDDS is responsible for the inputs, groupings, loads and design assumptions, and for checking every output before it is relied on or issued. TPS Structures Ltd accepts no liability for any loss or damage arising from its use, to the extent permitted by law.
+
+6. Third-party software. Tekla Tedds is a product of Trimble Solutions and needs its own licence. ASC-TEDDS includes ExcelJS (MIT licence) and, in Run TEDDS.exe, Python, pywin32, pypdf and openpyxl under their own open-source licences.
+
+TPS Structures Ltd (Software tools division)

@@ -1,0 +1,2230 @@
+<VariableSections xmlns="http://www.cscworld.com/Tedds/VariableSections">
+<VariableSection Id="0">
+<Variables>
+<Variable>
+<Name>A</Name>
+<Value Type="Dim" Length="2">0.15</Value>
+</Variable>
+<Variable>
+<Name>A'_{s,prov}</Name>
+<Value Type="Dim" Length="2">0.0008042477193216</Value>
+</Variable>
+<Variable>
+<Name>AAF</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>A_{c,min}</Name>
+<Value Type="Dim" Length="2">0.0288</Value>
+</Variable>
+<Variable>
+<Name>A_{ct}</Name>
+<Value Type="Dim" Length="2">0.0731133988890513</Value>
+</Variable>
+<Variable>
+<Name>A_{lim_b_s1}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>A_{lim_b}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>A_{lim_t_s1}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>A_{lim_t}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>A_{ref_b}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>A_{ref_t}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>A_{s,des_b_s1}</Name>
+<Value Type="Dim" Length="2">0.0005392099402180283</Value>
+</Variable>
+<Variable>
+<Name>A_{s,des_t_s1}</Name>
+<Value Type="Dim" Length="2">0</Value>
+</Variable>
+<Variable>
+<Name>A_{s,des}</Name>
+<Value Type="Dim" Length="2">0.0005392099402180283</Value>
+</Variable>
+<Variable>
+<Name>A_{s,max_s1}</Name>
+<Value Type="Dim" Length="2">0.006</Value>
+</Variable>
+<Variable>
+<Name>A_{s,min_b_s1}</Name>
+<Value Type="Dim" Length="2">0.00022483860926610124</Value>
+</Variable>
+<Variable>
+<Name>A_{s,min_t_s1}</Name>
+<Value Type="Dim" Length="2">0.00022483860926610124</Value>
+</Variable>
+<Variable>
+<Name>A_{s,min}</Name>
+<Value Type="Dim" Length="2">0.00022483860926610124</Value>
+</Variable>
+<Variable>
+<Name>A_{s,prov_b_s1}</Name>
+<Value Type="Dim" Length="2">0.001005309649152</Value>
+</Variable>
+<Variable>
+<Name>A_{s,prov_t_s1}</Name>
+<Value Type="Dim" Length="2">0.0008042477193216</Value>
+</Variable>
+<Variable>
+<Name>A_{s,prov}</Name>
+<Value Type="Dim" Length="2">0.001005309649152</Value>
+</Variable>
+<Variable>
+<Name>A_{s,req_b_s1}</Name>
+<Value Type="Dim" Length="2">0.0005392099402180283</Value>
+</Variable>
+<Variable>
+<Name>A_{s,req_t_s1}</Name>
+<Value Type="Dim" Length="2">0</Value>
+</Variable>
+<Variable>
+<Name>A_{s,req}</Name>
+<Value Type="Dim" Length="2">0.0005392099402180283</Value>
+</Variable>
+<Variable>
+<Name>A_{s,s1_add_b_L1}</Name>
+<Value Type="Dim" Length="2">0.0004021238596608</Value>
+</Variable>
+<Variable>
+<Name>A_{s,s1_add_b}</Name>
+<Value Type="Dim" Length="2">0.0004021238596608</Value>
+</Variable>
+<Variable>
+<Name>A_{s,s1_add_t_L1}</Name>
+<Value Type="Dim" Length="2">0.0004021238596608</Value>
+</Variable>
+<Variable>
+<Name>A_{s,s1_add_t}</Name>
+<Value Type="Dim" Length="2">0.0004021238596608</Value>
+</Variable>
+<Variable>
+<Name>A_{s,s1_b_L1}</Name>
+<Value Type="Dim" Length="2">0.0006031857894912</Value>
+</Variable>
+<Variable>
+<Name>A_{s,s1_b_L2}</Name>
+<Value Type="Dim" Length="2">0.0012566370614400001</Value>
+</Variable>
+<Variable>
+<Name>A_{s,s1_b_L3}</Name>
+<Value Type="Dim" Length="2">0.0006283185307200001</Value>
+</Variable>
+<Variable>
+<Name>A_{s,s1_b}</Name>
+<Value Type="Dim" Length="2">0.0006031857894912</Value>
+</Variable>
+<Variable>
+<Name>A_{s,s1_t_L1}</Name>
+<Value Type="Dim" Length="2">0.0004021238596608</Value>
+</Variable>
+<Variable>
+<Name>A_{s,s1_t_L2}</Name>
+<Value Type="Dim" Length="2">0.0012566370614400001</Value>
+</Variable>
+<Variable>
+<Name>A_{s,s1_t}</Name>
+<Value Type="Dim" Length="2">0.0004021238596608</Value>
+</Variable>
+<Variable>
+<Name>A_{s1}</Name>
+<Value Type="Dim" Length="2">0.15</Value>
+</Variable>
+<Variable>
+<Name>A_{s2,min}</Name>
+<Value Type="Dim" Length="2">0</Value>
+</Variable>
+<Variable>
+<Name>A_{s2,prov_b_s1}</Name>
+<Value Type="Dim" Length="2">0.001005309649152</Value>
+</Variable>
+<Variable>
+<Name>A_{s2,prov_t_s1}</Name>
+<Value Type="Dim" Length="2">0.0008042477193216</Value>
+</Variable>
+<Variable>
+<Name>A_{s2,prov}</Name>
+<Value Type="Dim" Length="2">0.0008042477193216</Value>
+</Variable>
+<Variable>
+<Name>A_{s2,req_b_s1}</Name>
+<Value Type="Dim" Length="2">0</Value>
+</Variable>
+<Variable>
+<Name>A_{s2,req_t_s1}</Name>
+<Value Type="Dim" Length="2">0</Value>
+</Variable>
+<Variable>
+<Name>A_{s2,req}</Name>
+<Value Type="Dim" Length="2">0</Value>
+</Variable>
+<Variable>
+<Name>A_{sc,min_b_s1}</Name>
+<Value Type="Dim" Length="2">0.00026076807157615227</Value>
+</Variable>
+<Variable>
+<Name>A_{sc,min_t_s1}</Name>
+<Value Type="Dim" Length="2">0.0002717415130886058</Value>
+</Variable>
+<Variable>
+<Name>A_{sc,min}</Name>
+<Value Type="Dim" Length="2">0.00026076807157615227</Value>
+</Variable>
+<Variable>
+<Name>A_{sv,des_s1}</Name>
+<Value Type="Dim" Length="1">0.0001078342946163377</Value>
+</Variable>
+<Variable>
+<Name>A_{sv,des}</Name>
+<Value Type="Dim" Length="1">0.0001078342946163377</Value>
+</Variable>
+<Variable>
+<Name>A_{sv,min_s1}</Name>
+<Value Type="Dim" Length="1">0.00028397182958878156</Value>
+</Variable>
+<Variable>
+<Name>A_{sv,min}</Name>
+<Value Type="Dim" Length="1">0.00028397182958878156</Value>
+</Variable>
+<Variable>
+<Name>A_{sv,prov_s1}</Name>
+<Value Type="Dim" Length="1">0.0004021238596608</Value>
+</Variable>
+<Variable>
+<Name>A_{sv,prov}</Name>
+<Value Type="Dim" Length="1">0.0004021238596608</Value>
+</Variable>
+<Variable>
+<Name>A_{sv,req_s1}</Name>
+<Value Type="Dim" Length="1">0.00028397182958878156</Value>
+</Variable>
+<Variable>
+<Name>A_{sv,req}</Name>
+<Value Type="Dim" Length="1">0.00028397182958878156</Value>
+</Variable>
+<Variable>
+<Name>A_{y}</Name>
+<Value Type="Dim" Length="2">0.125</Value>
+</Variable>
+<Variable>
+<Name>A_{z}</Name>
+<Value Type="Dim" Length="2">0.125</Value>
+</Variable>
+<Variable>
+<Name>BendingPosZone1Note_s1</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>C_{max,shear}</Name>
+<Value Type="String">"C50/60"</Value>
+</Variable>
+<Variable>
+<Name>C_{max}</Name>
+<Value Type="String">"C90/105"</Value>
+</Variable>
+<Variable>
+<Name>Cantilever_{s1}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>CrackingPosZone1Note_s1</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>Description_{s1}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>DesignOption</Name>
+<Value Type="String">"Design"</Value>
+</Variable>
+<Variable>
+<Name>DesignSection</Name>
+<Value Type="String">"s1"</Value>
+</Variable>
+<Variable>
+<Name>Design_{s1}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>E</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">28397621832.657776</Value>
+</Variable>
+<Variable>
+<Name>E_{cm}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">34077146199.18933</Value>
+</Variable>
+<Variable>
+<Name>E_{s}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">200000000000</Value>
+</Variable>
+<Variable>
+<Name>G</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">14198810916.328888</Value>
+</Variable>
+<Variable>
+<Name>I_{y}</Name>
+<Value Type="Dim" Length="4">0.003125</Value>
+</Variable>
+<Variable>
+<Name>I_{z}</Name>
+<Value Type="Dim" Length="4">0.0011250000000000001</Value>
+</Variable>
+<Variable>
+<Name>K</Name>
+<Value Type="Dim">0.04724088433990667</Value>
+</Variable>
+<Variable>
+<Name>K'</Name>
+<Value Type="Dim">0.20672</Value>
+</Variable>
+<Variable>
+<Name>K'_{s1_neg}</Name>
+<Value Type="Dim">0.20672</Value>
+</Variable>
+<Variable>
+<Name>K'_{s1_pos}</Name>
+<Value Type="Dim">0.20672</Value>
+</Variable>
+<Variable>
+<Name>K_{F}</Name>
+<Value Type="Dim">1.1</Value>
+</Variable>
+<Variable>
+<Name>K_{s1_neg}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>K_{s1_pos}</Name>
+<Value Type="Dim">0.04724088433990667</Value>
+</Variable>
+<Variable>
+<Name>L_{0_s1}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>L_{max,short}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>M</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">100000</Value>
+</Variable>
+<Variable>
+<Name>M_{QP}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">65000</Value>
+</Variable>
+<Variable>
+<Name>M_{R_s1_b}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">186441.23080251546</Value>
+</Variable>
+<Variable>
+<Name>M_{R_s1_t}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">-149152.9846420124</Value>
+</Variable>
+<Variable>
+<Name>M_{R}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">186441.23080251546</Value>
+</Variable>
+<Variable>
+<Name>M_{neg_QP_s1}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">0</Value>
+</Variable>
+<Variable>
+<Name>M_{neg_s1}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">0</Value>
+</Variable>
+<Variable>
+<Name>M_{pos_QP_s1}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">65000</Value>
+</Variable>
+<Variable>
+<Name>M_{pos_s1}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">100000</Value>
+</Variable>
+<Variable>
+<Name>M_{s1_z1_neg}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">0</Value>
+</Variable>
+<Variable>
+<Name>M_{s1_z1_pos}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">100000</Value>
+</Variable>
+<Variable>
+<Name>N_{beyond_scope}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>N_{fail}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>N_{pass}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>N_{s1_add_bL}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>N_{s1_add_b_L1}</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>N_{s1_add_tL}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>N_{s1_add_t_L1}</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>N_{s1_bL}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>N_{s1_b_L1}</Name>
+<Value Type="Dim">3</Value>
+</Variable>
+<Variable>
+<Name>N_{s1_tL}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>N_{s1_t_L1}</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>N_{s1_v}</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>N_{sections}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>N_{sides_exposure}</Name>
+<Value Type="Dim">3</Value>
+</Variable>
+<Variable>
+<Name>N_{warning}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>NationalAnnex</Name>
+<Value Type="String">"GB"</Value>
+</Variable>
+<Variable>
+<Name>R</Name>
+<Value Type="Dim" Time="1">3600</Value>
+</Variable>
+<Variable>
+<Name>R_{PL}</Name>
+<Value Type="Dim">0.65</Value>
+</Variable>
+<Variable>
+<Name>S_{s1_b_L0}</Name>
+<Value Type="Dim" Length="1">0.025</Value>
+</Variable>
+<Variable>
+<Name>S_{s1_b_L1}</Name>
+<Value Type="Dim" Length="1">0.025</Value>
+</Variable>
+<Variable>
+<Name>S_{s1_t_L0}</Name>
+<Value Type="Dim" Length="1">0.025</Value>
+</Variable>
+<Variable>
+<Name>S_{s1_t_L1}</Name>
+<Value Type="Dim" Length="1">0.025</Value>
+</Variable>
+<Variable>
+<Name>SectionDetailsNote_s1</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>ShearNote_s1</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>SpanDepth_{actual_s1_b}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>Type_{agg}</Name>
+<Value Type="String">"Quartzite"</Value>
+</Variable>
+<Variable>
+<Name>UserNoteSubstitution</Name>
+<Value Type="String">"@User note: "</Value>
+</Variable>
+<Variable>
+<Name>V_{Ed,max_s1}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">50000</Value>
+</Variable>
+<Variable>
+<Name>V_{Ed,max}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">50000</Value>
+</Variable>
+<Variable>
+<Name>V_{Ed}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">50000</Value>
+</Variable>
+<Variable>
+<Name>V_{R_s1}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">186454.5324340051</Value>
+</Variable>
+<Variable>
+<Name>V_{Rd,max_s1}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">770349.2999999999</Value>
+</Variable>
+<Variable>
+<Name>V_{Rd,max}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">770349.2999999999</Value>
+</Variable>
+<Variable>
+<Name>V_{R}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">186454.5324340051</Value>
+</Variable>
+<Variable>
+<Name>V_{nom}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">186441.23080251546</Value>
+</Variable>
+<Variable>
+<Name>V_{s1}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">50000</Value>
+</Variable>
+<Variable>
+<Name>\44c_{dev}</Name>
+<Value Type="Dim" Length="1">0.01</Value>
+</Variable>
+<Variable>
+<Name>\61_{ccw}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\61_{cc}</Name>
+<Value Type="Dim">0.85</Value>
+</Variable>
+<Variable>
+<Name>\61_{cr}</Name>
+<Value Type="Dim">5.869036063963533</Value>
+</Variable>
+<Variable>
+<Name>\61_{ct}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\61_{cw}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\62_{1}</Name>
+<Value Type="Dim">0.25</Value>
+</Variable>
+<Variable>
+<Name>\62_{2}</Name>
+<Value Type="Dim">0.25</Value>
+</Variable>
+<Variable>
+<Name>\64</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\64_{neg_s1}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\64_{pos_s1}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\65_{cu1}</Name>
+<Value Type="Dim">0.0035</Value>
+</Variable>
+<Variable>
+<Name>\65_{cu2}</Name>
+<Value Type="Dim">0.0035</Value>
+</Variable>
+<Variable>
+<Name>\65_{cu3}</Name>
+<Value Type="Dim">0.0035</Value>
+</Variable>
+<Variable>
+<Name>\66_{s1_add_b_L1}</Name>
+<Value Type="Dim" Length="1">0.016</Value>
+</Variable>
+<Variable>
+<Name>\66_{s1_add_t_L1}</Name>
+<Value Type="Dim" Length="1">0.016</Value>
+</Variable>
+<Variable>
+<Name>\66_{s1_add_v}</Name>
+<Value Type="Dim" Length="1">0.008</Value>
+</Variable>
+<Variable>
+<Name>\66_{s1_b_L1}</Name>
+<Value Type="Dim" Length="1">0.016</Value>
+</Variable>
+<Variable>
+<Name>\66_{s1_t_L1}</Name>
+<Value Type="Dim" Length="1">0.016</Value>
+</Variable>
+<Variable>
+<Name>\66_{s1_v}</Name>
+<Value Type="Dim" Length="1">0.008</Value>
+</Variable>
+<Variable>
+<Name>\67_{C}</Name>
+<Value Type="Dim">1.5</Value>
+</Variable>
+<Variable>
+<Name>\67_{S}</Name>
+<Value Type="Dim">1.15</Value>
+</Variable>
+<Variable>
+<Name>\68</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\6C</Name>
+<Value Type="Dim">0.8</Value>
+</Variable>
+<Variable>
+<Name>\71</Name>
+<Value Type="Dim">21.8</Value>
+</Variable>
+<Variable>
+<Name>\71_{f,max}</Name>
+<Value Type="Dim">45</Value>
+</Variable>
+<Variable>
+<Name>\71_{f,min}</Name>
+<Value Type="Dim">26.56505117707799</Value>
+</Variable>
+<Variable>
+<Name>\71_{max}</Name>
+<Value Type="Dim">45</Value>
+</Variable>
+<Variable>
+<Name>\71_{user}</Name>
+<Value Type="Dim">21.8</Value>
+</Variable>
+<Variable>
+<Name>\72</Name>
+<Value Type="Dim" Mass="1" Length="-3">2500</Value>
+</Variable>
+<Variable>
+<Name>\73_{sr}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">151580578.1992086</Value>
+</Variable>
+<Variable>
+<Name>\73_{s}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">360000000</Value>
+</Variable>
+<Variable>
+<Name>\78</Name>
+<Value Type="Dim">0.925</Value>
+</Variable>
+<Variable>
+<Name>\79_{0}</Name>
+<Value Type="Dim">0.7</Value>
+</Variable>
+<Variable>
+<Name>_AddBarGap1</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_AddBarGap2</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_AddCount</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_Alim</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_AllExpressionsInitialised</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_AllowReliability</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_AnalysisResultsVal_{s1}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_As2bs1lim</Name>
+<Value Type="String">"min"</Value>
+</Variable>
+<Variable>
+<Name>_As2ts1lim</Name>
+<Value Type="String">"min"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_AsFtdreqEqn</Name>
+<Value Type="Expression">"\44F_{td} / f_{yd}"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_AsmaxEqn</Name>
+<Value Type="Expression">StrFormat("0.04 * b * h")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_AsminEqn</Name>
+<Value Type="Expression">StrFormat("max(0.26 * f_{ctm[_CheckTypeSubsc]} / f_{yk}, 0.0013) * b[1] * d", if(or(and(EqualsOneOf(_SectionType, "Flanged T", "Flanged L"), _MSign == "neg"), and(EqualsOneOf(_SectionType, "Precast inverted T", "Precast L"), _MSign == "pos")), "_{f}", ""))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_AsvminEqn</Name>
+<Value Type="Expression">StrFormat("0.08 N/mm^(2) * b * (f_{ck[1]} / 1 N/mm^(2))^(0.5) / f_{yk}", if(GetVar("f_{ck[_CheckTypeSubsc]}") &gt; GetVar("f_{ck,lim}"), ",lim", StrFormat("[_CheckTypeSubsc]")))</Value>
+</Variable>
+<Variable>
+<Name>_Bar1</Name>
+<Value Type="String">"t"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_BendingDesType</Name>
+<Value Type="Expression">if(or(_SectionType == "Rectangular", and(EqualsOneOf(_SectionType, "Flanged T", "Flanged L"), _MSign == "neg", _SectionInverted == 0), and(EqualsOneOf(_SectionType, "Flanged T", "Flanged L"), _MSign == "pos", _SectionInverted == 1), and(EqualsOneOf(_SectionType, "Precast inverted T", "Precast L"), _MSign == "pos", _SectionInverted == 0), and(EqualsOneOf(_SectionType, "Precast inverted T", "Precast L"), _MSign == "neg", _SectionInverted == 1)), "Rectangular", "Flanged")</Value>
+</Variable>
+<Variable>
+<Name>_BottomReinfOption</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CRdcEqn</Name>
+<Value Type="Expression">"0.18 / \67_{C}"</Value>
+</Variable>
+<Variable>
+<Name>_CalcName</Name>
+<Value Type="String">"RC beam design"</Value>
+</Variable>
+<Variable>
+<Name>_CalcResult</Name>
+<Value Type="String">"PASS"</Value>
+</Variable>
+<Variable>
+<Name>_CalcResultMsg</Name>
+<Value Type="String">"Section check (1 pass, 0 fail)"</Value>
+</Variable>
+<Variable>
+<Name>_CalcResultUtil</Name>
+<Value Type="Dim">0.7061800059024546</Value>
+</Variable>
+<Variable>
+<Name>_CalcStatus</Name>
+<Value Type="String">"General release"</Value>
+</Variable>
+<Variable>
+<Name>_CalcTitle</Name>
+<Value Type="String">"(Default)"</Value>
+</Variable>
+<Variable>
+<Name>_CalcValid</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_CalcVersion</Name>
+<Value Type="String">"3.3.12"</Value>
+</Variable>
+<Variable>
+<Name>_CalcVersionChanged</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CalculateAddLongReinf</Name>
+<Value Type="Expression">ReturnArg(Setvar("\44F_{td}", Eval(_\44FtdEqn)), Setvar("A_{s,Ftd,req}", Eval(_AsFtdreqEqn)), Setvar("\44F_{td_[_msz]}", \44F_{td}), Setvar("A_{s,Ftd,req_[_msz]}", A_{s,Ftd,req}))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CalculateZoneMoments</Name>
+<Value Type="Expression">EvalDo("EvalCalcItem(_dLibCUL, \"Bending moment check\", Discard)", "Setvar(\"_Side\", ifelseif(or(_TopReinfOption &lt;&gt; 2, _ZCount &lt;&gt; 2, getvar(\"Cantilever_{[_ms]}\", 0) == 1, _L &lt;= L_{max,short}), \"\", _Z2Count == 1, \"l\", \"r\"), \"th\")", "Setvar(\"A_{s,req_top}\", max(A_{s,req_t_[_msz][_Side]}, A_{s2,req_t_[_msz][_Side]}), \"th\")", "Setvar(\"A_{ref_t}\", _ControlReinf_{t_[_msz][_Side]})", "Setvar(\"A_{s,prov_top}\", A_{s,prov_t_[_msz][_Side]}, \"th\")", "Setvar(\"A_{s,max}\", A_{s,max_[_ms]}, \"th\")", "Setvar(\"s_{bar,max}\", s_{bar,max_t_[_msz][_Side]})", "Setvar(\"s_{bar,min}\", s_{bar,min_t_[_msz][_Side]})", "Setvar(\"s_{bar}\", s_{bar,ctr_t_[_msz][_Side]})", "Setvar(\"r_{t}\", Getvar(\"r_{[_ms][_Side]_Mz[_ZCount]_t}\", 1), \"th\")", "setvar(\"_Check[_ZCount][_Side]_top\", ifelseif(and(s_{top,min} &gt; s_{top}, r_{t} &gt; 0), \"Too closely spaced\", or(A_{s,req_top} == 0mm^(2), A_{s,req_top} &gt; A_{s,prov_top}), StrFormat(\" - A_{s,req} [A_{s,req_top},f0,mm^(2)][A_{ref_t}][A_{lim_t}], A_{s,prov} [A_{s,prov_top},f0,mm^(2)]\"), A_{s,prov_top} &gt; A_{s,max}, Strformat(\" - A_{s,max} [A_{s,max},f0,mm^(2)], A_{s,prov} [A_{s,prov_top},f0,mm^(2)]\"), s_{bar} &gt; s_{bar,max}, \"Too widely spaced\", StrFormat(\" - A_{s,req} [A_{s,req_top},f0,mm^(2)][A_{ref_t}][A_{lim_t}], A_{s,prov} [A_{s,prov_top},f0,mm^(2)]\")))", "setvar(\"_Check2[_Side]_top_req\", ifelseif(and(s_{top,min} &gt; s_{top}, r_{t} &gt; 0), \"Too closely spaced\", or(A_{s,req_top} == 0mm^(2), A_{s,req_top} &gt; A_{s,prov_top}), StrFormat(\"- A_{s,req} [A_{s,req_top},f0,mm^(2)][A_{lim_t}]\"), s_{bar} &gt; s_{bar,max}, \"Too widely spaced\", StrFormat(\"- A_{s,req} [A_{s,req_top},f0,mm^(2)][A_{lim_t}]\")))", "setvar(\"_Result[_ZCount][_Side]_top\", ifelseif(and(s_{top,min} &gt; s_{top}, r_{t} &gt; 0), \"FAIL\", A_{s,req_top} == 0mm^(2), \"PASS\", s_{bar} &gt; s_{bar,max}, \"FAIL\", A_{s,req_top} &gt; A_{s,prov_top}, \"FAIL\", A_{s,max} &lt; A_{s,prov_top}, \"FAIL\", \"PASS\"))", "Setvar(\"_Zone[_ZCount]TopChk_{[_ms]}\", if(getvar(\"r_{[_ms]_Mz[_ZCount]_t}\", 1) == 0, \"PASS\", _Result[_ZCount][_Side]_top))", "Setvar(\"_Zone[_ZCount]TopU_{[_ms]}\", ifelseif(and(s_{top,min} &gt; s_{top}, r_{t} &gt; 0), s_{top,min} / s_{top}, A_{s,req_top} == 0mm^(2), 0, GetVar(\"r_{[_ms]_Mz[_ZCount]_t}\", 1) == 0, 0, A_{s,max} &lt; A_{s,prov_top}, A_{s,prov_top} / A_{s,max}, A_{s,req_top} &gt; A_{s,prov_top}, A_{s,req_top} / A_{s,prov_top}, s_{bar} &gt; s_{bar,max}, s_{bar} / s_{bar,max}, A_{s,req_top} / A_{s,prov_top}))", "Setvar(\"_Zone[_ZCount]TopU_{[_ms]}\", ifelseif(A_{s,req_top} == 0mm^(2), 0, GetVar(\"r_{[_ms]_Mz[_ZCount]_t}\", 1) == 0, 0, A_{s,req_top} / A_{s,prov_top}))", "Setvar(\"_Zone[_ZCount][_Side]TopU_{[_ms]}\", _Zone[_ZCount]TopU_{[_ms]})", "Setvar(\"A_{s,req_bot}\", max(A_{s,req_b_[_msz]}, A_{s2,req_b_[_msz]}), \"th\")", "Setvar(\"A_{ref_b}\", _ControlReinf_{b_[_msz]})", "Setvar(\"A_{s,prov_bot}\", A_{s,prov_b_[_msz]}, \"th\")", "Setvar(\"s_{bar,max}\", s_{bar,max_b_[_msz]})", "Setvar(\"s_{bar,min}\", s_{bar,min_b_[_msz]})", "Setvar(\"s_{bar}\", s_{bar,ctr_b_[_msz]})", "Setvar(\"r_{b}\", Getvar(\"r_{[_ms]_Mz[_ZCount]_b}\", 1), \"th\")", "setvar(\"_Check[_ZCount]_bot\", ifelseif(and(s_{bot,min} &gt; s_{bot}, r_{b} &gt; 0), \"Too closely spaced\", or(A_{s,req_bot} == 0mm^(2), A_{s,req_bot} &gt; A_{s,prov_bot}), StrFormat(\" - A_{s,req} [A_{s,req_bot},f0,mm^(2)][A_{ref_b}][A_{lim_b}], A_{s,prov} [A_{s,prov_bot},f0,mm^(2)]\"), A_{s,prov_bot} &gt; A_{s,max}, Strformat(\" - A_{s,max} [A_{s,max},f0,mm^(2)], A_{s,prov} [A_{s,prov_bot},f0,mm^(2)]\"), s_{bar} &gt; s_{bar,max}, \"Too widely spaced\", StrFormat(\" - A_{s,req} [A_{s,req_bot},f0,mm^(2)][A_{ref_b}][A_{lim_b}], A_{s,prov} [A_{s,prov_bot},f0,mm^(2)]\")))", "setvar(\"_Result[_ZCount]_bot\", ifelseif(and(s_{bot,min} &gt; s_{bot}, r_{b} &gt; 0), \"FAIL\", A_{s,req_bot} == 0mm^(2), \"PASS\", s_{bar} &gt; s_{bar,max}, \"FAIL\", A_{s,req_bot} &gt; A_{s,prov_bot}, \"FAIL\", A_{s,max} &lt; A_{s,prov_bot}, \"FAIL\", \"PASS\"))", "Setvar(\"_Zone[_ZCount]BotChk_{[_ms]}\", if(Getvar(\"r_{[_ms]_Mz[_ZCount]_b}\", 1) == 0, \"PASS\", _Result[_ZCount]_bot))", "Setvar(\"_Zone[_ZCount]BotU_{[_ms]}\", ifelseif(and(s_{bot,min} &gt; s_{bot}, r_{b} &gt; 0), s_{bot,min} / s_{bot}, A_{s,req_bot} == 0mm^(2), 0, Getvar(\"r_{[_ms]_Mz[_ZCount]_b}\", 1) == 0, 0, A_{s,max} &lt; A_{s,prov_bot}, A_{s,prov_bot} / A_{s,max}, A_{s,req_bot} &gt; A_{s,prov_bot}, A_{s,req_bot} / A_{s,prov_bot}, s_{bar} &gt; s_{bar,max}, s_{bar} / s_{bar,max}, A_{s,req_bot} / A_{s,prov_bot}))", "Setvar(\"_Zone[_ZCount]BotU_{[_ms]}\", ifelseif(A_{s,req_bot} == 0mm^(2), 0, Getvar(\"r_{[_ms]_Mz[_ZCount]_b}\", 1) == 0, 0, A_{s,req_bot} / A_{s,prov_bot}))")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CalculateZoneShears</Name>
+<Value Type="Expression">EvalDo("EvalCalcItem(_dLibCUL, \"Shear check\", Discard)", "setvar(\"_Check[_ZCount]_v\", ifelseif(V_{Ed,max} &gt; V_{Rd,max}, Strformat(\"- Max design resist. exceeded ([V_{Rd,max},f0,kN])\"), s_{v} &gt; s_{vl,max}, Strformat(\"- Max long. spacing exceeded ([1,f0,mm])\", s_{vl,max}), StrFormat(\"- A_{sv,req} [A_{sv,req},f0,mm^(2)/m], A_{sv,prov} [A_{sv,prov},f0,mm^(2)/m]\")))", "setvar(\"_Result[_ZCount]_v\", ifelseif(V_{Ed,max} &gt; V_{Rd,max}, \"FAIL\", s_{v} &gt; s_{vl,max}, \"FAIL\", A_{sv,req} &lt;= A_{sv,prov}, \"PASS\", \"FAIL\"))", "Setvar(\"_Zone[_ZCount]ShearChk_{[_ms]}\", if(GetVar(\"r_{[_ms]_Vz[_ZCount]}\", 1) == 0, \"PASS\", _Result[_ZCount]_v))", "Setvar(\"_Zone[_ZCount]ShearU_{[_ms]}\", ifelseif(Getvar(\"r_{[_ms]_Vz[_ZCount]}\", 1) == 0, 0, s_{v} &gt; s_{vl,max}, s_{v} / s_{vl,max}, V_{Ed,max} &gt; V_{Rd,max}, V_{Ed,max} / V_{Rd,max}, A_{sv,req} / A_{sv,prov}))", "Setvar(\"_Zone[_ZCount]ShearU_{[_ms]}\", ifelseif(Getvar(\"r_{[_ms]_Vz[_ZCount]}\", 1) == 0, 0, V_{Ed,max} &gt; V_{Rd,max}, V_{Ed,max} / V_{Rd,max}, A_{sv,req} / A_{sv,prov}))")</Value>
+</Variable>
+<Variable>
+<Name>_Check1_bot</Name>
+<Value Type="String">" - A_{s,req} 539 mm^(2), A_{s,prov} 1005 mm^(2)"</Value>
+</Variable>
+<Variable>
+<Name>_Check1_top</Name>
+<Value Type="String">" - A_{s,req} 0 mm^(2), A_{s,prov} 804 mm^(2)"</Value>
+</Variable>
+<Variable>
+<Name>_Check1_v</Name>
+<Value Type="String">"- A_{sv,req} 284 mm^(2)/m, A_{sv,prov} 402 mm^(2)/m"</Value>
+</Variable>
+<Variable>
+<Name>_Check2_top_req</Name>
+<Value Type="String">"- A_{s,req} 0 mm^(2)"</Value>
+</Variable>
+<Variable>
+<Name>_CheckFireResistance</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_CheckType</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CheckTypeSubsc</Name>
+<Value Type="Expression">if(and(Getvar("_CheckType", "") == "Lifting", Getvar("_isConcStrengthLessAtLifting", 0) == 1), "_lift", "")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CheckTypeSubscS</Name>
+<Value Type="Expression">if(and(Getvar("_CheckType", "") == "Lifting", Getvar("_isConcStrengthLessAtLifting", 0) == 1), "lift", "")</Value>
+</Variable>
+<Variable>
+<Name>_CodeVersion</Name>
+<Value Type="String">"EN1992-1-1:2004 + A1:2014 incorporating Corrigenda January 2008, November 2010 and January 2014"</Value>
+</Variable>
+<Variable>
+<Name>_CombVar</Name>
+<Value Type="String">"\79_{0}"</Value>
+</Variable>
+<Variable>
+<Name>_CombVar\78</Name>
+<Value Type="String">"\78"</Value>
+</Variable>
+<Variable>
+<Name>_ConcreteClass</Name>
+<Value Type="String">"C35/45"</Value>
+</Variable>
+<Variable>
+<Name>_ConcreteClassMain</Name>
+<Value Type="String">"C35/45"</Value>
+</Variable>
+<Variable>
+<Name>_ConcreteCodeRef</Name>
+<Value Type="String">"$(SysLbrDir)RC member design-EN1992-si-engb.lbr"</Value>
+</Variable>
+<Variable>
+<Name>_ControlReinf_{b_s1}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_ControlReinf_{t_s1}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CopyBottomBarDiaReinf</Name>
+<Value Type="Expression">ReturnArg(SetVar("Dia_{s[_indexTo]_b_L[_indexLayer]}", GetVar("Dia_{s[_indexFrom]_b_L[_indexLayer]}", if(_unit == "us", 0.75in, 16mm))), SetVar("Dia_{s[_indexTo]_add_b_L[_indexLayer]}", GetVar("Dia_{s[_indexFrom]_add_b_L[_indexLayer]}", if(_unit == "us", 0.75in, 16mm))))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CopyBottomBarUserReinf</Name>
+<Value Type="Expression">ReturnArg(Setvar("A_{s,prov_b_s[_indexTo]}", GetVar("A_{s,prov_b_s[_indexFrom]}", 0mm^(2))), Setvar("A_{s2,prov_b_s[_indexTo]}", GetVar("A_{s2,prov_b_s[_indexFrom]}", 0mm^(2))), Setvar("d_{b_s[_indexTo]}", GetVar("d_{b_s[_indexFrom]}", 10in)), Setvar("d_{2_b_s[_indexTo]}", GetVar("d_{2_b_s[_indexFrom]}", 10in)))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CopyShearBarDiaReinf</Name>
+<Value Type="Expression">ReturnArg(SetVar("Dia_{s[_indexTo]_v}", GetVar("Dia_{s[_indexFrom]_v}", if(_unit == "us", 0.375in, 8mm))), SetVar("Dia_{s[_indexTo]_add_v}", GetVar("Dia_{s[_indexFrom]_add_v}", if(_unit == "us", 0.375in, 8mm))))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CopyTopBarDiaReinf</Name>
+<Value Type="Expression">ReturnArg(SetVar("Dia_{s[_indexTo]_t_L[_indexLayer]}", GetVar("Dia_{s[_indexFrom]_t_L[_indexLayer]}", if(and(rc_bar_type == "Des", _code == "ACI318"), 0.75in, 16mm))), SetVar("Dia_{s[_indexTo]_add_t_L[_indexLayer]}", GetVar("Dia_{s[_indexFrom]_add_t_L[_indexLayer]}", if(_unit == "us", 0.75in, 16mm))))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CopyTopBarUserReinf</Name>
+<Value Type="Expression">ReturnArg(Setvar("A_{s,prov_t_s[_indexTo]}", GetVar("A_{s,prov_t_s[_indexFrom]}", 0mm^(2))), Setvar("A_{s2,prov_t_s[_indexTo]}", GetVar("A_{s2,prov_t_s[_indexFrom]}", 0mm^(2))), Setvar("d_{t_s[_indexTo]}", GetVar("d_{t_s[_indexFrom]}", 10in)), Setvar("d_{2_t_s[_indexTo]}", GetVar("d_{2_t_s[_indexFrom]}", 10in)))</Value>
+</Variable>
+<Variable>
+<Name>_CountLPrev</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_CountLink</Name>
+<Value Type="Dim">6</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_CrackWarning</Name>
+<Value Type="Expression">"NOTE: Crack control is in accordance with cl.7.3.3 which makes design assumptions detailed in Table7.2N. For designs falling outside these parameters a more detailed crack check may be required."</Value>
+</Variable>
+<Variable>
+<Name>_Debug</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_DescText</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_DesignAllSections</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_DesignMemberExists</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_DesignOptionsVal</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_DesignSectionList</Name>
+<Value Type="String">"s1="s1""</Value>
+</Variable>
+<Variable>
+<Name>_DesignSectionListWithNames</Name>
+<Value Type="String">"s1="s1""</Value>
+</Variable>
+<Variable>
+<Name>_DoCalculateAll</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_DrawSectionDims</Name>
+<Value Type="Expression">ReturnArg(DrawDimensionAlignment("far", margin ), DrawDimensionLine(0mm, 0mm, if(EqualsOneOf(_SectionType, "Precast L", "Precast inverted T"), _FlangeWidth, _Width), 0mm), DrawDimensionAlignment("near", margin ), DrawDimensionLineIf(_SectionType &lt;&gt; "Flanged T", 0mm - 2*margin, 0mm, 0mm - 2*margin, _Height), DrawDimensionLineIf(_SectionType == "Flanged T", -_FlangeWidth/2 + _Width/2, 0mm, -_FlangeWidth/2 + _Width/2, _Height - _FlangeHeight, -_FlangeWidth/2 + _Width/2, _Height), DrawDimensionLineIf(_SectionType == "Flanged T", -_FlangeWidth/2 + _Width/2, _Height, (_FlangeWidth + _Width)/2, _Height), DrawDimensionLineIf(_SectionType == "Flanged L", 0mm, _Height, _FlangeWidth, _Height), DrawDimensionLineIf(_SectionType == "Flanged L", _FlangeWidth, _Height, _FlangeWidth, _Height - _FlangeHeight), DrawDimensionLineIf(EqualsOneOf(_SectionType, "Precast L", "Precast inverted T"), -6*margin, 0mm, -6*margin, _BootHeight, -6*margin, _Height), DrawDimensionLineIf(_SectionType == "Precast inverted T", _BootWidth, _Height, _Width + _BootWidth, _Height), DrawDimensionLineIf(_SectionType == "Precast L", 0mm, _Height, _Width, _Height))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_DrawTransverseBar</Name>
+<Value Type="Expression">ReturnArg(DrawLineWidth(DiaTransBars), Setvar("_x", _Width / 2, "th"), DrawLine(_x - if(_SectionType == "Flanged T", FlangeWidth, _Width) / 2 + CoverSide, _Height - CoverTop - DiaTransBars/2, _x * if(_SectionType == "Flanged T", 1, 0) + FlangeWidth / if(_SectionType == "Flanged T", 2, 1) - CoverSide, _Height - CoverTop - DiaTransBars/2))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_EndSupport</Name>
+<Value Type="Expression">if(or(and(_ZCount ==2, Getvar("r_{[_ms]_Mz1_t}", 0.25) == 0, _SCount == 1), and(_ZCount ==2, Getvar("r_{[_ms]_Mz3_t}", 0.25) == 0, _SCount == _NSpans), and(getvar("_AllowShortSpans", 0) == 1, _L &lt;= L_{max,short}, _ZCount == 2, EqualsOneOf(_SCount, 1, _NSpans)), and(_ZCount == 1, _SCount == 1), and(_ZCount == 3, _SCount == _NSpans)), 1, 0)</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_Eqn6.10</Name>
+<Value Type="Expression">StrFormat("Permanent,1.35,Imposed,1.50")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_Eqn6.10a</Name>
+<Value Type="Expression">StrFormat("Permanent,1.35,Imposed,[_CombVar] * 1.50")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_Eqn6.10b</Name>
+<Value Type="Expression">StrFormat("Permanent,[_CombVar\78] * 1.35,Imposed,1.50")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_FlangedCalc</Name>
+<Value Type="Expression">EvalDo("Setvar(\"_SCountPrev\", max(_SCount - 1, 1))", "Setvar(\"_SCountNext\", min(_SCount + 1, _NSpans))", "Setvar(\"L_{0}\", Eval(_L0Eqn))", "Setvar(\"b_{1}\", Eval(_b1Eqn))", "Setvar(\"b_{eff,1}\", Eval(_beff1Eqn))", "Setvar(\"b_{eff}\", Eval(_beffEqn))", "Setvar(\"\64\", Eval(_\64Eqn))", "Setvar(\"K\", Eval(_KEqn))", "Setvar(\"K'\", Eval(_K'Eqn))", "Setvar(\"z\", Eval(_zEqn))", "Setvar(\"x\", Eval(_xEqn))", "Setvar(\"_CompBlockLocn\", if(\6C * x &gt; h_{f}, \"Web\", \"Flange\"), \"th\")", "Setvar(\"_CompReinfReqd\", if(K &gt; K', 1, 0), \"th\")", "EvalIf(_CompBlockLocn == \"Web\", \"Setvar(\\"M_{R,f}\\", Eval(_MRfEqn))\")", "EvalIf(_CompBlockLocn == \"Web\", \"Setvar(\\"K_{f}\\", Eval(_KfEqn))\")", "EvalIf(_CompBlockLocn == \"Web\", \"Setvar(\\"z_{f}\\", Eval(_zfEqn))\")", "EvalIf(_CompBlockLocn == \"Web\", \"Setvar(\\"_CompReinfReqd\\", if(K_{f} &gt; K', 1, 0), \\"th\\")\")", "EvalIf(_CompBlockLocn == \"Web\", \"_MntSubsFlangedWebExp\")", "Setvar(\"f_{yd}\", Eval(_fydEqn))", "Setvar(\"f_{sc}\", Eval(_fscEqn))", "Setvar(\"f_{cd}\", Eval(_fcdEqn))", "Setvar(\"z_{[_msz]_[_MSign]}\", z)", "EvalIf(_CompBlockLocn == \"Web\", \"Setvar(\\"z_{f_[_msz]_[_MSign]}\\", z_{f})\")", "Setvar(\"_CompBlockLocn_{[_msz]}\", _CompBlockLocn, \"th\")")</Value>
+</Variable>
+<Variable>
+<Name>_GapCount</Name>
+<Value Type="Dim">4</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ImpFactor</Name>
+<Value Type="Expression">Eval(if(StrListFind(Getvar(_StrCombEqn), "Imposed"), "StrListGet(Getvar(_StrCombEqn), 4)", ""))</Value>
+</Variable>
+<Variable>
+<Name>_IncCrackCheck_{s1}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_IncludeFloorSlab</Name>
+<Value Type="Expression">_IncludeRebarText == 0</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_IncludeRebarText</Name>
+<Value Type="Expression">or(and(DesignOption == "Design", _Output == 1), and(DesignOption == "Design", GetVar("_SectionSketchPage", 1) == 0), and(DesignOption &lt;&gt; "Design", Getvar("_uiSpanPage", 1) == 0, _Output == 0))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_InitDOVars</Name>
+<Value Type="Expression">ReturnArg(InitVar("M_{neg_[InitDesignSection]}", 0kNm), InitVar("M_{pos_[InitDesignSection]}", 100kNm), InitVar("M_{pos_QP_[InitDesignSection]}", 65kNm), InitVar("M_{neg_QP_[InitDesignSection]}", 0kNm), InitVar("\64_{pos_[InitDesignSection]}", 1), InitVar("\64_{neg_[InitDesignSection]}", 1), InitVar("V_{[InitDesignSection]}", 50kN), InitVar("V_{Ed,max_[InitDesignSection]}", 50kN), InitVar("N_{[InitDesignSection]_tL}", Getvar("N_{s1_tL}", 1)), InitVar("N_{[InitDesignSection]_bL}", GetVar("N_{s1_bL}", 1)), SetVar("N_{[InitDesignSection]_add_tL}", GetVar("N_{s1_add_tL}", 1)), SetVar("N_{[InitDesignSection]_add_bL}", GetVar("N_{s1_add_bL}", 1)), InitVar("N_{[InitDesignSection]_t_L1}", GetVar("N_{s1_t_L1}", 2)), InitVar("\66_{[InitDesignSection]_t_L1}", GetVar("\66_{s1_t_L1}", 16mm)), InitVar("N_{[InitDesignSection]_add_t_L1}", GetVar("N_{s1_add_t_L1}", 0)), InitVar("\66_{[InitDesignSection]_add_t_L1}", GetVar("\66_{s1_add_t_L1}", 16mm)), InitVar("N_{[InitDesignSection]_b_L1}", GetVar("N_{s1_b_L1}", 3)), InitVar("\66_{[InitDesignSection]_b_L1}", GetVar("\66_{s1_b_L1}", 16mm)), InitVar("N_{[InitDesignSection]_add_b_L1}", GetVar("N_{s1_add_b_L1}", 0)), InitVar("\66_{[InitDesignSection]_add_b_L1}", GetVar("\66_{s1_add_b_L1}", 16mm)), InitVar("N_{[InitDesignSection]_v}", GetVar("N_{s1_v}", 2)), InitVar("\66_{[InitDesignSection]_v}", GetVar("\66_{s1_v}", 8mm)), InitVar("\66_{[InitDesignSection]_add_v}", GetVar("\66_{s1_add_v}", 8mm)), InitVar("s_{[InitDesignSection]_v}", GetVar("s_{s1_v}", 250mm)), Initvar("_SectionType_{[InitDesignSection]}", GetVar("_SectionType_{s1}", "Rectangular")), InitVar("_RebarSelection_{[InitDesignSection]}", Getvar("RebarSelection_{s1}", "Multiple")), Initvar("b_{[InitDesignSection]}", Getvar("b_{s1}", 300mm)), Initvar("h_{[InitDesignSection]}", Getvar("h_{s1}", 500mm)), Initvar("b_{f_[InitDesignSection]}", Getvar("b_{f_s1}", 750mm)), Initvar("h_{f_[InitDesignSection]}", Getvar("h_{f_s1}", 150mm)), Initvar("L_{0_[InitDesignSection]}", 0mm), InitVar("b_{min}", 120mm), InitVar("h_{min}", 120mm), InitVar("\71_{user}", 21.8deg),  InitVar("A_{c,min}", 28800mm^(2)), InitVar("_incOutput_{[InitDesignSection]}", 1), InitVar("_AnalysisResultsVal_{[InitDesignSection]}", 1), InitVar("Description_{[InitDesignSection]}", ""))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_InitExp</Name>
+<Value Type="Expression">ReturnArg(EvalCalcItem(_dLibCUL, "Initialise bending expressions", Discard), EvalCalcItem(_dLibCXX, "Initialise materials expressions", Discard), EvalCalcItem(_dLibXXX, "Initialise bar spacing exp", Discard), EvalCalcItem(_dLibCUL, "Initialise fire resist exp", Discard), EvalCalcItem(_dLibCUL, "Initialise crack expressions", Discard), EvalCalcItem(_dLibCUL, "Initialise defl expressions", Discard), EvalCalcItem(_dLibCUL, "Initialise shear expressions", Discard), EvalCalcItem(_dLibXXX, "Initialise effective depth exp", Discard), EvalCalcItem(_dLibXXX, "Initialise reinf text exp", Discard), EvalCalcItem(_dLibCXL, "Initialise reinf text exp", Discard), EvalCalcItem(_dLibXXX, "Initialise copy reinf exp", Discard))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_InitPrecastVars</Name>
+<Value Type="Expression">ReturnArg(InitVar("V_{Ed,b,l}", 0kN/m), InitVar("V_{Ed,b,r}", 0kN/m), InitVar("V_{Ed,b}", 0kN/m), InitVar("T_{Ed,max_[InitDesignSection]}", 0kNm), InitVar("_MultiLayers_{[InitDesignSection]}", 0), Initvar("A_{sv,req_[InitDesignSection]}", 0.01mm^(2)/m))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_KbEqn</Name>
+<Value Type="Expression">ifelseif(Getvar("Cantilever_{[_ms]}", 0) == 1, "0.4", and(_NSpans == 1, _Monolithic ==1), "K_{b_user}", and(_NSpans &gt; 1, _Monolithic ==1, EqualsOneOf(_SCount, 1, _NSpans)), "K_{b_user}", _NSpans == 1, "1", EqualsOneOf(_SCount, 1, _NSpans), "1.3", "1.5")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_KbUserDefault</Name>
+<Value Type="Expression">if(_NSpans ==1, 1.0, 1.3)</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_KbUserInfo</Name>
+<Value Type="Expression">"Table 7.4N gives values for the structural system factor for different structural systems. In a simply supported beam or an end span of a continuous beam where the 'simple' support is assumed to be monolithic it could be justified to use a value between 1.0 and 1.5. \r\nThe value entered here will be used for the deflection check in monolithic simply supported beams and end spans of continuous beams. If a cantilever span is present K will be taken as 0.4.\r\n\r\nStructural system\t\t\tK\r\nSimply supported beam\t\t1.0\r\nEnd span of continuous beam\t\t1.3\r\nInterior span of continuous beam\t1.5"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_KbUserMax</Name>
+<Value Type="Expression">1.5</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_KbUserMin</Name>
+<Value Type="Expression">1.0</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_KbUserValidation</Name>
+<Value Type="Expression">and(K_{b_user} &gt;= _KbUserMin, K_{b_user} &lt;= _KbUserMax)</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_KbUserValidationMsg</Name>
+<Value Type="Expression">"Deflection structural system factor (K) should be between 1.0 and 1.5"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_KsEqn</Name>
+<Value Type="Expression">"min(A_{s,prov} / A_{s,req} * 500 N/mm^(2) / f_{yk}, 1.5)"</Value>
+</Variable>
+<Variable>
+<Name>_L</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>_LCountNext</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>_LRef</Name>
+<Value Type="String">"_s1"</Value>
+</Variable>
+<Variable>
+<Name>_LogText</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_MCount</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_MaterialsFullOutput</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_MaxSide</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_MemberHeadingSubs</Name>
+<Value Type="String">"@Section 1"</Value>
+</Variable>
+<Variable>
+<Name>_MemberNo</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_MinBarDiaBotZone</Name>
+<Value Type="Expression">Select(DesignOption, "Design", if(and(GetVar("\66_{[_s]_add_b_L1}", 0mm) &lt; GetVar("\66_{[_s]_b_L1}", 0mm), GetVar("N_{[_s]_add_b_L1}", 0) &gt; 0), "\66_{[_s]_add_b_L1}", "\66_{[_s]_b_L1}"), Select(_ZCount, 1, "\66_{[_ms]_z1_b_L1}", 2, Select(_BottomReinfOption, 1, "\66_{[_ms]_z2_b_L1}", 2, if(GetVar("\66_{[_ms]_z2_b_L1}", 0mm) &lt; GetVar("\66_{[_ms]_z1_b_L1}", 0mm), "\66_{[_ms]_z2_b_L1}", "\66_{[_ms]_z1_b_L1}"), 3, "\66_{[_ms]_z3_b_L1}"), 3, "\66_{[_ms]_z3_b_L1}"))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_MinBarDiaTopZone</Name>
+<Value Type="Expression">Select(DesignOption, "Design", if(and(GetVar("\66_{[_s]_add_t_L1}", 0mm) &lt; GetVar("\66_{[_s]_t_L1}", 0mm), GetVar("N_{[_s]_add_t_L1}", 0) &gt; 0), "\66_{[_s]_add_t_L1}", "\66_{[_s]_t_L1}"), Select(_ZCount, 1, Select(_TopReinfOption, 1, "\66_{[_ms]_z1_t_L1}", 2, if(Getvar("\66_{[_ms]_z1_t_L1}", 0mm) &lt; Getvar("\66_{[_ms]_z2l_t_L1}", 0mm), "\66_{[_ms]_z1_t_L1}", "\66_{[_ms]_z2l_t_L1}"), 3, if(Getvar("\66_{[_ms]_z1_t_L1}", 0mm) &gt;= Getvar("\66_{[_ms]_z2_t_L1}", 0mm), "\66_{[_ms]_z1_t_L1}", "\66_{[_ms]_z2_t_L1}")), 2, ifelseif(or(_TopReinfOption == 1, _L &lt;= L_{max,short}), "\66_{[_ms]_z2_t_L1}", and(Getvar("Cantilever_{[_ms]}", 0) == 0, _TopReinfOption == 2), if(_Side == "l", "\66_{[_ms]_z2l_t_L1}", "\66_{[_ms]_z2r_t_L1}"), "\66_{[_ms]_z2_t_L1}"), 3, Select(_TopReinfOption, 1, "\66_{[_ms]_z3_t_L1}", 2, if(Getvar("\66_{[_ms]_z3_t_L1}", 0mm) &lt; Getvar("\66_{[_ms]_z2r_t_L1}", 0mm), "\66_{[_ms]_z3_t_L1}", "\66_{[_ms]_z2r_t_L1}"), 3, if(Getvar("\66_{[_ms]_z3_t_L1}", 0mm) &lt; Getvar("\66_{[_ms]_z2_t_L1}", 0mm), "\66_{[_ms]_z3_t_L1}", "\66_{[_ms]_z2_t_L1}"))))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_MinShearDiaExp</Name>
+<Value Type="Expression">if(DesignOption == "Design", "\66_{[_s]_v}", StrFormat("min(\66_{[_ms]_z1_v}, \66_{[_ms]_z2_v}, \66_{[_ms]_z3_v})"))</Value>
+</Variable>
+<Variable>
+<Name>_MirrorAboutY</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_MirrorAboutZ</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_MntFloorVal</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">1</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_MntZoneValid</Name>
+<Value Type="Expression">ifelseif(DesignOption == "Design", 1, Getvar("r_{[_PreviewSpan]_Mz[_ZoneNo]_[_PosSH]}", 0) &gt; 0, 1, 0)</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_MomentTableZoneOutput</Name>
+<Value Type="Expression">EvalWhile("_Count &lt;= 2", "Setvar(\"_Pos\", if(_Count == 1, \"Top\", \"Bot\"))", "Setvar(\"_Sign\", if(_Count == 1, \"neg\", \"pos\"))", "Setvar(\"_PosLC\", if(_Pos == \"Top\", \"top\", \"bot\"))", "Setvar(\"_PosSH\", if(_Pos == \"Top\", \"t\", \"b\"))", "Setvar(\"_minmax\", if(_Pos == \"Top\", \"min\", \"max\"))", "Setvar(\"_Side\", ifelseif(DesignOption == \"Design\", \"\", or(_TopReinfOption &lt;&gt; 2, _ZoneNo &lt;&gt; 2, getvar(\"Cantilever_{[_ms]}\", 0) == 1, GetVar(\"L_{[_PreviewSpan]}\", 0m) &lt;= L_{max,short}, _Pos == \"Bot\"), \"\", _Z2Count == 1, \"l\", \"r\"), \"th\")", "Setvar(\"_SideRef\", ifelseif(_Side == \"l\", \"left \", _Side == \"r\", \"right \", \"\"))", "Setvar(\"_MRef\", Strformat(if(DesignOption == \"Analysis\", \"[_PreviewSection]_[_minmax]_red\", \"[_Sign]_[_PreviewSection]\")), \"th\")", "setvar(\"_ZRef\", StrFormat(if(DesignOption == \"Analysis\", \"Zone [_ZoneRef] [_PosLC] ([M_{[_MRef]},f1,kNm])\", \"Moment [_Sign] ([M_{[_MRef]},f1,kNm])\")), \"th\")", "setvar(\"_ZRefNoMnt\", StrFormat(\"Zone [_ZoneRef] [_PosLC]\"), \"th\")", "Setvar(\"_ZUnit\", \"mm^(2)\")", "Setvar(\"_ZAsprov\", GetVar(\"A_{s,prov_[_PosSH]_[_PreviewSection]}\", 1mm^(2)))", "Setvar(\"_ZAsreq\", if(GetVar(\"A_{s,max_[_PreviewSpan]}\", 0mm^(2)) &lt; _ZAsprov, GetVar(\"A_{s,max_[_PreviewSpan]}\", 0mm^(2)), max(GetVar(\"A_{s,req_[_PosSH]_[_PreviewSection]}\", 0 mm^(2)), GetVar(\"A_{s2,req_[_PosSH]_[_PreviewSection]}\", 0 mm^(2)))))", "Setvar(\"_ZU\", if(Getvar(\"A_{s,max_[_PreviewSpan]}\", 0mm^(2)) &lt; _ZAsprov, _ZAsprov/max(_ZAsreq, 0.00001mm^(2)), _ZAsreq/_ZAsprov))", "Setvar(\"_Note\", ifelseif(_MntZoneValid == 0, \"Length of zone 0mm\", GetVar(\"A_{s,max_[_PreviewSpan]}\", 0mm^(2)) &lt; _ZAsprov, \" (max reinforcement)\", _ZU &gt; 1, \"\", and(Getvar(\"_RebarSelection_{[_ms]}\", \"\") &lt;&gt; \"User\", Getvar(\"s_{bar_[_PosSH]_[_PreviewSection]}\", 0mm) &lt; GetVar(\"s_{bar,min_[_PosSH]_[_PreviewSection]}\", 0mm)), \" (min spacing)\", and(Getvar(\"_RebarSelection_{[_ms]}\", \"\") &lt;&gt; \"User\", GetVar(\"s_{bar,ctr_[_PosSH]_[_PreviewSection]}\", 0mm) &gt; GetVar(\"s_{bar,max_[_PosSH]_[_PreviewSection]}\", 0mm)), \" (max spacing)\", GetVar(\"A_{lim_[_PosSH]_[_PreviewSection]}\", \"\") == \" (crk)\", \" (crack width)\", GetVar(\"A_{lim_[_PosSH]_[_PreviewSection]}\", \"\") == \" (min)\", \" (min reinforcement)\", \"\"), \"th\")", "Setvar(\"_ARef\", if(GetVar(\"A_{s,req_[_PosSH]_[_PreviewSection]}\", 0 mm^(2)) &gt;= GetVar(\"A_{s2,req_[_PosSH]_[_PreviewSection]}\", 0 mm^(2)), \"\", \" (comp)\"), \"th\")", "Setvar(\"_Result\", ifelseif(_ZU &gt; 1, \"FAIL\", and(Getvar(\"_RebarSelection_{[_ms]}\", \"\") &lt;&gt; \"User\", GetVar(\"s_{bar_[_PosSH]_[_PreviewSection]}\", 0mm) &lt; GetVar(\"s_{bar,min_[_PosSH]_[_PreviewSection]}\", 0mm)), \"FAIL\", and(Getvar(\"_RebarSelection_{[_ms]}\", \"\") &lt;&gt; \"User\", GetVar(\"s_{bar,ctr_[_PosSH]_[_PreviewSection]}\", 0mm) &gt; GetVar(\"s_{bar,max_[_PosSH]_[_PreviewSection]}\", 0mm)), \"FAIL\", \"PASS\"))", "Setvar(\"_TabOutput[_TabOutMntCount]\", if(_MntZoneValid == 1, StrFormat(\"@[_ZRef]@[_ZUnit]@[_ZAsprov,f0,(mm^(2))]@[_ZAsreq,f0,(mm^(2))]@[_ARef]@[_ZU,f3]@[_Result]@[_Note]\"), \"@[_ZRefNoMnt]@[_None]@[_None]@[_None]@[_None]@@[_Note]\"))", "Increment(\"_TabOutMntCount\", 1)", "Increment(\"_Count\", 1)")</Value>
+</Variable>
+<Variable>
+<Name>_Monolithic</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_MonolithicEnd</Name>
+<Value Type="Expression">if(and(_EndSupport, _Monolithic, Getvar("Cantilever_{[_ms]}", 0) &lt; 1, or(and(Getvar("_ListMntDir", "S") &lt;&gt; "H", _MSign == "neg"), and(Getvar("_ListMntDir", "S") &lt;&gt; "S", _MSign == "pos"))), 1, 0)</Value>
+</Variable>
+<Variable>
+<Name>_NBarsGap1</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_NBarsGap2</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_NZones</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_NationalAnnexItem</Name>
+<Value Type="String">"NDP GB"</Value>
+</Variable>
+<Variable>
+<Name>_NegMomentString_{s1}</Name>
+<Value Type="String">"Neg mnt 0.0 kNm, quasi-perm mnt 0.0 kNm, redistribution ratio 1.00"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_None</Name>
+<Value Type="Expression">"-"</Value>
+</Variable>
+<Variable>
+<Name>_NotesLib</Name>
+<Value Type="String">"$(SysLbrDir)RC member design-EN1992-x-x.lbr"</Value>
+</Variable>
+<Variable>
+<Name>_NotesLibItem</Name>
+<Value Type="String">"RC beam design notes"</Value>
+</Variable>
+<Variable>
+<Name>_OutputDesign</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_OutputDetail</Name>
+<Value Type="String">"Full"</Value>
+</Variable>
+<Variable>
+<Name>_OutputType</Name>
+<Value Type="String">"out"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_PermFactor</Name>
+<Value Type="Expression">Eval(if(StrListFind(Getvar(_StrCombEqn), "Permanent"), "StrListGet(Getvar(_StrCombEqn), 2)", ""))</Value>
+</Variable>
+<Variable>
+<Name>_Pos</Name>
+<Value Type="String">"Bot"</Value>
+</Variable>
+<Variable>
+<Name>_PosLC</Name>
+<Value Type="String">"bot"</Value>
+</Variable>
+<Variable>
+<Name>_PosMomentString_{s1}</Name>
+<Value Type="String">"Pos mnt 100.0 kNm, quasi-perm mnt 65.0 kNm, redistribution ratio 1.00"</Value>
+</Variable>
+<Variable>
+<Name>_PosSH</Name>
+<Value Type="String">"b"</Value>
+</Variable>
+<Variable>
+<Name>_PrevZCount</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_PrevZoneCount</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_PrevZoneNo</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_Preview1</Name>
+<Value Type="String">"Top reinforcement\tmm^(2)\t804\t0\t0.000\t[image-pass]"</Value>
+</Variable>
+<Variable>
+<Name>_Preview1_{s1}</Name>
+<Value Type="String">"Top reinforcement\tmm^(2)\t804\t0\t0.000\t[image-pass]"</Value>
+</Variable>
+<Variable>
+<Name>_Preview2</Name>
+<Value Type="String">"Bottom reinforcement\tmm^(2)\t1005\t539\t0.536\t[image-pass]"</Value>
+</Variable>
+<Variable>
+<Name>_Preview2_{s1}</Name>
+<Value Type="String">"Bottom reinforcement\tmm^(2)\t1005\t539\t0.536\t[image-pass]"</Value>
+</Variable>
+<Variable>
+<Name>_Preview3</Name>
+<Value Type="String">"Shear reinforcement\tmm^(2)/m\t402\t284\t0.706\t[image-pass]"</Value>
+</Variable>
+<Variable>
+<Name>_Preview3_{s1}</Name>
+<Value Type="String">"Shear reinforcement\tmm^(2)/m\t402\t284\t0.706\t[image-pass]"</Value>
+</Variable>
+<Variable>
+<Name>_PreviewNo</Name>
+<Value Type="Dim">3</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_PreviewSection</Name>
+<Value Type="String">"s1"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_PreviewSpan</Name>
+<Value Type="Expression">Eval(if(DesignOption == "Analysis", "StrFormat(\"m[_MemberNo]_s[_SpanNo]\")", "DesignSection"))</Value>
+</Variable>
+<Variable>
+<Name>_PreviewTableNo_{s1}</Name>
+<Value Type="Dim">3</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_RCBarTypeSelectionList</Name>
+<Value Type="Expression">"Bar diameter=\"Dia\",Bar designation no.=\"Des\""</Value>
+</Variable>
+<Variable>
+<Name>_RebarSelectionList</Name>
+<Value Type="String">"Define bars="Multiple",Define areas and depths="User""</Value>
+</Variable>
+<Variable>
+<Name>_RebarSelection_{s1}</Name>
+<Value Type="String">"Multiple"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_RectCalc</Name>
+<Value Type="Expression">EvalDo("Setvar(\"K\", Eval(_KEqn))", "Setvar(\"\64\", Eval(_\64Eqn))", "Setvar(\"K'\", Eval(_K'Eqn))", "Setvar(\"_CompReinfReqd\", if(K &gt; K', 1, 0), \"th\")", "Setvar(\"z\", Eval(_zEqn))", "Setvar(\"z_{[_msz]_[_MSign]}\", z)", "Setvar(\"x\", Eval(_xEqn))", "Setvar(\"f_{yd}\", Eval(_fydEqn))", "Setvar(\"f_{sc}\", Eval(_fscEqn))")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ReinfBotZoneLayerText</Name>
+<Value Type="Expression">if(DesignOption == "Design", "if(GetVar(\"_RebarSelection_{[DesignSection]}\", \"\") == \"User\", StrFormat(\"[1,f0,mm^(2)]\", getVar(\"A_{s,prov_b_[DesignSection]}\", 0mm^(2))), StrFormat(\"[1][2]\", StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", Getvar(\"N_{[_s]_b_L[_bLCount]}\"), Getvar(\"\66_{[_s]_b_L[_bLCount]}\")), StrFormat(if(Getvar(\"N_{[_s]_add_b_L[_bLCount]}\") &lt; 1, \"\", \" + [1,f0] * [2,f0,(mm)]\66\"), Getvar(\"N_{[_s]_add_b_L[_bLCount]}\"), Getvar(\"\66_{[_s]_add_b_L[_bLCount]}\"))))", "StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", Getvar(\"N_{[_msz]_b_L[_bLCount]}\"), Getvar(\"\66_{[_msz]_b_L[_bLCount]}\"))")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ReinfBotZoneText</Name>
+<Value Type="Expression">if(DesignOption == "Design", "StrFormat(\"[1][2]\", StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", Getvar(\"N_{[_s]_b_L1}\"), Getvar(\"\66_{[_s]_b_L1}\")), StrFormat(if(Getvar(\"N_{[_s]_add_b_L1}\") &lt; 1, \"\", \" + [1,f0] * [2,f0,(mm)]\66\"), Getvar(\"N_{[_s]_add_b_L1}\"), Getvar(\"\66_{[_s]_add_b_L1}\")))", Select(_ZCount, 1, "StrFormat(\"\[N_{[_ms]_z1_b_L1},f0\] * \[\66_{[_ms]_z1_b_L1},f0,(mm)\]\66\")", 2, if(or(_BottomReinfOption == 1, _L &lt;= L_{max,short}), "StrFormat(\"\[N_{[_ms]_z2_b_L1},f0\] * \[\66_{[_ms]_z2_b_L1},f0,(mm)\]\66\")", "StrFormat(\"[1][2]\", StrFormat(if(Getvar(\"N_{[_ms]_z2_b_L1}\") == 0, \"\", \"[1,f0] * [2,f0,(mm)]\66 + \"), Getvar(\"N_{[_ms]_z2_b_L1}\"), Getvar(\"\66_{[_ms]_z2_b_L1}\")), StrFormat(if(_L &lt;= L_{max,short}, \"\", \"[1,f0] * [2,f0,(mm)]\66\"), ifelseif(and(Getvar(\"Cantilever_{[_ms]}\", 0), _SpanNo == 1, Getvar(\"Freedom_{m[_MCount]_su2}\") == \"Free\"), Getvar(\"N_{[_ms]_z1_b_L1}\"), and(Getvar(\"Cantilever_{[_ms]}\", 0), _SpanNo == 1), Getvar(\"N_{[_ms]_z3_b_L1}\"), Getvar(\"N_{[_ms]_z1_b_L1}\")), ifelseif(and(Getvar(\"Cantilever_{[_ms]}\", 0), _SpanNo == 1, Getvar(\"Freedom_{m[_MCount]_su2}\") == \"Free\"), Getvar(\"\66_{[_ms]_z1_b_L1}\"), and(Getvar(\"Cantilever_{[_ms]}\", 0), _SpanNo == 1), Getvar(\"\66_{[_ms]_z3_b_L1}\"), Getvar(\"\66_{[_ms]_z1_b_L1}\"))))"), 3, "StrFormat(\"\[N_{[_ms]_z3_b_L1},f0\] * \[\66_{[_ms]_z3_b_L1},f0,(mm)\]\66\")"))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ReinfShearZoneText</Name>
+<Value Type="Expression">"StrFormat(\"[N_{[_msz]_v},f0] * [\66_{[_msz]_v},f0,(mm)] legs \@ [s_{[_msz]_v},f0,(mm)] c/c\")"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ReinfTextOutExp</Name>
+<Value Type="Expression">EvalDo("Setvar(\"_TopLTextOut\", \"\", \"th\")", "Setvar(\"_tLCount\", 1)", "Setvar(\"_BotLTextOut\", \"\", \"th\")", "Setvar(\"_bLCount\", 1)", "_ReinfTopLayerTextOut", "_ReinfBotLayerTextOut", "Setvar(\"_RebarTText\", Eval(if(_MSign == \"neg\", if(Getvar(\"N_{[_msz]_tL}\", 1) == 1, _ReinfTopZoneText, \"_TopLTextOut\"), if(Getvar(\"N_{[_msz]_bL}\", 1) == 1, _ReinfBotZoneText, \"_BotLTextOut\"))), \"th\")", "Setvar(\"_RebarCText\", Eval(if(_MSign == \"pos\", if(Getvar(\"N_{[_msz]_tL}\", 1) == 1, _ReinfTopZoneText, \"_TopLTextOut\"), if(Getvar(\"N_{[_msz]_bL}\", 1) == 1, _ReinfBotZoneText, \"_BotLTextOut\"))), \"th\")")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ReinfTopZoneLayerText</Name>
+<Value Type="Expression">if(DesignOption == "Design", "if(GetVar(\"_RebarSelection_{[DesignSection]}\", \"\") == \"User\", StrFormat(\"[1,f0,mm^(2)]\", getVar(\"A_{s,prov_t_[DesignSection]}\", 0mm^(2))), StrFormat(\"[1][2]\", StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", Getvar(\"N_{[_s]_t_L[_tLCount]}\"), Getvar(\"\66_{[_s]_t_L[_tLCount]}\")), StrFormat(if(Getvar(\"N_{[_s]_add_t_L[_tLCount]}\") &lt; 1, \"\", \" + [1,f0] * [2,f0,(mm)]\66\"), Getvar(\"N_{[_s]_add_t_L[_tLCount]}\"), Getvar(\"\66_{[_s]_add_t_L[_tLCount]}\"))))", "StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", Getvar(\"N_{[_msz]_t_L[_tLCount]}\"), Getvar(\"\66_{[_msz]_t_L[_tLCount]}\"))")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ReinfTopZoneText</Name>
+<Value Type="Expression">if(DesignOption == "Design", "StrFormat(\"[1][2]\", StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", Getvar(\"N_{[_s]_t_L1}\"), Getvar(\"\66_{[_s]_t_L1}\")), StrFormat(if(Getvar(\"N_{[_s]_add_t_L1}\") &lt; 1, \"\", \" + [1,f0] * [2,f0,(mm)]\66\"), Getvar(\"N_{[_s]_add_t_L1}\"), Getvar(\"\66_{[_s]_add_t_L1}\")))", Select(_ZCount, 1, ifelseif(or(_TopReinfOption == 1, _L &lt;= L_{max,short}), "StrFormat(\"[1]\", StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", GetVar(\"N_{[_ms]_z1_t_L1}\"), Getvar(\"\66_{[_ms]_z1_t_L1}\")))", _TopReinfOption == 2, "StrFormat(\"[1][2]\", StrFormat(if(Getvar(\"N_{[_ms]_z1_t_L1}\") == 0, \"\", \"[1,f0] * [2,f0,(mm)]\66 + \"), Getvar(\"N_{[_ms]_z1_t_L1}\"), Getvar(\"\66_{[_ms]_z1_t_L1}\")), StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", Getvar(\"N_{[_ms]_z2l_t_L1}\"), Getvar(\"\66_{[_ms]_z2l_t_L1}\")))", "StrFormat(\"[1][2]\", StrFormat(if(Getvar(\"N_{[_ms]_z1_t_L1}\") == 0, \"\", \"[1,f0] * [2,f0,(mm)]\66 + \"), Getvar(\"N_{[_ms]_z1_t_L1}\"), Getvar(\"\66_{[_ms]_z1_t_L1}\")), StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", Getvar(\"N_{[_ms]_z2_t_L1}\"), Getvar(\"\66_{[_ms]_z2_t_L1}\")))"), 2, ifelseif(or(_TopReinfOption == 1, _L &lt;= L_{max,short}), "StrFormat(\"[1]\", StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", GetVar(\"N_{[_ms]_z2_t_L1}\"), Getvar(\"\66_{[_ms]_z2_t_L1}\")))", _TopReinfOption == 2, "StrFormat(\"[1]\", StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", if(_Side == \"l\", GetVar(\"N_{[_ms]_z2l_t_L1}\"), GetVar(\"N_{[_ms]_z2r_t_L1}\")), if(_Side == \"l\", Getvar(\"\66_{[_ms]_z2l_t_L1}\"), Getvar(\"\66_{[_ms]_z2r_t_L1}\"))))", "StrFormat(\"[1]\", StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", GetVar(\"N_{[_ms]_z2_t_L1}\"), Getvar(\"\66_{[_ms]_z2_t_L1}\")))"), 3, ifelseif(or(_TopReinfOption == 1, _L &lt;= L_{max,short}), "StrFormat(\"[1]\", StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", GetVar(\"N_{[_ms]_z3_t_L1}\"), Getvar(\"\66_{[_ms]_z3_t_L1}\")))", _TopReinfOption == 2, "StrFormat(\"[1][2]\", StrFormat(if(Getvar(\"N_{[_ms]_z3_t_L1}\") == 0, \"\", \"[1,f0] * [2,f0,(mm)]\66 + \"), Getvar(\"N_{[_ms]_z3_t_L1}\"), Getvar(\"\66_{[_ms]_z3_t_L1}\")), StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", Getvar(\"N_{[_ms]_z2r_t_L1}\"), Getvar(\"\66_{[_ms]_z2r_t_L1}\")))", "StrFormat(\"[1][2]\", StrFormat(if(Getvar(\"N_{[_ms]_z3_t_L1}\") == 0, \"\", \"[1,f0] * [2,f0,(mm)]\66 + \"), Getvar(\"N_{[_ms]_z3_t_L1}\"), Getvar(\"\66_{[_ms]_z3_t_L1}\")), StrFormat(\"[1,f0] * [2,f0,(mm)]\66\", Getvar(\"N_{[_ms]_z2_t_L1}\"), Getvar(\"\66_{[_ms]_z2_t_L1}\")))")))</Value>
+</Variable>
+<Variable>
+<Name>_ReliabilityFVar</Name>
+<Value Type="String">"K_{F}"</Value>
+</Variable>
+<Variable>
+<Name>_ReliabilityVar</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ResType</Name>
+<Value Type="Expression">if(_BendingDesType == "Rectangular", "", "Flanged")</Value>
+</Variable>
+<Variable>
+<Name>_Result</Name>
+<Value Type="String">"PASS"</Value>
+</Variable>
+<Variable>
+<Name>_Result1</Name>
+<Value Type="String">"pass"</Value>
+</Variable>
+<Variable>
+<Name>_Result1_bot</Name>
+<Value Type="String">"PASS"</Value>
+</Variable>
+<Variable>
+<Name>_Result1_top</Name>
+<Value Type="String">"PASS"</Value>
+</Variable>
+<Variable>
+<Name>_Result1_v</Name>
+<Value Type="String">"PASS"</Value>
+</Variable>
+<Variable>
+<Name>_Result2</Name>
+<Value Type="String">"pass"</Value>
+</Variable>
+<Variable>
+<Name>_Result3</Name>
+<Value Type="String">"pass"</Value>
+</Variable>
+<Variable>
+<Name>_ResultFire</Name>
+<Value Type="String">"PASS - Minimum dimensions for fire resistance met"</Value>
+</Variable>
+<Variable>
+<Name>_SRef</Name>
+<Value Type="String">"_s1"</Value>
+</Variable>
+<Variable>
+<Name>_SStDActual</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_SStDAllow</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_SectionCount</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_SectionCount_{s1}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_SectionInverted</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_SectionInverted_{s1}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_SectionSketch</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_SectionSource_{s1}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_SectionStatus_{s1}</Name>
+<Value Type="String">"PASS"</Value>
+</Variable>
+<Variable>
+<Name>_SectionType</Name>
+<Value Type="String">"Rectangular"</Value>
+</Variable>
+<Variable>
+<Name>_SectionType_{s1}</Name>
+<Value Type="String">"Rectangular"</Value>
+</Variable>
+<Variable>
+<Name>_SectionU_{s1}</Name>
+<Value Type="Dim">0.7061800059024546</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_SetAdjacentZoneComp</Name>
+<Value Type="Expression">EvalDo("Setvar(\"_mszAdj\", StrFormat(ifelseif(DesignOption == \"Design\", StrFormat(\"[DesignSection]_add\"), and(_CFace == \"t\", _ZCount == 1, _TopReinfOption == 2, getvar(\"Cantilever_{[_ms]}\", 0) == 0, _L &gt; L_{max,short}), \"[_ms]_z2l\", and(_CFace == \"t\", _ZCount == 3, _TopReinfOption == 2, getvar(\"Cantilever_{[_ms]}\", 0) == 0, _L &gt; L_{max,short}), \"[_ms]_z2r\", and(_CFace == \"t\", _ZCount &lt;&gt; 2, or(_TopReinfOption == 3, and(_TopReinfOption == 2, getvar(\"Cantilever_{[_ms]}\", 0) == 1)), _L &gt; L_{max,short}), \"[_ms]_z2\", and(getvar(\"Cantilever_{[_ms]}\", 0) == 1, _NSpans == 1, _ZCount == 2, GetVar(\"Freedom_{[_m]_su1}\", \"\") == \"Fixed\"), \"[_ms]_z1\", and(getvar(\"Cantilever_{[_ms]}\", 0) == 1, _SCount == 1, _ZCount == 2), \"[_ms]_z3\", \"[_ms]_z1\")))")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_SetAdjacentZoneTension</Name>
+<Value Type="Expression">EvalDo("Setvar(\"_mszAdj\", StrFormat(ifelseif(DesignOption == \"Design\", StrFormat(\"[DesignSection]_add\"), and(_TFace == \"t\", _ZCount == 1, _TopReinfOption == 2, getvar(\"Cantilever_{[_ms]}\", 0) == 0, _L &gt; L_{max,short}), \"[_ms]_z2l\", and(_TFace == \"t\", _ZCount == 3, _TopReinfOption == 2, getvar(\"Cantilever_{[_ms]}\", 0) == 0, _L &gt; L_{max,short}), \"[_ms]_z2r\", and(_TFace == \"t\", _ZCount &lt;&gt; 2, or(_TopReinfOption == 3, and(_TopReinfOption == 2, getvar(\"Cantilever_{[_ms]}\", 0) == 1)), _L &gt; L_{max,short}), \"[_ms]_z2\", and(getvar(\"Cantilever_{[_ms]}\", 0) == 1, _NSpans == 1, _ZCount == 2, GetVar(\"Freedom_{[_m]_su1}\", \"\") == \"Fixed\"), \"[_ms]_z1\", and(getvar(\"Cantilever_{[_ms]}\", 0) == 1, _SCount == 1, _ZCount == 2), \"[_ms]_z3\", \"[_ms]_z1\")))")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_SetOuterLayerDepth</Name>
+<Value Type="Expression">EvalDo("Setvar(\"_douterEqn\", strformat(\"h - [1]d_{[_msz][_Side]_[_TFace]_L1}[2]\", if(_Multi, \"(\", \"\"), if(_Multi, StrFormat(\" * A_{s,[_msz][_Side]_[_TFace]_L1} + d_{[_mszAdj][_Side]_[_TFace]_L1} * A_{s,[_mszAdj][_Side]_[_TFace]_L1}) / (A_{s,[_msz][_Side]_[_TFace]_L1} + A_{s,[_mszAdj][_Side]_[_TFace]_L1})\"), \"\")), \"th\")", "Setvar(\"d_{[_TFace]_[_msz][_Side]_outer}\", Eval(_douterEqn))", "Setvar(\"d_{o}\", Eval(_douterEqn))")</Value>
+</Variable>
+<Variable>
+<Name>_ShearString_{s1}</Name>
+<Value Type="String">"Max shear 50.0 kN, Design shear 50.0 kN"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ShearTableOutputText</Name>
+<Value Type="Expression">if(_OutputMaxShear, "StrFormat(\"@[_ZRef]@[_ZUnit]@[_ZAsprov,f1,(kN)]@[_ZAsreq,f1,(kN)]@@[_ZU,f3]@[_Result]@[_Note]\")", "StrFormat(\"@[_ZRef]@[_ZUnit]@[_ZAsprov,f0,(mm^(2)/m)]@[_ZAsreq,f0,(mm^(2)/m)]@@[_ZU,f3]@[_Result]@[_Note]\")")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ShearTableZoneOutput</Name>
+<Value Type="Expression">EvalDo("Setvar(\"_OutputMaxShear\", if(and(_ZoneNo &lt;&gt; 2, Getvar(\"V_{Ed,max_[_PreviewSection]}\", 0kN) &gt; Getvar(\"V_{Rd,max_[_PreviewSection]}\", 0kN)), 1, 0), \"th\")", "setvar(\"_ZRef\", StrFormat(if(DesignOption == \"Analysis\", \"Zone [_ZoneRef][1]\", \"Shear[1]\"), if(_OutputMaxShear, \"\", StrFormat(\" ([1,f1,kN])\", Getvar(\"V_{[_PreviewSection]}\", 0kN)))), \"th\")", "setvar(\"_ZRefNoShear\", StrFormat(\"Zone [_ZoneRef]\"), \"th\")", "Setvar(\"_ZUnit\", if(_OutputMaxShear, \"kN\", \"mm^(2)/m\"))", "Setvar(\"_ZAsprov\", if(_OutputMaxShear, Getvar(\"V_{Rd,max_[_PreviewSection]}\", 0kN), GetVar(\"A_{sv,prov_[_PreviewSection]}\", 1mm^(2)/mm)))", "Setvar(\"_ZAsreq\", if(_OutputMaxShear, Getvar(\"V_{Ed,max_[_PreviewSection]}\", 0kN), GetVar(\"A_{sv,req_[_PreviewSection]}\", 0mm^(2)/mm)))", "Setvar(\"_ZU\", _ZAsreq/_ZAsprov)", "Setvar(\"_Note\", ifelseif(_ShearZoneValid == 0, \"Length of zone 0mm\", _OutputMaxShear, \" (max shear force)\", _ZU &gt; 1, \"\", Getvar(\"s_{[_PreviewSection]_v}\", 0mm) &gt; Getvar(\"s_{[_PreviewSection]_vl,max}\", 0mm), \" (max long. spacing)\", Getvar(\"A_{sv,min_[_PreviewSection]}\", 0mm^(2)) &gt; Getvar(\"A_{sv,prov_[_PreviewSection]}\", 0mm^(2)), \" (min shear reinforcement)\", \"\"), \"th\")", "Setvar(\"_Result\", ifelseif(_ZAsreq/_ZAsprov &gt; 1, \"FAIL\", _OutputMaxShear, \"FAIL\", Getvar(\"s_{[_PreviewSection]_v}\", 0mm) &gt; Getvar(\"s_{[_PreviewSection]_vl,max}\", 0mm), \"FAIL\", Getvar(\"A_{sv,min_[_PreviewSection]}\", 0mm^(2)/m) &gt; Getvar(\"A_{sv,prov_[_PreviewSection]}\", 0mm^(2)/m), \"FAIL\", \"PASS\"))", "Setvar(\"_TabShearOutput[_TabOutShearCount]\", if(_ShearZoneValid == 1, Eval(_ShearTableOutputText), \"@[_ZRefNoShear]@[_None]@[_None]@[_None]@@[_None]@@[_Note]\"))", "Increment(\"_TabOutShearCount\", 1)")</Value>
+</Variable>
+<Variable>
+<Name>_ShearText</Name>
+<Value Type="String">"2 * 8 legs \@ 250 c/c"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ShearTextCastinPlace</Name>
+<Value Type="Expression">DrawStringIf(_IncludeRebarText, _xText, _yText, Eval(_ReinfShearZoneText))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ShearTextPrecast</Name>
+<Value Type="Expression">DrawStringIf(_IncludeRebarText, _xText, _yText, StrReplace(Eval(_ReinfShearZoneText), " \@", "\n\@"))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ShearZoneValid</Name>
+<Value Type="Expression">ifelseif(DesignOption == "Design", 1, Getvar("r_{[_PreviewSpan]_Vz[_ZoneNo]}", 0) &gt; 0, 1, 0)</Value>
+</Variable>
+<Variable>
+<Name>_ShowEquation</Name>
+<Value Type="String">"Equation6.10"</Value>
+</Variable>
+<Variable>
+<Name>_ShowOutput</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_ShowSingleBotLayer</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_ShowSingleTopLayer</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_SideOpp</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_SideRef</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_Sign</Name>
+<Value Type="String">"pos"</Value>
+</Variable>
+<Variable>
+<Name>_SpanCheckOA</Name>
+<Value Type="String">"PASS"</Value>
+</Variable>
+<Variable>
+<Name>_SpanDesignedM_{s1}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_SpanDesignedV_{s1}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_SpanSelected</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_Status</Name>
+<Value Type="String">"Section check (1 pass, 0 fail)"</Value>
+</Variable>
+<Variable>
+<Name>_StatusOA</Name>
+<Value Type="String">"Section check (1 pass, 0 fail)"</Value>
+</Variable>
+<Variable>
+<Name>_StrCombEqn</Name>
+<Value Type="String">"_Eqn6.10"</Value>
+</Variable>
+<Variable>
+<Name>_SuCount</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>_SubType</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_SubsCrackCk_{s1_neg}</Name>
+<Value Type="String">"@min(max(1 + (300 mm - min(h, b)) * 0.35 / 500 mm, 0.65), 1)@(b - (2 * (c_{nom_s} + \66_{s1_v}) + \66_{s1_t_L1} * N_{s1_t_L1} + \66_{s1_add_t_L1} * N_{s1_add_t_L1})) / (N_{s1_t_L1} + N_{s1_add_t_L1} - 1) + \66_{s1_add_t_L1}@E_{s} / E_{cm}@(b * h^(2) / 2 + A_{s,prov} * (\61_{cr} - 1) * (h - d)) / (b * h + A_{s,prov} * (\61_{cr} - 1))@b * y@k_{c} * k * f_{ct,eff} * A_{ct} / \73_{s}@PASS - Area of tension reinforcement provided exceeds minimum required for crack control@M_{neg_QP_s1}@M_{QP} / M@f_{yd} * A_{s,req} / A_{s,prov} * R_{PL}@PASS - Maximum bar spacing exceeds actual bar spacing for crack control"</Value>
+</Variable>
+<Variable>
+<Name>_SubsCrackCk_{s1_pos}</Name>
+<Value Type="String">"@min(max(1 + (300 mm - min(h, b)) * 0.35 / 500 mm, 0.65), 1)@(b - (2 * (c_{nom_s} + \66_{s1_v}) + \66_{s1_b_L1} * N_{s1_b_L1} + \66_{s1_add_b_L1} * N_{s1_add_b_L1})) / (N_{s1_b_L1} + N_{s1_add_b_L1} - 1) + \66_{s1_add_b_L1}@E_{s} / E_{cm}@(b * h^(2) / 2 + A_{s,prov} * (\61_{cr} - 1) * (h - d)) / (b * h + A_{s,prov} * (\61_{cr} - 1))@b * y@k_{c} * k * f_{ct,eff} * A_{ct} / \73_{s}@PASS - Area of tension reinforcement provided exceeds minimum required for crack control@M_{pos_QP_s1}@M_{QP} / M@f_{yd} * A_{s,req} / A_{s,prov} * R_{PL}@PASS - Maximum bar spacing exceeds actual bar spacing for crack control"</Value>
+</Variable>
+<Variable>
+<Name>_SubsMinBotSpace_{s1}</Name>
+<Value Type="String">"@(b - (2 * (c_{nom_s} + \66_{s1_v}) + \66_{s1_b_L1} * N_{s1_b_L1} + \66_{s1_add_b_L1} * N_{s1_add_b_L1})) / (N_{s1_b_L1} + N_{s1_add_b_L1} - 1)@max(\66_{s1_add_b_L1} * k_{s1}, h_{agg} + k_{s2}, 20mm)@PASS - Actual bar spacing exceeds minimum allowable"</Value>
+</Variable>
+<Variable>
+<Name>_SubsMinTopSpace_{s1}</Name>
+<Value Type="String">"@(b - (2 * (c_{nom_s} + \66_{s1_v}) + \66_{s1_t_L1} * N_{s1_t_L1} + \66_{s1_add_t_L1} * N_{s1_add_t_L1})) / (N_{s1_t_L1} + N_{s1_add_t_L1} - 1)@max(\66_{s1_add_t_L1} * k_{s1}, h_{agg} + k_{s2}, 20mm)@PASS - Actual bar spacing exceeds minimum allowable"</Value>
+</Variable>
+<Variable>
+<Name>_SubsMntCheck_{s1_neg}</Name>
+<Value Type="String">"@ = M_{neg_s1}@@min(\64_{neg_s1}, 1)@M / (b * d^(2) * f_{ck})@(2 * \68_{} * \61_{cc} / \67_{C}) * (1 - \6C_{} * (\64 - k_{1}) / (2 * k_{2})) * (\6C_{} * (\64 - k_{1}) / (2 * k_{2}))@K' &gt; K_{} - No compression reinforcement is required"</Value>
+</Variable>
+<Variable>
+<Name>_SubsMntCheck_{s1_pos}</Name>
+<Value Type="String">"@ = M_{pos_s1}@@min(\64_{pos_s1}, 1)@M / (b * d^(2) * f_{ck})@(2 * \68_{} * \61_{cc} / \67_{C}) * (1 - \6C_{} * (\64 - k_{1}) / (2 * k_{2})) * (\6C_{} * (\64 - k_{1}) / (2 * k_{2}))@K' &gt; K_{} - No compression reinforcement is required"</Value>
+</Variable>
+<Variable>
+<Name>_SubsMnt_{s1_neg}</Name>
+<Value Type="String">"@min(0.5 * d * [1 + (1 - 2 * K / (\68_{} * \61_{cc} / \67_{C}))^(0.5)], 0.95 * d)@2 * (d - z) / \6C_{}@M / (f_{yd} * z)@2 * 16\66 + 2 * 16\66@max(0.26 * f_{ctm} / f_{yk}, 0.0013) * b * d@0.04 * b * h@PASS - Area of reinforcement provided is greater than area of reinforcement required"</Value>
+</Variable>
+<Variable>
+<Name>_SubsMnt_{s1_pos}</Name>
+<Value Type="String">"@min(0.5 * d * [1 + (1 - 2 * K / (\68_{} * \61_{cc} / \67_{C}))^(0.5)], 0.95 * d)@2 * (d - z) / \6C_{}@M / (f_{yd} * z)@3 * 16\66 + 2 * 16\66@max(0.26 * f_{ctm} / f_{yk}, 0.0013) * b * d@0.04 * b * h@PASS - Area of reinforcement provided is greater than area of reinforcement required"</Value>
+</Variable>
+<Variable>
+<Name>_SubsShearCheck_{s1}</Name>
+<Value Type="String">"@@@V_{Ed} / (b * z)@min(max(0.5 * Asin(min(2 * v_{Ed} / (\61_{cw} * f_{cwd} * v_{1}),1)), 21.8 deg), 45deg)@v_{Ed} * b / (f_{yd} * cot(\71))@max(A_{sv,min}, A_{sv,des})@2 * 8 legs \@ 250 c/c@PASS - Area of shear reinforcement provided exceeds minimum required@0.75 * d@PASS - Longitudinal spacing of shear reinforcement provided is less than maximum"</Value>
+</Variable>
+<Variable>
+<Name>_SubsShearMaxChk_{s1}</Name>
+<Value Type="String">"@V_{Ed,max_s1}@\61_{cw} * b * z * v_{1} * f_{cwd} / (cot(\71_{max}) + tan(\71_{max}))@PASS - Design shear force at support is less than maximum design shear resistance"</Value>
+</Variable>
+<Variable>
+<Name>_SubsShearSpanCheck_{s1}</Name>
+<Value Type="String">"@0.6 * (1 - f_{ck} / 250 N/mm^(2))@0.08 N/mm^(2) * b * (f_{ck} / 1 N/mm^(2))^(0.5) / f_{yk}"</Value>
+</Variable>
+<Variable>
+<Name>_SubsShearTable_{s1}</Name>
+<Value Type="String">"@0@50.0@427@770.3@50.0@0.391@284@284@186.4@186.5"</Value>
+</Variable>
+<Variable>
+<Name>_Substitution</Name>
+<Value Type="String">"Positive moment - section 6.1"</Value>
+</Variable>
+<Variable>
+<Name>_SubstitutionLimited</Name>
+<Value Type="String">"@C50/60@\61_{ccw} * f_{ck,lim} / \67_{C}"</Value>
+</Variable>
+<Variable>
+<Name>_SubstitutionShear</Name>
+<Value Type="String">"@f_{yk} / \67_{S}"</Value>
+</Variable>
+<Variable>
+<Name>_SubstitutionTable</Name>
+<Value Type="String">"@1@0.0@449@0.000@0.207@427@56@0@0@225@272@149.2@100.0@449@0.047@0.207@427@56@0@539@225@261@186.4"</Value>
+</Variable>
+<Variable>
+<Name>_SubstitutionTorsion</Name>
+<Value Type="String">"@0.3 N/mm^(2) * (f_{ck}/ 1 N/mm^(2))^(2/3)@0.7 * f_{ctm}@\61_{ct} * f_{ctk,0,05} / \67_{C}"</Value>
+</Variable>
+<Variable>
+<Name>_SumSubsCrackCk_{s1_neg}</Name>
+<Value Type="String">"@PASS - Area of tension reinforcement provided exceeds minimum required for crack control@PASS - Maximum bar spacing exceeds actual bar spacing for crack control"</Value>
+</Variable>
+<Variable>
+<Name>_SumSubsCrackCk_{s1_pos}</Name>
+<Value Type="String">"@PASS - Area of tension reinforcement provided exceeds minimum required for crack control@PASS - Maximum bar spacing exceeds actual bar spacing for crack control"</Value>
+</Variable>
+<Variable>
+<Name>_SumSubsMinBotSpace_{s1}</Name>
+<Value Type="String">"@PASS - Actual bar spacing exceeds minimum allowable"</Value>
+</Variable>
+<Variable>
+<Name>_SumSubsMinTopSpace_{s1}</Name>
+<Value Type="String">"@PASS - Actual bar spacing exceeds minimum allowable"</Value>
+</Variable>
+<Variable>
+<Name>_SumSubsMntCheck_{s1_neg}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_SumSubsMntCheck_{s1_pos}</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_SumSubsMnt_{s1_neg}</Name>
+<Value Type="String">"@PASS - Area of reinforcement provided is greater than area of reinforcement required"</Value>
+</Variable>
+<Variable>
+<Name>_SumSubsMnt_{s1_pos}</Name>
+<Value Type="String">"@PASS - Area of reinforcement provided is greater than area of reinforcement required"</Value>
+</Variable>
+<Variable>
+<Name>_SumSubsShearCheck_{s1}</Name>
+<Value Type="String">"@PASS - Area of shear reinforcement provided exceeds minimum required@PASS - Longitudinal spacing of shear reinforcement provided is less than maximum"</Value>
+</Variable>
+<Variable>
+<Name>_SumSubsShearMaxChk_{s1}</Name>
+<Value Type="String">"@PASS - Design shear force at support is less than maximum design shear resistance"</Value>
+</Variable>
+<Variable>
+<Name>_TabOutMntCount</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>_TabOutShearCount</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_TabOutput1</Name>
+<Value Type="String">"@Moment neg (0.0 kNm)@mm^(2)@804@0@@0.000@PASS@"</Value>
+</Variable>
+<Variable>
+<Name>_TabOutput2</Name>
+<Value Type="String">"@Moment pos (100.0 kNm)@mm^(2)@1005@539@@0.536@PASS@"</Value>
+</Variable>
+<Variable>
+<Name>_TabOutput3</Name>
+<Value Type="String">"@Shear reinforcement@mm^(2)/m@402@284@0.706@pass"</Value>
+</Variable>
+<Variable>
+<Name>_TabResult</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_TabShearOutput1</Name>
+<Value Type="String">"@Shear (50.0 kN)@mm^(2)/m@402@284@@0.706@PASS@"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_TableOutputSubs</Name>
+<Value Type="Expression">SetVar("_TableSubs[_index]_{[_PreviewSection]}", StrInsert(StrTrimEnd(StrReplace(Getvar("_Preview[_index]_{[_PreviewSection]}", ""), "\t", "@", "[image-fail", "FAIL", "[image-pass", "PASS"), "]"), "@", 1))</Value>
+</Variable>
+<Variable>
+<Name>_TableSubs1_{s1}</Name>
+<Value Type="String">"@Top reinforcement@mm^(2)@804@0@0.000@PASS"</Value>
+</Variable>
+<Variable>
+<Name>_TableSubs2_{s1}</Name>
+<Value Type="String">"@Bottom reinforcement@mm^(2)@1005@539@0.536@PASS"</Value>
+</Variable>
+<Variable>
+<Name>_TableSubs3_{s1}</Name>
+<Value Type="String">"@Shear reinforcement@mm^(2)/m@402@284@0.706@PASS"</Value>
+</Variable>
+<Variable>
+<Name>_TopReinfOption</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_UserNoteRef</Name>
+<Value Type="String">"ShearNote"</Value>
+</Variable>
+<Variable>
+<Name>_UserShortRef</Name>
+<Value Type="String">"Shear"</Value>
+</Variable>
+<Variable>
+<Name>_Utilisation</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_VRdcEqn</Name>
+<Value Type="Expression">Strformat("max(C_{Rd,c} * k_{v} * 1N/mm^(2)*(100 * \72_{l} * f_{ck[1]}/1N/mm^(2))^(1/3) * b * d, v_{min} * b * d)", if(GetVar("f_{ck[_CheckTypeSubsc]}") &gt; GetVar("f_{ck,lim}"), ",lim", StrFormat("[_CheckTypeSubsc]")))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_VRdcbEqn</Name>
+<Value Type="Expression">Strformat("max(C_{Rd,c} * k_{v} * 1N/mm^(2)*(100 * \72_{l,b} * f_{ck[1]}/1N/mm^(2))^(1/3) * d, V_{Rd,c,b,min})", if(GetVar("f_{ck[_CheckTypeSubsc]}") &gt; GetVar("f_{ck,lim}"), ",lim", StrFormat("[_CheckTypeSubsc]")))</Value>
+</Variable>
+<Variable>
+<Name>_Z2Count</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>_ZAsprov</Name>
+<Value Type="Dim" Length="1">0.0004021238596608</Value>
+</Variable>
+<Variable>
+<Name>_ZAsreq</Name>
+<Value Type="Dim" Length="1">0.00028397182958878156</Value>
+</Variable>
+<Variable>
+<Name>_ZCount</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_ZCountPrev</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_ZU</Name>
+<Value Type="Dim">0.7061800059024546</Value>
+</Variable>
+<Variable>
+<Name>_ZUSpanMax</Name>
+<Value Type="Dim">0.7061800059024546</Value>
+</Variable>
+<Variable>
+<Name>_ZUmax</Name>
+<Value Type="Dim">0.7061800059024546</Value>
+</Variable>
+<Variable>
+<Name>_ZUnit</Name>
+<Value Type="String">"mm^(2)/m"</Value>
+</Variable>
+<Variable>
+<Name>_Zone1BotChk_{s1}</Name>
+<Value Type="String">"PASS"</Value>
+</Variable>
+<Variable>
+<Name>_Zone1BotU_{s1}</Name>
+<Value Type="Dim">0.5363620459356611</Value>
+</Variable>
+<Variable>
+<Name>_Zone1ShearChk_{s1}</Name>
+<Value Type="String">"PASS"</Value>
+</Variable>
+<Variable>
+<Name>_Zone1ShearU_{s1}</Name>
+<Value Type="Dim">0.7061800059024546</Value>
+</Variable>
+<Variable>
+<Name>_Zone1TopChk_{s1}</Name>
+<Value Type="String">"PASS"</Value>
+</Variable>
+<Variable>
+<Name>_Zone1TopU_{s1}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_Zone2Count</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_Zone2LRCombined</Name>
+<Value Type="Expression">EvalDo("setvar(\"_Check2_top_comb\", Strformat(\"A_{s,provL} [A_{s,prov_t_[_ms]_z2l},f0,mm^(2)]      A_{s,provR} [A_{s,prov_t_[_ms]_z2r},f0,mm^(2)]\"))", "setvar(\"_Result2_top_comb\", if(EqualsOneOf(\"FAIL\", _Result2l_top, _Result2r_top), \"FAIL\", \"PASS\"))")</Value>
+</Variable>
+<Variable>
+<Name>_ZoneNo</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_\44FtdEqn</Name>
+<Value Type="Expression">"0.5 * min(2 * (M_{max} - M) / z, V_{Ed}) * cot(\71)"</Value>
+</Variable>
+<Variable>
+<Name>_aLibXXX</Name>
+<Value Type="String">"$(SysLbrDir)General member analysis-x-x-x.lbr"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_calcSectionArea</Name>
+<Value Type="Expression">Select( _SectionType, "Rectangular", h * b,"Circle", \70 * b^(2) / 4.0,"Flanged T", b * h + (b_{f} - b) * h_{f},"Flanged L", b * h + (b_{f} - b) * h_{f} )</Value>
+</Variable>
+<Variable>
+<Name>_code</Name>
+<Value Type="String">"EN1992"</Value>
+</Variable>
+<Variable>
+<Name>_d2s1Eqn</Name>
+<Value Type="String">"(d_{s,s1_t} * A_{s,s1_t} + d_{s,s1_add_t} * A_{s,s1_add_t}) / A_{s2,prov}"</Value>
+</Variable>
+<Variable>
+<Name>_dModule</Name>
+<Value Type="String">"RC member EN1992 calc module"</Value>
+</Variable>
+<Variable>
+<Name>_dSide</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_dTEqn</Name>
+<Value Type="String">"d_{s1_add_b_L1} * A_{s,s1_add_b_L1} / A_{s,s1_add_b}"</Value>
+</Variable>
+<Variable>
+<Name>_ds1Eqn</Name>
+<Value Type="String">"h - (d_{s,s1_b} * A_{s,s1_b} + d_{s,s1_add_b} * A_{s,s1_add_b}) / A_{s,prov}"</Value>
+</Variable>
+<Variable>
+<Name>_incBendingPosZone1_s1</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_incCrackingPosZone1_s1</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_incMntOutput_neg_s1</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_incMntOutput_pos_s1</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_incOutput_{s1}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_incSectionDetails_s1</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_incShear_s1</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_incUserNote</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_isCrackTableValid</Name>
+<Value Type="Expression">if(and(if(_MSign == "pos", c_{nom_b}, c_{nom_t}) &lt;= 25mm, f_{ct,eff} &lt;= 2.9 N/mm^(2)), 1, 0)</Value>
+</Variable>
+<Variable>
+<Name>_isElementPrecast</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_k1Eqn</Name>
+<Value Type="Expression">"0.40"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_k2Eqn</Name>
+<Value Type="Expression">StrFormat("1.0 * (0.6 + 0.0014 / \65_{cu2[_CheckTypeSubsc]})")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_k3Eqn</Name>
+<Value Type="Expression">"0.40"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_k4Eqn</Name>
+<Value Type="Expression">StrFormat("1.0 * (0.6 + 0.0014 / \65_{cu2[_CheckTypeSubsc]})")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_kEqn</Name>
+<Value Type="Expression">"min(max(1 + (300 mm - min(h, b)) * 0.35 / 500 mm, 0.65), 1)"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_kvEqn</Name>
+<Value Type="Expression">"min(1 + \D6(200mm / d), 2)"</Value>
+</Variable>
+<Variable>
+<Name>_lang</Name>
+<Value Type="String">"engb"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_m</Name>
+<Value Type="Expression">""</Value>
+</Variable>
+<Variable>
+<Name>_minmax</Name>
+<Value Type="String">"max"</Value>
+</Variable>
+<Variable>
+<Name>_mszAdj</Name>
+<Value Type="String">"s1_add"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_msza</Name>
+<Value Type="Expression">StrFormat(if(DesignOption == "Analysis", "m[_MCount]_s[_SCount]_z[_ZAddCount]_[_BarPos]", if(_TopRebarPos == "Main", "[DesignSection]_add_[_BarPos]", "add_b,t")))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_mszt</Name>
+<Value Type="Expression">StrFormat(if(DesignOption == "Analysis", "m[_MCount]_s[_SCount]_z[_ThroughBarsZCount][_ThroughBarsSide]_[_BarPos]", if(_TopRebarPos == "Main", "[DesignSection]_[_BarPos]", "b,t")))</Value>
+</Variable>
+<Variable>
+<Name>_rcLinkDesignationReducedList</Name>
+<Value Type="String">"4,5,6,7,8,9,10,11,14,18"</Value>
+</Variable>
+<Variable>
+<Name>_rcLinkDiameterReducedList</Name>
+<Value Type="String">"12,16,20,25,32,40"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_s</Name>
+<Value Type="Expression">If(DesignOption == "Design", DesignSection, Getvar("_SpanNo", 1))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_sClearLayerBotMinEqn</Name>
+<Value Type="Expression">StrFormat("max([1] * k_{s1_layer}, h_{agg} + k_{s2}, 20mm)", StrFormat(_MaxBarDiaBotZone))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_sClearLayerTopMinEqn</Name>
+<Value Type="Expression">StrFormat("max([1] * k_{s1_layer}, h_{agg} + k_{s2}, 20mm)", StrFormat(_MaxBarDiaTopZone))</Value>
+</Variable>
+<Variable>
+<Name>_sbarEqn</Name>
+<Value Type="String">"(b - (2 * (c_{nom_s} + \66_{s1_v}) + \66_{s1_b_L1} * N_{s1_b_L1} + \66_{s1_add_b_L1} * N_{s1_add_b_L1})) / (N_{s1_b_L1} + N_{s1_add_b_L1} - 1) + \66_{s1_add_b_L1}"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_spantodepthallowEqn</Name>
+<Value Type="Expression">"min(span_to_depth_{basic} * K_{s} * F1 * F2, 40 * K_{b})"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_svlmaxEqn</Name>
+<Value Type="Expression">"0.75 * d"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_svtmaxEqn</Name>
+<Value Type="Expression">"min(0.75 * d, 600 mm)"</Value>
+</Variable>
+<Variable>
+<Name>_uiDesignForce</Name>
+<Value Type="String">"Moment"</Value>
+</Variable>
+<Variable>
+<Name>_uiSketchSelection</Name>
+<Value Type="String">"Section"</Value>
+</Variable>
+<Variable>
+<Name>_uiSpanPage</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_unit</Name>
+<Value Type="String">"si"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_us</Name>
+<Value Type="Expression">""</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_v1Eqn</Name>
+<Value Type="Expression">StrFormat("0.6 * (1 - f_{ck[1]} / 250 N/mm^(2))", if(GetVar("f_{ck[_CheckTypeSubsc]}") &gt; GetVar("f_{ck,lim}"), ",lim", StrFormat("[_CheckTypeSubsc]")))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_vEqn</Name>
+<Value Type="Expression">StrFormat("0.6 * (1 - f_{ck[1]} / 250 N/mm^(2))", if(GetVar("f_{ck[_CheckTypeSubsc]}") &gt; GetVar("f_{ck,lim}"), ",lim", StrFormat("[_CheckTypeSubsc]")))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_vminEqn</Name>
+<Value Type="Expression">StrFormat("0.035 N/mm^(2) * k_{v}^(3/2) * (f_{ck[1]} / 1N/mm^(2))^(0.5)", if(GetVar("f_{ck[_CheckTypeSubsc]}") &gt; GetVar("f_{ck,lim}"), ",lim", StrFormat("[_CheckTypeSubsc]")))</Value>
+</Variable>
+<Variable>
+<Name>_yLayer</Name>
+<Value Type="Dim" Length="1">0.084</Value>
+</Variable>
+<Variable>
+<Name>b</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{f_s1}</Name>
+<Value Type="Dim" Length="1">0.75</Value>
+</Variable>
+<Variable>
+<Name>b_{min}</Name>
+<Value Type="Dim" Length="1">0.12</Value>
+</Variable>
+<Variable>
+<Name>b_{s1}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>c_{nom_b}</Name>
+<Value Type="Dim" Length="1">0.035</Value>
+</Variable>
+<Variable>
+<Name>c_{nom_s}</Name>
+<Value Type="Dim" Length="1">0.035</Value>
+</Variable>
+<Variable>
+<Name>c_{nom_t}</Name>
+<Value Type="Dim" Length="1">0.035</Value>
+</Variable>
+<Variable>
+<Name>canvasMarginBottom</Name>
+<Value Type="Dim" Length="1">0.052000000000000005</Value>
+</Variable>
+<Variable>
+<Name>canvasMarginLeft</Name>
+<Value Type="Dim" Length="1">0.052000000000000005</Value>
+</Variable>
+<Variable>
+<Name>canvasMarginRight</Name>
+<Value Type="Dim" Length="1">0.052000000000000005</Value>
+</Variable>
+<Variable>
+<Name>canvasMarginTop</Name>
+<Value Type="Dim" Length="1">0.02</Value>
+</Variable>
+<Variable>
+<Name>canvasX</Name>
+<Value Type="Dim" Length="1">0.40399999999999997</Value>
+</Variable>
+<Variable>
+<Name>canvasY</Name>
+<Value Type="Dim" Length="1">0.5720000000000001</Value>
+</Variable>
+<Variable>
+<Name>d</Name>
+<Value Type="Dim" Length="1">0.449</Value>
+</Variable>
+<Variable>
+<Name>d'</Name>
+<Value Type="Dim" Length="1">0.051000000000000004</Value>
+</Variable>
+<Variable>
+<Name>d_{2_b_s1}</Name>
+<Value Type="Dim" Length="1">0.051000000000000004</Value>
+</Variable>
+<Variable>
+<Name>d_{2_t_s1}</Name>
+<Value Type="Dim" Length="1">0.051000000000000004</Value>
+</Variable>
+<Variable>
+<Name>d_{2}</Name>
+<Value Type="Dim" Length="1">0.051000000000000004</Value>
+</Variable>
+<Variable>
+<Name>d_{b_edge_L1}</Name>
+<Value Type="Dim" Length="1">0.043000000000000003</Value>
+</Variable>
+<Variable>
+<Name>d_{b_edge_L2}</Name>
+<Value Type="Dim" Length="1">0.084</Value>
+</Variable>
+<Variable>
+<Name>d_{b_edge_L3}</Name>
+<Value Type="Dim" Length="1">0.129</Value>
+</Variable>
+<Variable>
+<Name>d_{b_s1_outer}</Name>
+<Value Type="Dim" Length="1">0.449</Value>
+</Variable>
+<Variable>
+<Name>d_{b_s1}</Name>
+<Value Type="Dim" Length="1">0.449</Value>
+</Variable>
+<Variable>
+<Name>d_{o}</Name>
+<Value Type="Dim" Length="1">0.449</Value>
+</Variable>
+<Variable>
+<Name>d_{t_edge_L1}</Name>
+<Value Type="Dim" Length="1">0.043000000000000003</Value>
+</Variable>
+<Variable>
+<Name>d_{t_edge_L2}</Name>
+<Value Type="Dim" Length="1">0.084</Value>
+</Variable>
+<Variable>
+<Name>d_{t_s1_outer}</Name>
+<Value Type="Dim" Length="1">0.449</Value>
+</Variable>
+<Variable>
+<Name>d_{t_s1}</Name>
+<Value Type="Dim" Length="1">0.449</Value>
+</Variable>
+<Variable>
+<Name>f_{cd}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">19833333.333333332</Value>
+</Variable>
+<Variable>
+<Name>f_{ck,cube}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">50000000</Value>
+</Variable>
+<Variable>
+<Name>f_{ck,lim}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">50000000</Value>
+</Variable>
+<Variable>
+<Name>f_{ck}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">35000000</Value>
+</Variable>
+<Variable>
+<Name>f_{cm}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">43000000</Value>
+</Variable>
+<Variable>
+<Name>f_{ct,d}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">1497982.472791111</Value>
+</Variable>
+<Variable>
+<Name>f_{ct,eff}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">3209962.441695238</Value>
+</Variable>
+<Variable>
+<Name>f_{ctk,0,05}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">2246973.7091866666</Value>
+</Variable>
+<Variable>
+<Name>f_{ctm}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">3209962.441695238</Value>
+</Variable>
+<Variable>
+<Name>f_{cwd,lim}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">33333333.333333332</Value>
+</Variable>
+<Variable>
+<Name>f_{cwd}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">23333333.333333332</Value>
+</Variable>
+<Variable>
+<Name>f_{sc}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">63919821.826281294</Value>
+</Variable>
+<Variable>
+<Name>f_{yd}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">434782608.6956522</Value>
+</Variable>
+<Variable>
+<Name>f_{yk,upper}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">600000000</Value>
+</Variable>
+<Variable>
+<Name>f_{yk}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">500000000</Value>
+</Variable>
+<Variable>
+<Name>h</Name>
+<Value Type="Dim" Length="1">0.5</Value>
+</Variable>
+<Variable>
+<Name>h_{agg}</Name>
+<Value Type="Dim" Length="1">0.02</Value>
+</Variable>
+<Variable>
+<Name>h_{f_s1}</Name>
+<Value Type="Dim" Length="1">0.15</Value>
+</Variable>
+<Variable>
+<Name>h_{min}</Name>
+<Value Type="Dim" Length="1">0.12</Value>
+</Variable>
+<Variable>
+<Name>h_{s1}</Name>
+<Value Type="Dim" Length="1">0.5</Value>
+</Variable>
+<Variable>
+<Name>k</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>k_{1}</Name>
+<Value Type="Dim">0.4</Value>
+</Variable>
+<Variable>
+<Name>k_{2}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>k_{3}</Name>
+<Value Type="Dim">0.4</Value>
+</Variable>
+<Variable>
+<Name>k_{4}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>k_{5}</Name>
+<Value Type="Dim">0.7</Value>
+</Variable>
+<Variable>
+<Name>k_{\44F}</Name>
+<Value Type="Dim">0.4</Value>
+</Variable>
+<Variable>
+<Name>k_{c}</Name>
+<Value Type="Dim">0.4</Value>
+</Variable>
+<Variable>
+<Name>k_{s1_layer}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>k_{s1}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>k_{s2}</Name>
+<Value Type="Dim" Length="1">0.005</Value>
+</Variable>
+<Variable>
+<Name>margin</Name>
+<Value Type="Dim" Length="1">0.02</Value>
+</Variable>
+<Variable>
+<Name>r_{Vz}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>rc_bar_type</Name>
+<Value Type="String">"Dia"</Value>
+</Variable>
+<Variable>
+<Name>s_{bar,ctr_b_s1}</Name>
+<Value Type="Dim" Length="1">0.049499999999999995</Value>
+</Variable>
+<Variable>
+<Name>s_{bar,ctr_t_s1}</Name>
+<Value Type="Dim" Length="1">0.06599999999999999</Value>
+</Variable>
+<Variable>
+<Name>s_{bar,max_b_s1}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>s_{bar,max_t_s1}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>s_{bar,max}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>s_{bar,min_b_s1}</Name>
+<Value Type="Dim" Length="1">0.025</Value>
+</Variable>
+<Variable>
+<Name>s_{bar,min_t_s1}</Name>
+<Value Type="Dim" Length="1">0.025</Value>
+</Variable>
+<Variable>
+<Name>s_{bar,min}</Name>
+<Value Type="Dim" Length="1">0.025</Value>
+</Variable>
+<Variable>
+<Name>s_{bar_b_s1}</Name>
+<Value Type="Dim" Length="1">0.033499999999999995</Value>
+</Variable>
+<Variable>
+<Name>s_{bar_t_s1}</Name>
+<Value Type="Dim" Length="1">0.04999999999999999</Value>
+</Variable>
+<Variable>
+<Name>s_{bar}</Name>
+<Value Type="Dim" Length="1">0.049499999999999995</Value>
+</Variable>
+<Variable>
+<Name>s_{bot,min}</Name>
+<Value Type="Dim" Length="1">0.025</Value>
+</Variable>
+<Variable>
+<Name>s_{bot}</Name>
+<Value Type="Dim" Length="1">0.033499999999999995</Value>
+</Variable>
+<Variable>
+<Name>s_{s1_vl,max}</Name>
+<Value Type="Dim" Length="1">0.33675</Value>
+</Variable>
+<Variable>
+<Name>s_{s1_v}</Name>
+<Value Type="Dim" Length="1">0.25</Value>
+</Variable>
+<Variable>
+<Name>s_{top,min}</Name>
+<Value Type="Dim" Length="1">0.025</Value>
+</Variable>
+<Variable>
+<Name>s_{top}</Name>
+<Value Type="Dim" Length="1">0.04999999999999999</Value>
+</Variable>
+<Variable>
+<Name>s_{vl,max}</Name>
+<Value Type="Dim" Length="1">0.33675</Value>
+</Variable>
+<Variable>
+<Name>textSize</Name>
+<Value Type="Dim" Length="1">0.016</Value>
+</Variable>
+<Variable>
+<Name>unitX</Name>
+<Value Type="Dim" Length="1">0.012</Value>
+</Variable>
+<Variable>
+<Name>unitY</Name>
+<Value Type="Dim" Length="1">0.02</Value>
+</Variable>
+<Variable>
+<Name>v</Name>
+<Value Type="Dim">0.2</Value>
+</Variable>
+<Variable>
+<Name>v_{1}</Name>
+<Value Type="Dim">0.516</Value>
+</Variable>
+<Variable>
+<Name>v_{Ed}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">390731.84073770174</Value>
+</Variable>
+<Variable>
+<Name>w_{k}</Name>
+<Value Type="Dim" Length="1">0.0003</Value>
+</Variable>
+<Variable>
+<Name>x</Name>
+<Value Type="Dim" Length="1">0.056125000000000064</Value>
+</Variable>
+<Variable>
+<Name>y</Name>
+<Value Type="Dim" Length="1">0.243711329630171</Value>
+</Variable>
+<Variable>
+<Name>z</Name>
+<Value Type="Dim" Length="1">0.42655</Value>
+</Variable>
+<Variable>
+<Name>z_{s1_neg}</Name>
+<Value Type="Dim" Length="1">0.42655</Value>
+</Variable>
+<Variable>
+<Name>z_{s1_pos}</Name>
+<Value Type="Dim" Length="1">0.42655</Value>
+</Variable>
+</Variables>
+</VariableSection>
+</VariableSections>

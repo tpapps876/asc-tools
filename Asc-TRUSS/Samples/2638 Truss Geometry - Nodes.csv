@@ -1,0 +1,63 @@
+Node,X (mm),Y (mm),Description
+T0,0,11771,Top chord / support
+B0,0,9800,Bottom chord / support
+T1,2667,12006,Top chord
+B1,2667,9800,Bottom chord
+T2,4496,12166,Top chord
+B2,4496,9800,Bottom chord
+T3,6325,12327,Top chord
+B3,6325,9800,Bottom chord
+T4,8153,12488,Top chord
+B4,8153,9800,Bottom chord
+T5,9982,12649,Top chord
+B5,9982,9800,Bottom chord
+T6,11811,12810,Top chord
+B6,11811,9800,Bottom chord
+T7,13640,12971,Top chord
+B7,13640,9800,Bottom chord
+T8,15469,13132,Top chord
+B8,15469,9800,Bottom chord
+T9,17297,13293,Top chord
+B9,17297,9800,Bottom chord
+T10,19126,13453,Top chord
+B10,19126,9800,Bottom chord
+T11,20955,13614,Top chord
+M11,20955,11788,Mid-height K node on vertical
+B11,20955,9800,Bottom chord
+T12,22784,13775,Top chord
+B12,22784,9800,Bottom chord
+T13,24613,13936,Top chord
+M13,24613,11948,Mid-height K node on vertical
+B13,24613,9800,Bottom chord
+T14,26441,14097,Top chord / apex
+B14,26441,9800,Bottom chord / midspan
+T13',28270,13936,Top chord
+M13',28270,11948,Mid-height K node on vertical
+B13',28270,9800,Bottom chord
+T12',30099,13775,Top chord
+B12',30099,9800,Bottom chord
+T11',31928,13614,Top chord
+M11',31928,11788,Mid-height K node on vertical
+B11',31928,9800,Bottom chord
+T10',33757,13453,Top chord
+B10',33757,9800,Bottom chord
+T9',35586,13293,Top chord
+B9',35586,9800,Bottom chord
+T8',37414,13132,Top chord
+B8',37414,9800,Bottom chord
+T7',39243,12971,Top chord
+B7',39243,9800,Bottom chord
+T6',41072,12810,Top chord
+B6',41072,9800,Bottom chord
+T5',42901,12649,Top chord
+B5',42901,9800,Bottom chord
+T4',44730,12488,Top chord
+B4',44730,9800,Bottom chord
+T3',46558,12327,Top chord
+B3',46558,9800,Bottom chord
+T2',48387,12166,Top chord
+B2',48387,9800,Bottom chord
+T1',50216,12006,Top chord
+B1',50216,9800,Bottom chord
+T0',52883,11771,Top chord / support
+B0',52883,9800,Bottom chord / support

@@ -1,0 +1,1 @@
+{ "name": "asc-truss", "version": "1.0.0", "private": true, "scripts": { "test": "node tests/test_all.js", "build": "python3 build.py ../../ASC-Truss.html" }, "dependencies": { "exceljs": "file:../libs/exceljs-4.4.0.tgz" } }

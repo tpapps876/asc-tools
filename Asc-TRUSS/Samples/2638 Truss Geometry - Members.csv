@@ -1,0 +1,122 @@
+Member,Node i,Node j,Length (mm),Section ref,Group,Strengthening / note
+E1,T0,T1,2677,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E2,T1,T2,1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E3,T2,T3,1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E4,T3,T4,1835,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E5,T4,T5,1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E6,T5,T6,1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E7,T6,T7,1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E8,T7,T8,1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E9,T8,T9,1835,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E10,T9,T10,1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E11,T10,T11,1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E12,T11,T12,1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E13,T12,T13,1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E14,T13,T14,1835,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E15,B0,B1,2667,SB02,Bottom chord,
+E16,B1,B2,1829,SB02,Bottom chord,
+E17,B2,B3,1829,SB02,Bottom chord,
+E18,B3,B4,1828,SB02,Bottom chord,
+E19,B4,B5,1829,SB02,Bottom chord,
+E20,B5,B6,1829,SB02,Bottom chord,
+E21,B6,B7,1829,"SB02/SB01 (splice in panel at x=12,698 from end)",Bottom chord,
+E22,B7,B8,1829,SB01,Bottom chord,
+E23,B8,B9,1828,SB01,Bottom chord,
+E24,B9,B10,1829,SB01,Bottom chord,
+E25,B10,B11,1829,SB01,Bottom chord,
+E26,B11,B12,1829,SB01,Bottom chord,
+E27,B12,B13,1829,SB01,Bottom chord,
+E28,B13,B14,1828,SB01,Bottom chord,
+E29,T0,B1,3316,SB08,End diagonal,
+E30,T1,B2,2866,SB08,Diagonal,
+E31,T2,B3,2991,SB08,Diagonal,
+E32,T3,B4,3119,SB08,Diagonal,
+E33,T4,B5,3251,SB06,Diagonal,
+E34,T5,B6,3386,SB06,Diagonal,
+E35,T6,B7,3522,SB06,Diagonal,
+E36,T7,B8,3661,SB07,Diagonal,Detail 2 (left side only on DR-S-201)
+E37,T8,B9,3801,SB07,Diagonal,
+E38,T9,B10,3943,SB07,Diagonal,
+E39,T1,B1,2206,2No. SB08,Vertical,
+E40,T2,B2,2366,2No. SB08,Vertical,
+E41,T3,B3,2527,2No. SB08,Vertical,
+E42,T4,B4,2688,2No. SB08,Vertical,
+E43,T5,B5,2849,SB03,Vertical,
+E44,T6,B6,3010,SB03,Vertical,
+E45,T7,B7,3171,SB05,Vertical,
+E46,T8,B8,3332,SB05,Vertical,
+E47,T9,B9,3493,SB05,Vertical,
+E48,T10,B10,3653,SB05,Vertical,
+E49,T11,M11,1826,SB05,Vertical (upper),
+E50,M11,B11,1988,SB05,Vertical (lower),
+E51,T12,B12,3975,SB05,Vertical,
+E52,T13,M13,1988,SB05,Vertical (upper),
+E53,M13,B13,2148,SB05,Vertical (lower),
+E54,T10,M11,2473,SB04,K diagonal,
+E55,T12,M11,2701,SB04,"K diagonal (long, upper)",
+E56,M11,B10,2701,SB04,"K diagonal (long, lower)",
+E57,T12,M13,2585,SB04,K diagonal,
+E58,T14,M13,2821,SB04,"K diagonal (long, upper)",
+E59,M13,B12,2821,SB04,"K diagonal (long, lower)",
+E60,T0',T1',2677,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E61,T1',T2',1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E62,T2',T3',1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E63,T3',T4',1835,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E64,T4',T5',1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E65,T5',T6',1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E66,T6',T7',1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E67,T7',T8',1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E68,T8',T9',1835,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E69,T9',T10',1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E70,T10',T11',1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E71,T11',T12',1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E72,T12',T13',1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E73,T13',T14,1836,SB02,Top chord,Detail 1: 2No. 90x90x7 RSA bolted each side
+E74,B0',B1',2667,SB02,Bottom chord,
+E75,B1',B2',1829,SB02,Bottom chord,
+E76,B2',B3',1829,SB02,Bottom chord,
+E77,B3',B4',1828,SB02,Bottom chord,
+E78,B4',B5',1829,SB02,Bottom chord,
+E79,B5',B6',1829,SB02,Bottom chord,
+E80,B6',B7',1829,"SB02/SB01 (splice in panel at x=12,698 from end)",Bottom chord,
+E81,B7',B8',1829,SB01,Bottom chord,
+E82,B8',B9',1828,SB01,Bottom chord,
+E83,B9',B10',1829,SB01,Bottom chord,
+E84,B10',B11',1829,SB01,Bottom chord,
+E85,B11',B12',1829,SB01,Bottom chord,
+E86,B12',B13',1829,SB01,Bottom chord,
+E87,B13',B14,1829,SB01,Bottom chord,
+E88,T0',B1',3316,SB08,End diagonal,
+E89,T1',B2',2866,SB08,Diagonal,
+E90,T2',B3',2991,SB08,Diagonal,
+E91,T3',B4',3119,SB08,Diagonal,
+E92,T4',B5',3251,SB06,Diagonal,
+E93,T5',B6',3386,SB06,Diagonal,
+E94,T6',B7',3522,SB06,Diagonal,
+E95,T7',B8',3661,SB07,Diagonal,
+E96,T8',B9',3801,SB07,Diagonal,
+E97,T9',B10',3943,SB07,Diagonal,
+E98,T1',B1',2206,2No. SB08,Vertical,
+E99,T2',B2',2366,2No. SB08,Vertical,
+E100,T3',B3',2527,2No. SB08,Vertical,
+E101,T4',B4',2688,2No. SB08,Vertical,
+E102,T5',B5',2849,SB03,Vertical,
+E103,T6',B6',3010,SB03,Vertical,
+E104,T7',B7',3171,SB05,Vertical,
+E105,T8',B8',3332,SB05,Vertical,
+E106,T9',B9',3493,SB05,Vertical,
+E107,T10',B10',3653,SB05,Vertical,
+E108,T11',M11',1826,SB05,Vertical (upper),
+E109,M11',B11',1988,SB05,Vertical (lower),
+E110,T12',B12',3975,SB05,Vertical,
+E111,T13',M13',1988,SB05,Vertical (upper),
+E112,M13',B13',2148,SB05,Vertical (lower),
+E113,T10',M11',2473,SB04,K diagonal,
+E114,T12',M11',2701,SB04,"K diagonal (long, upper)",
+E115,M11',B10',2701,SB04,"K diagonal (long, lower)",
+E116,T12',M13',2585,SB04,K diagonal,
+E117,T14,M13',2822,SB04,"K diagonal (long, upper)",
+E118,M13',B12',2821,SB04,"K diagonal (long, lower)",
+E119,T14,B14,4297,SB05,Vertical (apex),
+E120,B0,T0,1971,SC01,Column (frame model only),"533x210x82 UB, rigidly connected at both chord levels per DR-S-201; omit for pin/roller truss model"
+E121,B0',T0',1971,SC01,Column (frame model only),as above

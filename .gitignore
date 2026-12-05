@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+# PyInstaller intermediates and release outputs (rebuilt, never edited)
+Asc-TEDDS/_dev/build/work/
+Asc-TEDDS/_dev/build/dist/
+Asc-TEDDS/_dev/build/*.log
+Outgoing/
+release/
+# Tedds run logs
+Asc-TEDDS/_dev/log_*.txt

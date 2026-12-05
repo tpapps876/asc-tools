@@ -1,0 +1,12 @@
+const ExcelJS=require('exceljs');globalThis.ExcelJS=ExcelJS;require('./src/engine.js');require('./src/xlsx.js');
+const p=require('./blockA.ltd.json'); const R=LTD.calculate(p);
+(async()=>{const wb=await LTDxlsx.exportWorkbook(p,R); const ws=wb.getWorksheet('Reactions compare');
+const lv=Object.fromEntries(p.levels.map(l=>[l.id,l.name])); let r=4;
+const f=(ref)=>p.members.find(m=>m.ref===ref);
+const add=(ref,ln,g,q)=>{ws.getCell(r,1).value=ref;ws.getCell(r,2).value=ln;ws.getCell(r,3).value=g;ws.getCell(r,4).value=q;r++;};
+const C3=f('C3'), L2=p.levels.find(l=>l.name==='L2').id, L4=p.levels.find(l=>l.name==='L4').id;
+add('C3','L2',+p.loads[C3.id][L2].g*1.25,+p.loads[C3.id][L2].q);
+add('C12','L4',+p.loads[f('C12').id][L4].g,+p.loads[f('C12').id][L4].q);
+add('C99','L2',163,35.1); add('C1','L9',1,1);
+const C1=f('C1'); const blankL=p.levels.find(l=>!(p.loads[C1.id]||{})[l.id]); if(blankL) add('C1',blankL.name,10,2);
+await wb.xlsx.writeFile('/tmp/claude-0/-home-claude/e75e29ef-2aac-518a-9666-deeb01a5a905/scratchpad/recalc/cmp.xlsx'); console.log('rows',r-4, blankL&&blankL.name);})();

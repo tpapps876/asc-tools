@@ -1,0 +1,15 @@
+globalThis.ExcelJS=require('exceljs');require('./src/engine.js');require('./src/legacy.js');require('./src/rev.js');require('./src/xlsx.js');
+const RV=LTDrev; const fs=require('fs');
+const P=JSON.parse(fs.readFileSync('blockA.ltd.json','utf8')); P.revisions=[];
+let R=LTD.calculate(P); P.revisions.push(RV.make(P,R,{rev:'P01',desc:'First',by:'TP'}));
+const m=P.members[0], lid=P.levels[3].id; P.loads[m.id][lid]={g:500,q:20}; P.members[4].b=450;
+R=LTD.calculate(P);
+const out='/tmp/claude-0/-home-claude/e75e29ef-2aac-518a-9666-deeb01a5a905/scratchpad/recalc/rev.xlsx';
+(async()=>{const wb=await LTDxlsx.exportWorkbook(P,R); await wb.xlsx.writeFile(out);
+ const wb2=new ExcelJS.Workbook(); await wb2.xlsx.readFile(out); const q=LTD.importAny(wb2);
+ console.log('revs', q.revisions.length, q.revisions[0].rev, !!q.revisions[0].snapshot);
+ const d=RV.diff(RV.toProject(q.revisions[0].snapshot), q); console.log('diff after reimport', d.count, d.base.length, RV.lines(d));
+ const ws=wb2.getWorksheet('Revisions'); console.log(ws.getCell('O5').value, ws.getCell('O6').value, ws.getCell('I5').value, ws.getCell('J5').value);
+ console.log(wb2.worksheets.map(w=>w.name+(w.state!=='visible'?'('+w.state+')':'')).join(', '));
+ const bl=await LTDxlsx.exportWorkbook(null,null); await bl.xlsx.writeFile(out.replace('rev.xlsx','blank_rev.xlsx')); console.log('blank ok');
+})();

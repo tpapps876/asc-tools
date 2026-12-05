@@ -1,0 +1,1714 @@
+<VariableSections xmlns="http://www.cscworld.com/Tedds/VariableSections">
+<VariableSection Id="0">
+<Variables>
+<Variable>
+<Name>A</Name>
+<Value Type="Dim">0.7</Value>
+</Variable>
+<Variable>
+<Name>AAF</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>A_{bar}</Name>
+<Value Type="Dim" Length="2">0.0002010619298304</Value>
+</Variable>
+<Variable>
+<Name>A_{c}</Name>
+<Value Type="Dim" Length="2">0.09</Value>
+</Variable>
+<Variable>
+<Name>A_{s,max}</Name>
+<Value Type="Dim" Length="2">0.0036</Value>
+</Variable>
+<Variable>
+<Name>A_{s,min}</Name>
+<Value Type="Dim" Length="2">0.000345</Value>
+</Variable>
+<Variable>
+<Name>A_{sby.N_{Ed.max}}</Name>
+<Value Type="Dim" Length="2">0.000001</Value>
+</Variable>
+<Variable>
+<Name>A_{sby}</Name>
+<Value Type="Dim" Length="2">0.000001</Value>
+</Variable>
+<Variable>
+<Name>A_{sbz.N_{Ed.max}}</Name>
+<Value Type="Dim" Length="2">0.000001</Value>
+</Variable>
+<Variable>
+<Name>A_{sbz}</Name>
+<Value Type="Dim" Length="2">0.000001</Value>
+</Variable>
+<Variable>
+<Name>A_{sl,y,Main}</Name>
+<Value Type="Dim" Length="2">0.0004021238596608</Value>
+</Variable>
+<Variable>
+<Name>A_{sl,z,Main}</Name>
+<Value Type="Dim" Length="2">0.0004021238596608</Value>
+</Variable>
+<Variable>
+<Name>A_{s}</Name>
+<Value Type="Dim" Length="2">0.0008042477193216</Value>
+</Variable>
+<Variable>
+<Name>Axis</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>B</Name>
+<Value Type="Dim">1.1952074033672728</Value>
+</Variable>
+<Variable>
+<Name>C_{Rd,c,Main}</Name>
+<Value Type="Dim">0.12</Value>
+</Variable>
+<Variable>
+<Name>C_{max,bond}</Name>
+<Value Type="String">"C60/75"</Value>
+</Variable>
+<Variable>
+<Name>C_{max,shear}</Name>
+<Value Type="String">"C50/60"</Value>
+</Variable>
+<Variable>
+<Name>C_{max}</Name>
+<Value Type="String">"C90/105"</Value>
+</Variable>
+<Variable>
+<Name>C_{min}</Name>
+<Value Type="String">"C12/15"</Value>
+</Variable>
+<Variable>
+<Name>C_{y}</Name>
+<Value Type="Dim">2.4377049180327868</Value>
+</Variable>
+<Variable>
+<Name>C_{z}</Name>
+<Value Type="Dim">0.7</Value>
+</Variable>
+<Variable>
+<Name>E_{cm_b}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">31475806210.01935</Value>
+</Variable>
+<Variable>
+<Name>E_{cm}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">33345764463.228756</Value>
+</Variable>
+<Variable>
+<Name>E_{s}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">200000000000</Value>
+</Variable>
+<Variable>
+<Name>EffDepthY</Name>
+<Value Type="Dim" Length="1">0.051000000000000045</Value>
+</Variable>
+<Variable>
+<Name>EffDepthZ</Name>
+<Value Type="Dim" Length="1">0.051000000000000045</Value>
+</Variable>
+<Variable>
+<Name>F_{y.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1501719.9621032958</Value>
+</Variable>
+<Variable>
+<Name>F_{y1}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">44895.34736972478</Value>
+</Variable>
+<Variable>
+<Name>F_{y2}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">167544.61473357113</Value>
+</Variable>
+<Variable>
+<Name>F_{y3}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">404593.8799717827</Value>
+</Variable>
+<Variable>
+<Name>F_{yc.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1289280</Value>
+</Variable>
+<Variable>
+<Name>F_{yc}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1289280</Value>
+</Variable>
+<Variable>
+<Name>F_{ys1}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">44895.34736972478</Value>
+</Variable>
+<Variable>
+<Name>F_{ys2}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">167544.61473357113</Value>
+</Variable>
+<Variable>
+<Name>F_{ys3}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">404593.8799717827</Value>
+</Variable>
+<Variable>
+<Name>F_{ys}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">212439.9621032959</Value>
+</Variable>
+<Variable>
+<Name>F_{y}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1501719.9621032958</Value>
+</Variable>
+<Variable>
+<Name>F_{z.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1501719.9621032958</Value>
+</Variable>
+<Variable>
+<Name>F_{z1}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">44895.34736972478</Value>
+</Variable>
+<Variable>
+<Name>F_{z2}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">167544.61473357113</Value>
+</Variable>
+<Variable>
+<Name>F_{zc.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1289280</Value>
+</Variable>
+<Variable>
+<Name>F_{zc}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1289280</Value>
+</Variable>
+<Variable>
+<Name>F_{zs1}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">44895.34736972478</Value>
+</Variable>
+<Variable>
+<Name>F_{zs2}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">167544.61473357113</Value>
+</Variable>
+<Variable>
+<Name>F_{zs}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">212439.9621032959</Value>
+</Variable>
+<Variable>
+<Name>F_{z}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1501719.9621032958</Value>
+</Variable>
+<Variable>
+<Name>FailMt</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>FailMt_{N_{Ed.max}}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>I_{sy}</Name>
+<Value Type="Dim" Length="4">0.00004099827500333211</Value>
+</Variable>
+<Variable>
+<Name>K_{FI}</Name>
+<Value Type="Dim">1.1</Value>
+</Variable>
+<Variable>
+<Name>K_{\66y}</Name>
+<Value Type="Dim">1.5770100050665867</Value>
+</Variable>
+<Variable>
+<Name>K_{\66z}</Name>
+<Value Type="Dim">1.462487191381546</Value>
+</Variable>
+<Variable>
+<Name>K_{r}</Name>
+<Value Type="Dim">0.36246725602678986</Value>
+</Variable>
+<Variable>
+<Name>M_{01y}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">28125</Value>
+</Variable>
+<Variable>
+<Name>M_{01z}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">13125.000000000002</Value>
+</Variable>
+<Variable>
+<Name>M_{02y}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">38125</Value>
+</Variable>
+<Variable>
+<Name>M_{02z}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">13125.000000000002</Value>
+</Variable>
+<Variable>
+<Name>M_{0ey}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">90000</Value>
+</Variable>
+<Variable>
+<Name>M_{0ez}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">13125.000000000002</Value>
+</Variable>
+<Variable>
+<Name>M_{2y.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">29621.500015218273</Value>
+</Variable>
+<Variable>
+<Name>M_{2y}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">29621.500015218273</Value>
+</Variable>
+<Variable>
+<Name>M_{2z.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">18898.115827429563</Value>
+</Variable>
+<Variable>
+<Name>M_{2z}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">18898.115827429563</Value>
+</Variable>
+<Variable>
+<Name>M_{Edy.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">38125</Value>
+</Variable>
+<Variable>
+<Name>M_{Edy}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">38125</Value>
+</Variable>
+<Variable>
+<Name>M_{Edz.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">32023.115827429567</Value>
+</Variable>
+<Variable>
+<Name>M_{Edz}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">32023.115827429567</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdy.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">52754.597469020766</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdy1}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">-4444.639389602754</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdy2}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">16586.916858623532</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdy3}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">58463.815655922604</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdyc.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">40612.319999999985</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdyc}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">40612.319999999985</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdys1}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">-4444.639389602754</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdys2}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">16586.916858623532</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdys3}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">58463.815655922604</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdys}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">12142.277469020777</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdy}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">52754.597469020766</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdz.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">52754.597469020766</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdz1}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">-4444.639389602754</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdz2}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">16586.916858623532</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdzc.N_{Ed.max}}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">40612.319999999985</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdzc}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">40612.319999999985</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdzs1}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">-4444.639389602754</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdzs2}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">16586.916858623532</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdzs}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">12142.277469020777</Value>
+</Variable>
+<Variable>
+<Name>M_{Rdz}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">52754.597469020766</Value>
+</Variable>
+<Variable>
+<Name>M_{Rd}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">1000</Value>
+</Variable>
+<Variable>
+<Name>M_{btmy}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">-15000</Value>
+</Variable>
+<Variable>
+<Name>M_{btmz}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">0</Value>
+</Variable>
+<Variable>
+<Name>M_{topy}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">25000</Value>
+</Variable>
+<Variable>
+<Name>M_{topz}</Name>
+<Value Type="Dim" Mass="1" Length="2" Time="-2">0</Value>
+</Variable>
+<Variable>
+<Name>N</Name>
+<Value Type="Dim">4</Value>
+</Variable>
+<Variable>
+<Name>N_{Ed.max}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1500000</Value>
+</Variable>
+<Variable>
+<Name>N_{Ed.min}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1500000</Value>
+</Variable>
+<Variable>
+<Name>N_{Ed1}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1500000</Value>
+</Variable>
+<Variable>
+<Name>N_{Ed2}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1500000</Value>
+</Variable>
+<Variable>
+<Name>N_{Ed}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1500000</Value>
+</Variable>
+<Variable>
+<Name>N_{Rd}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">1981672.9214441737</Value>
+</Variable>
+<Variable>
+<Name>N_{max}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">2303257.0867912704</Value>
+</Variable>
+<Variable>
+<Name>N_{y}</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>N_{z}</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>R</Name>
+<Value Type="Dim" Time="1">3600</Value>
+</Variable>
+<Variable>
+<Name>RH</Name>
+<Value Type="Dim">0.5</Value>
+</Variable>
+<Variable>
+<Name>UF</Name>
+<Value Type="Dim">1.0467742078778994</Value>
+</Variable>
+<Variable>
+<Name>UF_{Biaxial.N_{Ed.max}}</Name>
+<Value Type="Dim">1.0467742078778994</Value>
+</Variable>
+<Variable>
+<Name>UR_{VRdc,y,Main,NEdmax}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>UR_{VRdc,z,Main,NEdmax}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>V_{Ed,y,Main}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">0</Value>
+</Variable>
+<Variable>
+<Name>V_{Ed,y}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">0</Value>
+</Variable>
+<Variable>
+<Name>V_{Ed,z,Main}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">0</Value>
+</Variable>
+<Variable>
+<Name>V_{Ed,z}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">0</Value>
+</Variable>
+<Variable>
+<Name>V_{Rd,c,y,Main,NEdmax}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">84535.73367921391</Value>
+</Variable>
+<Variable>
+<Name>V_{Rd,c,y}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">84535.73367921391</Value>
+</Variable>
+<Variable>
+<Name>V_{Rd,c,z,Main,NEdmax}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">84535.73367921391</Value>
+</Variable>
+<Variable>
+<Name>V_{Rd,c,z}</Name>
+<Value Type="Dim" Mass="1" Length="1" Time="-2">84535.73367921391</Value>
+</Variable>
+<Variable>
+<Name>\44c_{dev}</Name>
+<Value Type="Dim" Length="1">0.01</Value>
+</Variable>
+<Variable>
+<Name>\61_{1}</Name>
+<Value Type="Dim">0.9107635413650914</Value>
+</Variable>
+<Variable>
+<Name>\61_{2}</Name>
+<Value Type="Dim">0.9736471806151681</Value>
+</Variable>
+<Variable>
+<Name>\61_{ccw}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\61_{cc}</Name>
+<Value Type="Dim">0.85</Value>
+</Variable>
+<Variable>
+<Name>\61_{ct}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\61_{cw}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\62_{c¥}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\62_{fcm}</Name>
+<Value Type="Dim">2.6563132345414386</Value>
+</Variable>
+<Variable>
+<Name>\62_{t0}</Name>
+<Value Type="Dim">0.4884495453790254</Value>
+</Variable>
+<Variable>
+<Name>\62_{y}</Name>
+<Value Type="Dim">0.37679491924311237</Value>
+</Variable>
+<Variable>
+<Name>\62_{z}</Name>
+<Value Type="Dim">0.24056987437817468</Value>
+</Variable>
+<Variable>
+<Name>\65_{c3}</Name>
+<Value Type="Dim">0.00175</Value>
+</Variable>
+<Variable>
+<Name>\65_{cu2}</Name>
+<Value Type="Dim">0.0035</Value>
+</Variable>
+<Variable>
+<Name>\65_{cu3}</Name>
+<Value Type="Dim">0.0035</Value>
+</Variable>
+<Variable>
+<Name>\65_{y1}</Name>
+<Value Type="Dim">0.0005582278481012661</Value>
+</Variable>
+<Variable>
+<Name>\65_{y2}</Name>
+<Value Type="Dim">0.0028974683544303794</Value>
+</Variable>
+<Variable>
+<Name>\65_{y3}</Name>
+<Value Type="Dim">0.0028184210526315794</Value>
+</Variable>
+<Variable>
+<Name>\65_{yd}</Name>
+<Value Type="Dim">0.002173913043478261</Value>
+</Variable>
+<Variable>
+<Name>\65_{z1}</Name>
+<Value Type="Dim">0.0005582278481012661</Value>
+</Variable>
+<Variable>
+<Name>\65_{z2}</Name>
+<Value Type="Dim">0.0028974683544303794</Value>
+</Variable>
+<Variable>
+<Name>\66</Name>
+<Value Type="Dim" Length="1">0.016</Value>
+</Variable>
+<Variable>
+<Name>\66_z</Name>
+<Value Type="Dim" Length="1">0.016</Value>
+</Variable>
+<Variable>
+<Name>\66_{0}</Name>
+<Value Type="Dim">2.4030813946311</Value>
+</Variable>
+<Variable>
+<Name>\66_{RH}</Name>
+<Value Type="Dim">1.8521215513407232</Value>
+</Variable>
+<Variable>
+<Name>\66_{efy}</Name>
+<Value Type="Dim">1.5313635497677542</Value>
+</Variable>
+<Variable>
+<Name>\66_{efz}</Name>
+<Value Type="Dim">1.9224651157048802</Value>
+</Variable>
+<Variable>
+<Name>\66_{min}</Name>
+<Value Type="Dim" Length="1">0.012</Value>
+</Variable>
+<Variable>
+<Name>\66_{v}</Name>
+<Value Type="Dim" Length="1">0.008</Value>
+</Variable>
+<Variable>
+<Name>\66_{¥}</Name>
+<Value Type="Dim">2.4030813946311</Value>
+</Variable>
+<Variable>
+<Name>\67_{C}</Name>
+<Value Type="Dim">1.5</Value>
+</Variable>
+<Variable>
+<Name>\67_{G}</Name>
+<Value Type="Dim">1.35</Value>
+</Variable>
+<Variable>
+<Name>\67_{Q}</Name>
+<Value Type="Dim">1.5</Value>
+</Variable>
+<Variable>
+<Name>\67_{S}</Name>
+<Value Type="Dim">1.15</Value>
+</Variable>
+<Variable>
+<Name>\68</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>\6C_{limy}</Name>
+<Value Type="Dim">42.546798987429376</Value>
+</Variable>
+<Variable>
+<Name>\6C_{limz}</Name>
+<Value Type="Dim">12.217540798676762</Value>
+</Variable>
+<Variable>
+<Name>\6C_{sb}</Name>
+<Value Type="Dim">0.8</Value>
+</Variable>
+<Variable>
+<Name>\6C_{y}</Name>
+<Value Type="Dim">40.414518843273804</Value>
+</Variable>
+<Variable>
+<Name>\6C_{z}</Name>
+<Value Type="Dim">40.414518843273804</Value>
+</Variable>
+<Variable>
+<Name>\6D_{fi}</Name>
+<Value Type="Dim">0.7</Value>
+</Variable>
+<Variable>
+<Name>\72_{l,y,Main}</Name>
+<Value Type="Dim">0.005383184198939759</Value>
+</Variable>
+<Variable>
+<Name>\72_{l,z,Main}</Name>
+<Value Type="Dim">0.005383184198939759</Value>
+</Variable>
+<Variable>
+<Name>\73_{cp,y,Main,NEdmax}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">3626666.6666666665</Value>
+</Variable>
+<Variable>
+<Name>\73_{cp,z,Main,NEdmax}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">3626666.6666666665</Value>
+</Variable>
+<Variable>
+<Name>\73_{y1}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">111645569.62025322</Value>
+</Variable>
+<Variable>
+<Name>\73_{y2}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">416649275.3623189</Value>
+</Variable>
+<Variable>
+<Name>\73_{y3}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">412115942.0289855</Value>
+</Variable>
+<Variable>
+<Name>\73_{z1}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">111645569.62025322</Value>
+</Variable>
+<Variable>
+<Name>\73_{z2}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">416649275.3623189</Value>
+</Variable>
+<Variable>
+<Name>\77</Name>
+<Value Type="Dim">0.21426036853196936</Value>
+</Variable>
+<Variable>
+<Name>_AllowReliability</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_ArcCtr</Name>
+<Value Type="Dim" Length="1">0.012</Value>
+</Variable>
+<Variable>
+<Name>_ArcWdt</Name>
+<Value Type="Dim" Length="1">0.024</Value>
+</Variable>
+<Variable>
+<Name>_BiaxialCheckReq</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_CalcName</Name>
+<Value Type="String">"RC column design (EN 1992)"</Value>
+</Variable>
+<Variable>
+<Name>_CalcStatus</Name>
+<Value Type="String">"General release"</Value>
+</Variable>
+<Variable>
+<Name>_CalcTitle</Name>
+<Value Type="String">"(Default)"</Value>
+</Variable>
+<Variable>
+<Name>_CalcTitleDefault</Name>
+<Value Type="String">"RC Column design"</Value>
+</Variable>
+<Variable>
+<Name>_CalcUI</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_CalcVersion</Name>
+<Value Type="String">"1.4.08"</Value>
+</Variable>
+<Variable>
+<Name>_CheckType</Name>
+<Value Type="String">"Main"</Value>
+</Variable>
+<Variable>
+<Name>_CodeVersion</Name>
+<Value Type="String">"EN1992-1-1:2004 + A1:2014 incorporating Corrigenda January 2008, November 2010 and January 2014"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ConcreteClassEqn</Name>
+<Value Type="Expression">StrFormat("[1]", GetVar("_rcc.ColumnGrade",""))</Value>
+</Variable>
+<Variable>
+<Name>_ConcreteClassLift</Name>
+<Value Type="String">"C35/45"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ConcreteClassLimit</Name>
+<Value Type="Expression">StrFormat("[_ConcreteClassMain] = \"[_ConcreteClassMain]\"")</Value>
+</Variable>
+<Variable>
+<Name>_ConcreteClassMain</Name>
+<Value Type="String">"C32/40"</Value>
+</Variable>
+<Variable>
+<Name>_CriticalAxialLoad</Name>
+<Value Type="String">"N_{Ed.max}"</Value>
+</Variable>
+<Variable>
+<Name>_DebugIteration</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_DetailsFlag</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_DifYList</Name>
+<Value Type="String">"-66.536,-56.966,-43.800,-31.387,-19.902,-9.035,1.400,-3.772,-1.176,1.400,0.115"</Value>
+</Variable>
+<Variable>
+<Name>_DifZList</Name>
+<Value Type="String">"-66.536,-56.966,-43.800,-31.387,-19.902,-9.035,1.400,-3.772,-1.176,1.400,0.115"</Value>
+</Variable>
+<Variable>
+<Name>_DoCapacityNewMethod</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_DrawAxisPositionCheckBox</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_DrawDifForceCheckBox</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_DrawForceCheckBox</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_EcmbEqn</Name>
+<Value Type="Expression">StrFormat("22 kN/mm^(2)*(f_{cm_b}/10 N/mm^(2))^(0.3) * AAF")</Value>
+</Variable>
+<Variable>
+<Name>_EffectDepthAxis</Name>
+<Value Type="String">"z"</Value>
+</Variable>
+<Variable>
+<Name>_FailAnyAxialLoad</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_FyList</Name>
+<Value Type="String">"501.97,645.51,843.00,1029.19,1201.47,1364.48,1521.00,1443.42,1482.37,1521.00,1501.72"</Value>
+</Variable>
+<Variable>
+<Name>_FzList</Name>
+<Value Type="String">"501.97,645.51,843.00,1029.19,1201.47,1364.48,1521.00,1443.42,1482.37,1521.00,1501.72"</Value>
+</Variable>
+<Variable>
+<Name>_GlobalFile</Name>
+<Value Type="String">"$(SysLbrDir)RC column design-x-x-x.lbr"</Value>
+</Variable>
+<Variable>
+<Name>_IgnoreInputChanged</Name>
+<Value Type="Dim">-1</Value>
+</Variable>
+<Variable>
+<Name>_InputChanged</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_IterationYList</Name>
+<Value Type="String">"1,2,3,4,5,6,7,8,9,10,11"</Value>
+</Variable>
+<Variable>
+<Name>_IterationZList</Name>
+<Value Type="String">"1,2,3,4,5,6,7,8,9,10,11"</Value>
+</Variable>
+<Variable>
+<Name>_Layer</Name>
+<Value Type="Dim">3</Value>
+</Variable>
+<Variable>
+<Name>_LibCXL</Name>
+<Value Type="String">"$(SysLbrDir)RC column design-EN1992_1-si-engb.lbr"</Value>
+</Variable>
+<Variable>
+<Name>_LoadCaseIndex</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>_LocaleFile</Name>
+<Value Type="String">"$(SysLbrDir)RC column design-EN1992_1-si-engb.lbr"</Value>
+</Variable>
+<Variable>
+<Name>_MaxNumberIterations</Name>
+<Value Type="Dim">500</Value>
+</Variable>
+<Variable>
+<Name>_NIterationsY</Name>
+<Value Type="Dim">11</Value>
+</Variable>
+<Variable>
+<Name>_NIterationsZ</Name>
+<Value Type="Dim">11</Value>
+</Variable>
+<Variable>
+<Name>_NationalAnnex</Name>
+<Value Type="String">"GB"</Value>
+</Variable>
+<Variable>
+<Name>_NoShowResults</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_NotesLib</Name>
+<Value Type="String">"$(SysLbrDir)RC column design-EN1992_1-si-engb.lbr"</Value>
+</Variable>
+<Variable>
+<Name>_NotesLibItem</Name>
+<Value Type="String">"Notes"</Value>
+</Variable>
+<Variable>
+<Name>_OutputDetail</Name>
+<Value Type="String">"Full"</Value>
+</Variable>
+<Variable>
+<Name>_OutputNotes</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_OutputSummaryTable</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_Preview1</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_Preview10</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_Preview2</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_Preview3</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_Preview4</Name>
+<Value Type="String">"Moment capacity (y) \tkNm\t53\t38\t0.72\t[image-pass]"</Value>
+</Variable>
+<Variable>
+<Name>_Preview5</Name>
+<Value Type="String">"Moment capacity (z)\tkNm\t53\t32\t0.61\t[image-pass]"</Value>
+</Variable>
+<Variable>
+<Name>_Preview6</Name>
+<Value Type="String">"Biaxial bending\t \t \t \t1.05\t[image-fail]"</Value>
+</Variable>
+<Variable>
+<Name>_Preview7</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_Preview8</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_Preview9</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_PreviewCheckBox</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_PreviewNo</Name>
+<Value Type="Dim">10</Value>
+</Variable>
+<Variable>
+<Name>_PreviewResultsHeader</Name>
+<Value Type="String">"\t\tAllowable\tActual\tUtilisation\t"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_RCBarTypeSelectionList</Name>
+<Value Type="Expression">"Bar diameter=\"Dia\",Bar designation no.=\"Des\""</Value>
+</Variable>
+<Variable>
+<Name>_ReliabilityFVar</Name>
+<Value Type="String">"K_{FI}"</Value>
+</Variable>
+<Variable>
+<Name>_ReliabilityVar</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_ResultColumn</Name>
+<Value Type="String">"FAIL"</Value>
+</Variable>
+<Variable>
+<Name>_ResultMsgColumn</Name>
+<Value Type="String">"Column biaxial bending check - FAIL - "</Value>
+</Variable>
+<Variable>
+<Name>_ResultUtilColumn</Name>
+<Value Type="Dim">1.0467742078778994</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_Section_Details</Name>
+<Value Type="Expression">If(_DetailsFlag == 0, "Slenderness not calculated",If(_rcc.Uniaxial == 0, IfElseIf(and(_slender_y == 1, _slender_z == 0),"Slender about y axis",and(_slender_y == 0, _slender_z == 1),"Slender about z axis",and(_slender_y == 1, _slender_z == 1),"Slender about both axes","Column not slender"),If(_rcc.Type == "Rectangular", IfElseIf(and(_rcc.Axis == "y", _slender_y == 1),"Slender about y axis",and(_rcc.Axis == "y", _slender_y == 0),"Not slender about y axis",and(_rcc.Axis == "z", _slender_z == 1),"Slender about z axis","Not slender about y axis"),If(_slender_y == 1,"Column is slender","Column not slender"))))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_ShearDesType</Name>
+<Value Type="Expression">GetVar("_rcc.Type", "Rectangular")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_SigmacpEqn</Name>
+<Value Type="Expression">StrFormat("min(N_{Ed} / A_{c}, 0.2 * f_{cd})")</Value>
+</Variable>
+<Variable>
+<Name>_SketchList</Name>
+<Value Type="String">"Reinforcement = 0"</Value>
+</Variable>
+<Variable>
+<Name>_SketchUIFlag</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_SomethingSelected</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_Substitution</Name>
+<Value Type="String">"@RC column design (EN 1992)@In accordance with EN1992-1-1:2004 + A1:2014 incorporating Corrigenda January 2008, November 2010 and January 2014 and the UK national annex@Tedds calculation version 1.4.08"</Value>
+</Variable>
+<Variable>
+<Name>_TableSubs1</Name>
+<Value Type="String">"@Moment capacity (y) @kNm@53@38@0.72@PASS"</Value>
+</Variable>
+<Variable>
+<Name>_TableSubs2</Name>
+<Value Type="String">"@Moment capacity (z)@kNm@53@32@0.61@PASS"</Value>
+</Variable>
+<Variable>
+<Name>_TableSubs3</Name>
+<Value Type="String">"@Biaxial bending@ @ @ @1.05@FAIL"</Value>
+</Variable>
+<Variable>
+<Name>_UIAxis</Name>
+<Value Type="String">"y"</Value>
+</Variable>
+<Variable>
+<Name>_UISketch</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_URAxialLoad_N_{Ed.max}</Name>
+<Value Type="Dim">1.0467742078778994</Value>
+</Variable>
+<Variable>
+<Name>_VersionSuffix</Name>
+<Value Type="String">""</Value>
+</Variable>
+<Variable>
+<Name>_YList</Name>
+<Value Type="String">"120.0,150.0,180.0,210.0,240.0,270.0,300.0,285.0,292.5,300.0,296.3"</Value>
+</Variable>
+<Variable>
+<Name>_ZList</Name>
+<Value Type="String">"120.0,150.0,180.0,210.0,240.0,270.0,300.0,285.0,292.5,300.0,296.3"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_\65c3Var</Name>
+<Value Type="Expression">StrFormat("\65_{c3[1]}", GetVar("_StrainTypeSubsc",""))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_\65cu2Eqn</Name>
+<Value Type="Expression">if(GetVar("f_{ck[_CheckTypeSubsc]}") &lt;= 50N/mm^(2), StrFormat("0.0035"), StrFormat("(2.6 + 35 * ((90 - f_{ck[_CheckTypeSubsc]}/1N/mm^(2)) / 100)^(4)) / 1000"))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_\65cu3Var</Name>
+<Value Type="Expression">StrFormat("\65_{cu3[1]}", GetVar("_StrainTypeSubsc",""))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_\68Eqn</Name>
+<Value Type="Expression">if(GetVar("f_{ck[_CheckTypeSubsc]}") &lt;= 50N/mm^(2),StrFormat("[1]", if(_rcc.Type == "Circular", "0.9", "1")),StrFormat("[1]",if(_rcc.Type == "Circular","0.9 * (1.0 - (f_{ck} - 50 N/mm^(2)) / 200 N/mm^(2))","1.0 - (f_{ck} - 50 N/mm^(2)) / 200 N/mm^(2)")))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_\68Var</Name>
+<Value Type="Expression">StrFormat("\68[1]", if(_StrainTypeSubsc == "", "", StrFormat("_{[_StrainTypeSubsc]}")))</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_\6CsbEqn</Name>
+<Value Type="Expression">if(GetVar("f_{ck[_CheckTypeSubsc]}") &lt;= 50N/mm^(2),StrFormat("0.8"),StrFormat("0.8 - (f_{ck[_CheckTypeSubsc]} - 50N/mm^(2)) / 400 N/mm^(2)"))</Value>
+</Variable>
+<Variable>
+<Name>_code</Name>
+<Value Type="String">"EN1992_1"</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_fcmb</Name>
+<Value Type="Expression">StrFormat("f_{ck_b} + 8 N/mm^(2)")</Value>
+</Variable>
+<Variable Expression="Yes">
+<Name>_fctk0.05Eqn</Name>
+<Value Type="Expression">StrFormat("0.7 * f_{ctm[_CheckTypeSubsc]}")</Value>
+</Variable>
+<Variable>
+<Name>_isMinAxisDistFireCustom</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_lang</Name>
+<Value Type="String">"engb"</Value>
+</Variable>
+<Variable>
+<Name>_ratio_{\6C.N_{Ed.max}}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_ratio_{e.N_{Ed.max}}</Name>
+<Value Type="Dim">0.8399505790801197</Value>
+</Variable>
+<Variable>
+<Name>_rcLinkDesignationReducedList</Name>
+<Value Type="String">"4,5,6,7,8,9,10,11,14,18"</Value>
+</Variable>
+<Variable>
+<Name>_rcLinkDiameterReducedList</Name>
+<Value Type="String">"12,16,20,25,32,40"</Value>
+</Variable>
+<Variable>
+<Name>_rcc.ActiveSketch</Name>
+<Value Type="String">"Y"</Value>
+</Variable>
+<Variable>
+<Name>_rcc.Axis</Name>
+<Value Type="String">"y"</Value>
+</Variable>
+<Variable>
+<Name>_rcc.BeamGrade</Name>
+<Value Type="String">"C25/30"</Value>
+</Variable>
+<Variable>
+<Name>_rcc.BeamsY</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_rcc.BeamsZ</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_rcc.BracedY</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_rcc.BracedZ</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_rcc.Capacity</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_rcc.ColumnGrade</Name>
+<Value Type="String">"C32/40"</Value>
+</Variable>
+<Variable>
+<Name>_rcc.Diagram</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_rcc.EffL</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_rcc.EndY</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_rcc.EndZ</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_rcc.Exposure</Name>
+<Value Type="Dim">2</Value>
+</Variable>
+<Variable>
+<Name>_rcc.Moments</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_rcc.QA</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_rcc.Sketch</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_rcc.Type</Name>
+<Value Type="String">"Rectangular"</Value>
+</Variable>
+<Variable>
+<Name>_rcc.Uniaxial</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_slender_y</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_slender_y_{N_{Ed.max}}</Name>
+<Value Type="Dim">0</Value>
+</Variable>
+<Variable>
+<Name>_slender_z</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_slender_z_{N_{Ed.max}}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>_unit</Name>
+<Value Type="String">"si"</Value>
+</Variable>
+<Variable>
+<Name>a</Name>
+<Value Type="Dim">1.5948936912243257</Value>
+</Variable>
+<Variable>
+<Name>a_{fiCustom}</Name>
+<Value Type="Dim" Length="1">0.045</Value>
+</Variable>
+<Variable>
+<Name>a_{fi}</Name>
+<Value Type="Dim" Length="1">0.046</Value>
+</Variable>
+<Variable>
+<Name>b</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{A1y}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{A1z}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{A2y}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{A2z}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{B1y}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{B1z}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{B2y}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{B2z}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{eq}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{y,Main}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>b_{z,Main}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>c</Name>
+<Value Type="Dim">10</Value>
+</Variable>
+<Variable>
+<Name>c_{min,b}</Name>
+<Value Type="Dim" Length="1">0.008</Value>
+</Variable>
+<Variable>
+<Name>c_{nom_min}</Name>
+<Value Type="Dim" Length="1">0.03</Value>
+</Variable>
+<Variable>
+<Name>c_{nom}</Name>
+<Value Type="Dim" Length="1">0.035</Value>
+</Variable>
+<Variable>
+<Name>curve_{basic_y}</Name>
+<Value Type="Dim" Length="-1">0.015192341696995522</Value>
+</Variable>
+<Variable>
+<Name>curve_{basic_z}</Name>
+<Value Type="Dim" Length="-1">0.019401276604000543</Value>
+</Variable>
+<Variable>
+<Name>curve_{mod_y}</Name>
+<Value Type="Dim" Length="-1">0.016456388897343483</Value>
+</Variable>
+<Variable>
+<Name>curve_{mod_z}</Name>
+<Value Type="Dim" Length="-1">0.010284688885675953</Value>
+</Variable>
+<Variable>
+<Name>d_{g}</Name>
+<Value Type="Dim" Length="1">0.02</Value>
+</Variable>
+<Variable>
+<Name>d_{sby.N_{Ed.max}}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>d_{sby}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>d_{sbz.N_{Ed.max}}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>d_{sbz}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>d_{v,y,Main}</Name>
+<Value Type="Dim" Length="1">0.249</Value>
+</Variable>
+<Variable>
+<Name>d_{v,z,Main}</Name>
+<Value Type="Dim" Length="1">0.249</Value>
+</Variable>
+<Variable>
+<Name>d_{y1}</Name>
+<Value Type="Dim" Length="1">0.249</Value>
+</Variable>
+<Variable>
+<Name>d_{y2}</Name>
+<Value Type="Dim" Length="1">0.051000000000000045</Value>
+</Variable>
+<Variable>
+<Name>d_{y3}</Name>
+<Value Type="Dim" Length="1">0.055499999999999994</Value>
+</Variable>
+<Variable>
+<Name>d_{y}</Name>
+<Value Type="Dim" Length="1">0.249</Value>
+</Variable>
+<Variable>
+<Name>d_{z1}</Name>
+<Value Type="Dim" Length="1">0.249</Value>
+</Variable>
+<Variable>
+<Name>d_{z2}</Name>
+<Value Type="Dim" Length="1">0.051000000000000045</Value>
+</Variable>
+<Variable>
+<Name>d_{z}</Name>
+<Value Type="Dim" Length="1">0.249</Value>
+</Variable>
+<Variable>
+<Name>e_{2y}</Name>
+<Value Type="Dim" Length="1">0.014810750007609137</Value>
+</Variable>
+<Variable>
+<Name>e_{2z}</Name>
+<Value Type="Dim" Length="1">0.012598743884953042</Value>
+</Variable>
+<Variable>
+<Name>e_{iy}</Name>
+<Value Type="Dim" Length="1">0.00875</Value>
+</Variable>
+<Variable>
+<Name>e_{iz}</Name>
+<Value Type="Dim" Length="1">0.00875</Value>
+</Variable>
+<Variable>
+<Name>e_{rel_y}</Name>
+<Value Type="Dim">0.07116247961651015</Value>
+</Variable>
+<Variable>
+<Name>e_{rel_z}</Name>
+<Value Type="Dim">0.08472222222222223</Value>
+</Variable>
+<Variable>
+<Name>e_{y}</Name>
+<Value Type="Dim" Length="1">0.021348743884953045</Value>
+</Variable>
+<Variable>
+<Name>e_{z}</Name>
+<Value Type="Dim" Length="1">0.025416666666666667</Value>
+</Variable>
+<Variable>
+<Name>f_{cd}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">18133333.333333332</Value>
+</Variable>
+<Variable>
+<Name>f_{ck,cube}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">1000000</Value>
+</Variable>
+<Variable>
+<Name>f_{ck,lim,bond}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">60000000</Value>
+</Variable>
+<Variable>
+<Name>f_{ck,lim}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">50000000</Value>
+</Variable>
+<Variable>
+<Name>f_{ck_b}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">25000000</Value>
+</Variable>
+<Variable>
+<Name>f_{ck}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">32000000</Value>
+</Variable>
+<Variable>
+<Name>f_{cm,lim,bond}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">68000000</Value>
+</Variable>
+<Variable>
+<Name>f_{cm_b}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">33000000</Value>
+</Variable>
+<Variable>
+<Name>f_{cm}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">40000000</Value>
+</Variable>
+<Variable>
+<Name>f_{ctd,lim,bond}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">2032213.080536127</Value>
+</Variable>
+<Variable>
+<Name>f_{ctd}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">1411111.5758822577</Value>
+</Variable>
+<Variable>
+<Name>f_{ctk,0.05,lim,bond}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">3048319.6208041906</Value>
+</Variable>
+<Variable>
+<Name>f_{ctk,0.05}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">2116667.3638233864</Value>
+</Variable>
+<Variable>
+<Name>f_{ctm,lim,bond}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">4354742.315434558</Value>
+</Variable>
+<Variable>
+<Name>f_{ctm}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">3023810.519747695</Value>
+</Variable>
+<Variable>
+<Name>f_{cwd,lim}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">33333333.333333332</Value>
+</Variable>
+<Variable>
+<Name>f_{cwd}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">21333333.333333332</Value>
+</Variable>
+<Variable>
+<Name>f_{min_reinf}</Name>
+<Value Type="Dim">0.1</Value>
+</Variable>
+<Variable>
+<Name>f_{yd}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">434782608.6956522</Value>
+</Variable>
+<Variable>
+<Name>f_{yk}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">500000000</Value>
+</Variable>
+<Variable>
+<Name>f_{y}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>f_{z}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>h</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>h_{0}</Name>
+<Value Type="Dim" Length="1">0.1285714285714286</Value>
+</Variable>
+<Variable>
+<Name>h_{A1y}</Name>
+<Value Type="Dim" Length="1">0.5</Value>
+</Variable>
+<Variable>
+<Name>h_{A1z}</Name>
+<Value Type="Dim" Length="1">0.5</Value>
+</Variable>
+<Variable>
+<Name>h_{A2y}</Name>
+<Value Type="Dim" Length="1">0.5</Value>
+</Variable>
+<Variable>
+<Name>h_{A2z}</Name>
+<Value Type="Dim" Length="1">0.5</Value>
+</Variable>
+<Variable>
+<Name>h_{B1y}</Name>
+<Value Type="Dim" Length="1">0.5</Value>
+</Variable>
+<Variable>
+<Name>h_{B1z}</Name>
+<Value Type="Dim" Length="1">0.5</Value>
+</Variable>
+<Variable>
+<Name>h_{B2y}</Name>
+<Value Type="Dim" Length="1">0.5</Value>
+</Variable>
+<Variable>
+<Name>h_{B2z}</Name>
+<Value Type="Dim" Length="1">0.5</Value>
+</Variable>
+<Variable>
+<Name>h_{eq}</Name>
+<Value Type="Dim" Length="1">0.3</Value>
+</Variable>
+<Variable>
+<Name>h_{min}</Name>
+<Value Type="Dim" Length="1">0.25</Value>
+</Variable>
+<Variable>
+<Name>i_{sy}</Name>
+<Value Type="Dim" Length="1">0.11798375594405638</Value>
+</Variable>
+<Variable>
+<Name>i_{y}</Name>
+<Value Type="Dim" Length="1">0.08660254037844387</Value>
+</Variable>
+<Variable>
+<Name>i_{z}</Name>
+<Value Type="Dim" Length="1">0.08660254037844387</Value>
+</Variable>
+<Variable>
+<Name>k_{1,shear}</Name>
+<Value Type="Dim">0.15</Value>
+</Variable>
+<Variable>
+<Name>k_{1y}</Name>
+<Value Type="Dim">1000</Value>
+</Variable>
+<Variable>
+<Name>k_{1z}</Name>
+<Value Type="Dim">1000</Value>
+</Variable>
+<Variable>
+<Name>k_{1}</Name>
+<Value Type="Dim">0.4</Value>
+</Variable>
+<Variable>
+<Name>k_{2y}</Name>
+<Value Type="Dim">1000</Value>
+</Variable>
+<Variable>
+<Name>k_{2z}</Name>
+<Value Type="Dim">1000</Value>
+</Variable>
+<Variable>
+<Name>k_{2}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>k_{3}</Name>
+<Value Type="Dim">0.4</Value>
+</Variable>
+<Variable>
+<Name>k_{4}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>k_{5}</Name>
+<Value Type="Dim">0.7</Value>
+</Variable>
+<Variable>
+<Name>k_{b1}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>k_{b2}</Name>
+<Value Type="Dim" Length="1">0.005</Value>
+</Variable>
+<Variable>
+<Name>k_{shear}</Name>
+<Value Type="Dim">1.8962214298964417</Value>
+</Variable>
+<Variable>
+<Name>l_{0y}</Name>
+<Value Type="Dim" Length="1">3.5</Value>
+</Variable>
+<Variable>
+<Name>l_{0z}</Name>
+<Value Type="Dim" Length="1">3.5</Value>
+</Variable>
+<Variable>
+<Name>l_{A1y}</Name>
+<Value Type="Dim" Length="1">3</Value>
+</Variable>
+<Variable>
+<Name>l_{A1z}</Name>
+<Value Type="Dim" Length="1">3</Value>
+</Variable>
+<Variable>
+<Name>l_{A2y}</Name>
+<Value Type="Dim" Length="1">3</Value>
+</Variable>
+<Variable>
+<Name>l_{A2z}</Name>
+<Value Type="Dim" Length="1">3</Value>
+</Variable>
+<Variable>
+<Name>l_{B1y}</Name>
+<Value Type="Dim" Length="1">3</Value>
+</Variable>
+<Variable>
+<Name>l_{B1z}</Name>
+<Value Type="Dim" Length="1">3</Value>
+</Variable>
+<Variable>
+<Name>l_{B2y}</Name>
+<Value Type="Dim" Length="1">3</Value>
+</Variable>
+<Variable>
+<Name>l_{B2z}</Name>
+<Value Type="Dim" Length="1">3</Value>
+</Variable>
+<Variable>
+<Name>l_{y}</Name>
+<Value Type="Dim" Length="1">3.5</Value>
+</Variable>
+<Variable>
+<Name>l_{z}</Name>
+<Value Type="Dim" Length="1">3.5</Value>
+</Variable>
+<Variable>
+<Name>n</Name>
+<Value Type="Dim">0.9191176470588237</Value>
+</Variable>
+<Variable>
+<Name>n_{bal}</Name>
+<Value Type="Dim">0.4</Value>
+</Variable>
+<Variable>
+<Name>n_{u}</Name>
+<Value Type="Dim">1.2142603685319693</Value>
+</Variable>
+<Variable>
+<Name>p_{max}</Name>
+<Value Type="Dim">0.04</Value>
+</Variable>
+<Variable>
+<Name>p_{min}</Name>
+<Value Type="Dim">0.002</Value>
+</Variable>
+<Variable>
+<Name>r_{My}</Name>
+<Value Type="Dim">0.8</Value>
+</Variable>
+<Variable>
+<Name>r_{Mz}</Name>
+<Value Type="Dim">0.8</Value>
+</Variable>
+<Variable>
+<Name>r_{my}</Name>
+<Value Type="Dim">-0.7377049180327869</Value>
+</Variable>
+<Variable>
+<Name>r_{mz}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>ratio_{N}</Name>
+<Value Type="Dim">0.7569362147345954</Value>
+</Variable>
+<Variable>
+<Name>ratio_{\6C}</Name>
+<Value Type="Dim">1</Value>
+</Variable>
+<Variable>
+<Name>ratio_{e}</Name>
+<Value Type="Dim">0.8399505790801197</Value>
+</Variable>
+<Variable>
+<Name>rc_bar_type</Name>
+<Value Type="String">"Dia"</Value>
+</Variable>
+<Variable>
+<Name>s_{min}</Name>
+<Value Type="Dim" Length="1">0.025</Value>
+</Variable>
+<Variable>
+<Name>s_{y}</Name>
+<Value Type="Dim" Length="1">0.19799999999999995</Value>
+</Variable>
+<Variable>
+<Name>s_{z}</Name>
+<Value Type="Dim" Length="1">0.19799999999999995</Value>
+</Variable>
+<Variable>
+<Name>t_{0}</Name>
+<Value Type="Dim" Time="1">2419200</Value>
+</Variable>
+<Variable>
+<Name>u</Name>
+<Value Type="Dim" Length="1">1.4</Value>
+</Variable>
+<Variable>
+<Name>v_{min,y,Main}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">516983.4127250914</Value>
+</Variable>
+<Variable>
+<Name>v_{min,z,Main}</Name>
+<Value Type="Dim" Mass="1" Length="-1" Time="-2">516983.4127250914</Value>
+</Variable>
+<Variable>
+<Name>y</Name>
+<Value Type="Dim" Length="1">0.29625</Value>
+</Variable>
+<Variable>
+<Name>y_{N_{Ed.max}}</Name>
+<Value Type="Dim" Length="1">0.29625</Value>
+</Variable>
+<Variable>
+<Name>y_{sby.N_{Ed.max}}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>y_{sby}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>y_{sbz.N_{Ed.max}}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>y_{sbz}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>y_{sb}</Name>
+<Value Type="Dim" Length="1">0</Value>
+</Variable>
+<Variable>
+<Name>z</Name>
+<Value Type="Dim" Length="1">0.29625</Value>
+</Variable>
+<Variable>
+<Name>z_{N_{Ed.max}}</Name>
+<Value Type="Dim" Length="1">0.29625</Value>
+</Variable>
+</Variables>
+</VariableSection>
+</VariableSections>

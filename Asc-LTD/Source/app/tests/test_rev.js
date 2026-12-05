@@ -1,0 +1,15 @@
+require('./src/engine.js'); const RV=require('./src/rev.js'); const LTD=globalThis.LTD;
+const P=JSON.parse(require('fs').readFileSync('blockA.ltd.json','utf8'));
+const R=LTD.calculate(P);
+const v1=RV.make(P,R,{rev:RV.nextCode([], 'P'),desc:'First issue'});
+console.log(v1.rev, v1.totals, Object.keys(v1.base).length);
+const B=JSON.parse(JSON.stringify(P));
+const m=B.members[2]; const lid=B.levels[3].id; B.loads[m.id][lid]={g:(+((B.loads[m.id][lid]||{}).g)||0)+25,q:(B.loads[m.id][lid]||{}).q};
+B.members[0].b=400; B.settings.contG=10;
+B.members.push({id:'Mx',ref:'C99',type:'column',shape:'rect',b:300,d:300});
+B.members.splice(5,1);
+const d=RV.diff(RV.toProject(v1.snapshot),B);
+console.log(d.count, d.settings, d.members, d.loads.slice(0,3), d.base.length, Object.keys(d.floor).length, d.totals);
+console.log(RV.lines(d).slice(0,8));
+console.log(RV.nextCode([v1],'P'), RV.nextCode([v1],'C'));
+const d0=RV.diff(RV.toProject(v1.snapshot),P); console.log('nochange', d0.count, d0.base.length, Object.keys(d0.floor).length);

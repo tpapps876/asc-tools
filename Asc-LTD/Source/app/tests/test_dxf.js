@@ -1,0 +1,10 @@
+globalThis.DxfParser=require('dxf-parser'); require('./src/engine.js'); const D=require('./src/dxf.js');
+const fs=require('fs'); const kp=D.parse(fs.readFileSync('/mnt/project-files/Asc-tools/Asc-LTD/Samples/Sample_Floor_Plan.dxf','utf8'));
+console.log('prims',kp.prims.length, kp.layers);
+const g=D.detectGrids(kp); console.log('grids',g.map(x=>x.name+'@'+Math.round(x.ang)).join(' '));
+const c=D.detectColumns(kp); console.log('cols',c.length, c.slice(0,3), c.find(x=>x.shape==='circ'));
+const w=D.detectWalls(kp); console.log('walls',w);
+const b=D.detectBoundary(kp); console.log('boundary',b&&b.length);
+console.log('gridref', D.gridRef(g, 6200,5000), D.gridRef(g, 15500,15000), D.gridRef(g,15500,7000));
+const LTD=globalThis.LTD; const sites=c.map((q,i)=>({memberId:'c'+i,x:q.x,y:q.y})); const t=LTD.tributary(sites,b);
+let tot=0; Object.values(t).forEach(v=>tot+=v.area); console.log('trib total m2',tot/1e6,'slab',LTD.polyArea(b)/1e6);

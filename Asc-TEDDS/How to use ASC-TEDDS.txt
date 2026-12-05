@@ -1,0 +1,58 @@
+HOW TO USE ASC-TEDDS
+====================
+
+ASC-TEDDS turns a list of RC beams, columns and walls into Tekla Tedds calculations.
+
+Folder contents: ASC-TEDDS.html (input app, opens in a web browser, works offline),
+Run TEDDS.exe (runs the calcs), TEDDS Templates\ (do not rename), LICENCE.txt.
+
+REQUIREMENTS
+  Windows 10 or 11, and Tekla Tedds 2025 with a working licence. Nothing else to install.
+
+USING IT ON A PROJECT
+  - Copy the whole Asc-TEDDS folder into the project's TEDDS calcs folder.
+  - Open ASC-TEDDS.html from there.
+  - Save the project (.tedds.json) and Export job (.tedds-job.json) into that same folder.
+    Choose the folder in the browser's save dialog, or move the files there from Downloads.
+  - Double-click Run TEDDS.exe. Each run makes a new revision folder.
+
+STEPS
+  1. Open ASC-TEDDS.html. Enter the elements, or import them, then click Export job.
+  2. Double-click Run TEDDS.exe. It finds the job in its own folder and asks "Run ...? [Y/n]"
+     (or lists them if there are several). If there are none, it offers the newest job from
+     Downloads (copying it in first), or lets you browse. You can also drag a job file onto
+     Run TEDDS.exe. Progress shows in the window, typically 3-15 s per calc.
+  3. The output folder opens: "<job no> Rev <rev> - TEDDS output", beside the job file.
+     It is never overwritten; a re-run of the same revision gets " (2)", " (3)" ...
+
+OUTPUTS
+  <job no> - Calc pack.pdf      All calcs merged, in job order.
+  <job no> - TEDDS summary.xlsx Every calc and every element, PASS (green) / FAIL / ERROR (red),
+                                utilisation, section, forces and Tedds message.
+  <id>.pdf / <id>.ted           Each calc as a PDF and as a Tedds document.
+  results.json, run log.txt     For the app's Results tab, and the run record. A copy of the
+                                job file is kept too, so each folder is a complete record.
+  ERROR means Tedds could not run the calc, or did not use one of the inputs. Nothing shows
+  PASS unless Tedds calculated it with your inputs.
+
+GROUPING
+  Similar elements can be grouped. Only the governing element (highest actions) is calculated;
+  the result applies to every element in the group ("Members covered" / Elements sheet).
+  Check the governing element before exporting.
+
+ASC-LTD IMPORT
+  Column and wall loads can be imported from an Asc-LTD load takedown instead of typed in.
+  Check the imported loads, units and names before exporting the job.
+
+TEDDS IS CLOSED AUTOMATICALLY
+  Tedds runs in the background with no windows and is closed at the end, on any error, if a
+  calc takes over 90 s (the run carries on), or if you close the window. Settings are not changed.
+
+KNOWN LIMITS
+  - PDFs have no title block. Open the .ted in Tedds and print from there to get one.
+  - Columns: link spacing and crack width are not checked by the Tedds RC column calc used.
+  - Beams: span is not used (section design only).
+  - Walls: quasi-permanent (crack width) actions = 0.65 x ULS unless set otherwise.
+  - Units: mm, m (spans/heights), kN, kNm; walls per metre run.
+
+© 2026 TPS Structures Ltd. Licensed for use by Ascenditur Ltd, see LICENCE.txt.

@@ -1,0 +1,1668 @@
+{
+ "v": 1,
+ "meta": {
+  "job": "2638",
+  "title": "Proper Snacks, Nuneaton",
+  "client": "Proper Snacks",
+  "truss": "Typical internal truss (GL B-I), 52.9 m span",
+  "by": "",
+  "checked": "",
+  "date": "2026-11-21",
+  "rev": "P01",
+  "notes": "Geometry scaled from DR-S-201 P03 (about ±30 mm); confirm against the point-cloud scan. Loads on the July 2026 report basis. Brief 2638-asc-br-261121."
+ },
+ "settings": {
+  "fyE": 275,
+  "fuE": 430,
+  "fyN": 355,
+  "fuN": 470,
+  "E": 210000,
+  "G": 81000,
+  "rho": 78.5,
+  "gM0": 1,
+  "gM1": 1,
+  "gM2": 1.1,
+  "gMb": 1.25,
+  "combo": "6.10ab",
+  "gGsup": 1.35,
+  "gGinf": 1,
+  "xi": 0.925,
+  "gQ": 1.5,
+  "psi": {
+   "Qa": 0.7,
+   "Qr": 0.7,
+   "S": 0.5,
+   "W": 0.5
+  },
+  "spacing": 6000,
+  "swAllow": 10,
+  "webEnds": "pinned",
+  "support": "truss",
+  "base": "pinned",
+  "baseY": 0,
+  "colRestraint": "none",
+  "deflTot": 250,
+  "deflVar": 360,
+  "topLout": 1675,
+  "botLout": 0,
+  "kIn": 1,
+  "kOut": 1,
+  "kWeb": 1,
+  "purlin": {
+   "first": 400,
+   "spacing": 1675,
+   "perSide": 16,
+   "ridge": true,
+   "custom": ""
+  },
+  "defaultConn": "welded",
+  "d0": 18,
+  "bolt": {
+   "d": 16,
+   "d0": 18,
+   "grade": "8.8",
+   "p1": 300,
+   "tp": 0,
+   "e1": 40,
+   "shearPlanes": 2
+  },
+  "scenario": "existing",
+  "rules": {
+   "utilWarn": 0.9,
+   "slenderC": 180,
+   "slenderT": 350
+  }
+ },
+ "nodes": [
+  {
+   "sup": "",
+   "id": "T0",
+   "x": 0,
+   "y": 11771,
+   "desc": "Top chord / support"
+  },
+  {
+   "sup": "pin",
+   "id": "B0",
+   "x": 0,
+   "y": 9800,
+   "desc": "Bottom chord / support"
+  },
+  {
+   "sup": "",
+   "id": "T1",
+   "x": 2667,
+   "y": 12006,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B1",
+   "x": 2667,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T2",
+   "x": 4496,
+   "y": 12166,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B2",
+   "x": 4496,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T3",
+   "x": 6325,
+   "y": 12327,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B3",
+   "x": 6325,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T4",
+   "x": 8153,
+   "y": 12488,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B4",
+   "x": 8153,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T5",
+   "x": 9982,
+   "y": 12649,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B5",
+   "x": 9982,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T6",
+   "x": 11811,
+   "y": 12810,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B6",
+   "x": 11811,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T7",
+   "x": 13640,
+   "y": 12971,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B7",
+   "x": 13640,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T8",
+   "x": 15469,
+   "y": 13132,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B8",
+   "x": 15469,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T9",
+   "x": 17297,
+   "y": 13293,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B9",
+   "x": 17297,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T10",
+   "x": 19126,
+   "y": 13453,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B10",
+   "x": 19126,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T11",
+   "x": 20955,
+   "y": 13614,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "M11",
+   "x": 20955,
+   "y": 11788,
+   "desc": "Mid-height K node on vertical"
+  },
+  {
+   "sup": "",
+   "id": "B11",
+   "x": 20955,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T12",
+   "x": 22784,
+   "y": 13775,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B12",
+   "x": 22784,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T13",
+   "x": 24613,
+   "y": 13936,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "M13",
+   "x": 24613,
+   "y": 11948,
+   "desc": "Mid-height K node on vertical"
+  },
+  {
+   "sup": "",
+   "id": "B13",
+   "x": 24613,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T14",
+   "x": 26441,
+   "y": 14097,
+   "desc": "Top chord / apex"
+  },
+  {
+   "sup": "",
+   "id": "B14",
+   "x": 26441,
+   "y": 9800,
+   "desc": "Bottom chord / midspan"
+  },
+  {
+   "sup": "",
+   "id": "T13'",
+   "x": 28270,
+   "y": 13936,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "M13'",
+   "x": 28270,
+   "y": 11948,
+   "desc": "Mid-height K node on vertical"
+  },
+  {
+   "sup": "",
+   "id": "B13'",
+   "x": 28270,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T12'",
+   "x": 30099,
+   "y": 13775,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B12'",
+   "x": 30099,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T11'",
+   "x": 31928,
+   "y": 13614,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "M11'",
+   "x": 31928,
+   "y": 11788,
+   "desc": "Mid-height K node on vertical"
+  },
+  {
+   "sup": "",
+   "id": "B11'",
+   "x": 31928,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T10'",
+   "x": 33757,
+   "y": 13453,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B10'",
+   "x": 33757,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T9'",
+   "x": 35586,
+   "y": 13293,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B9'",
+   "x": 35586,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T8'",
+   "x": 37414,
+   "y": 13132,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B8'",
+   "x": 37414,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T7'",
+   "x": 39243,
+   "y": 12971,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B7'",
+   "x": 39243,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T6'",
+   "x": 41072,
+   "y": 12810,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B6'",
+   "x": 41072,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T5'",
+   "x": 42901,
+   "y": 12649,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B5'",
+   "x": 42901,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T4'",
+   "x": 44730,
+   "y": 12488,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B4'",
+   "x": 44730,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T3'",
+   "x": 46558,
+   "y": 12327,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B3'",
+   "x": 46558,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T2'",
+   "x": 48387,
+   "y": 12166,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B2'",
+   "x": 48387,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T1'",
+   "x": 50216,
+   "y": 12006,
+   "desc": "Top chord"
+  },
+  {
+   "sup": "",
+   "id": "B1'",
+   "x": 50216,
+   "y": 9800,
+   "desc": "Bottom chord"
+  },
+  {
+   "sup": "",
+   "id": "T0'",
+   "x": 52883,
+   "y": 11771,
+   "desc": "Top chord / support"
+  },
+  {
+   "sup": "roller",
+   "id": "B0'",
+   "x": 52883,
+   "y": 9800,
+   "desc": "Bottom chord / support"
+  }
+ ],
+ "members": [
+  {
+   "id": "E1",
+   "i": "T0",
+   "j": "T1",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E2",
+   "i": "T1",
+   "j": "T2",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E3",
+   "i": "T2",
+   "j": "T3",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E4",
+   "i": "T3",
+   "j": "T4",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E5",
+   "i": "T4",
+   "j": "T5",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E6",
+   "i": "T5",
+   "j": "T6",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E7",
+   "i": "T6",
+   "j": "T7",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E8",
+   "i": "T7",
+   "j": "T8",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E9",
+   "i": "T8",
+   "j": "T9",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E10",
+   "i": "T9",
+   "j": "T10",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E11",
+   "i": "T10",
+   "j": "T11",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E12",
+   "i": "T11",
+   "j": "T12",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E13",
+   "i": "T12",
+   "j": "T13",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E14",
+   "i": "T13",
+   "j": "T14",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E15",
+   "i": "B0",
+   "j": "B1",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E16",
+   "i": "B1",
+   "j": "B2",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E17",
+   "i": "B2",
+   "j": "B3",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E18",
+   "i": "B3",
+   "j": "B4",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E19",
+   "i": "B4",
+   "j": "B5",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E20",
+   "i": "B5",
+   "j": "B6",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E21",
+   "i": "B6",
+   "j": "B7",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": "",
+   "sec2": "SB01",
+   "spliceX": 12698
+  },
+  {
+   "id": "E22",
+   "i": "B7",
+   "j": "B8",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E23",
+   "i": "B8",
+   "j": "B9",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E24",
+   "i": "B9",
+   "j": "B10",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E25",
+   "i": "B10",
+   "j": "B11",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E26",
+   "i": "B11",
+   "j": "B12",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E27",
+   "i": "B12",
+   "j": "B13",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E28",
+   "i": "B13",
+   "j": "B14",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E29",
+   "i": "T0",
+   "j": "B1",
+   "sec": "SB08",
+   "grp": "End diagonal",
+   "note": ""
+  },
+  {
+   "id": "E30",
+   "i": "T1",
+   "j": "B2",
+   "sec": "SB08",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E31",
+   "i": "T2",
+   "j": "B3",
+   "sec": "SB08",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E32",
+   "i": "T3",
+   "j": "B4",
+   "sec": "SB08",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E33",
+   "i": "T4",
+   "j": "B5",
+   "sec": "SB06",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E34",
+   "i": "T5",
+   "j": "B6",
+   "sec": "SB06",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E35",
+   "i": "T6",
+   "j": "B7",
+   "sec": "SB06",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E36",
+   "i": "T7",
+   "j": "B8",
+   "sec": "SB07",
+   "grp": "Diagonal",
+   "note": "Detail 2 (left side only on DR-S-201)"
+  },
+  {
+   "id": "E37",
+   "i": "T8",
+   "j": "B9",
+   "sec": "SB07",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E38",
+   "i": "T9",
+   "j": "B10",
+   "sec": "SB07",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E39",
+   "i": "T1",
+   "j": "B1",
+   "sec": "2No. SB08",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E40",
+   "i": "T2",
+   "j": "B2",
+   "sec": "2No. SB08",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E41",
+   "i": "T3",
+   "j": "B3",
+   "sec": "2No. SB08",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E42",
+   "i": "T4",
+   "j": "B4",
+   "sec": "2No. SB08",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E43",
+   "i": "T5",
+   "j": "B5",
+   "sec": "SB03",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E44",
+   "i": "T6",
+   "j": "B6",
+   "sec": "SB03",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E45",
+   "i": "T7",
+   "j": "B7",
+   "sec": "SB05",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E46",
+   "i": "T8",
+   "j": "B8",
+   "sec": "SB05",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E47",
+   "i": "T9",
+   "j": "B9",
+   "sec": "SB05",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E48",
+   "i": "T10",
+   "j": "B10",
+   "sec": "SB05",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E49",
+   "i": "T11",
+   "j": "M11",
+   "sec": "SB05",
+   "grp": "Vertical (upper)",
+   "note": ""
+  },
+  {
+   "id": "E50",
+   "i": "M11",
+   "j": "B11",
+   "sec": "SB05",
+   "grp": "Vertical (lower)",
+   "note": ""
+  },
+  {
+   "id": "E51",
+   "i": "T12",
+   "j": "B12",
+   "sec": "SB05",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E52",
+   "i": "T13",
+   "j": "M13",
+   "sec": "SB05",
+   "grp": "Vertical (upper)",
+   "note": ""
+  },
+  {
+   "id": "E53",
+   "i": "M13",
+   "j": "B13",
+   "sec": "SB05",
+   "grp": "Vertical (lower)",
+   "note": ""
+  },
+  {
+   "id": "E54",
+   "i": "T10",
+   "j": "M11",
+   "sec": "SB04",
+   "grp": "K diagonal",
+   "note": ""
+  },
+  {
+   "id": "E55",
+   "i": "T12",
+   "j": "M11",
+   "sec": "SB04",
+   "grp": "K diagonal (long, upper)",
+   "note": ""
+  },
+  {
+   "id": "E56",
+   "i": "M11",
+   "j": "B10",
+   "sec": "SB04",
+   "grp": "K diagonal (long, lower)",
+   "note": ""
+  },
+  {
+   "id": "E57",
+   "i": "T12",
+   "j": "M13",
+   "sec": "SB04",
+   "grp": "K diagonal",
+   "note": ""
+  },
+  {
+   "id": "E58",
+   "i": "T14",
+   "j": "M13",
+   "sec": "SB04",
+   "grp": "K diagonal (long, upper)",
+   "note": ""
+  },
+  {
+   "id": "E59",
+   "i": "M13",
+   "j": "B12",
+   "sec": "SB04",
+   "grp": "K diagonal (long, lower)",
+   "note": ""
+  },
+  {
+   "id": "E60",
+   "i": "T0'",
+   "j": "T1'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E61",
+   "i": "T1'",
+   "j": "T2'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E62",
+   "i": "T2'",
+   "j": "T3'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E63",
+   "i": "T3'",
+   "j": "T4'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E64",
+   "i": "T4'",
+   "j": "T5'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E65",
+   "i": "T5'",
+   "j": "T6'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E66",
+   "i": "T6'",
+   "j": "T7'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E67",
+   "i": "T7'",
+   "j": "T8'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E68",
+   "i": "T8'",
+   "j": "T9'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E69",
+   "i": "T9'",
+   "j": "T10'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E70",
+   "i": "T10'",
+   "j": "T11'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E71",
+   "i": "T11'",
+   "j": "T12'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E72",
+   "i": "T12'",
+   "j": "T13'",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E73",
+   "i": "T13'",
+   "j": "T14",
+   "sec": "SB02",
+   "grp": "Top chord",
+   "note": "Detail 1: 2No. 90x90x7 RSA bolted each side",
+   "secS": "SB02+D1"
+  },
+  {
+   "id": "E74",
+   "i": "B0'",
+   "j": "B1'",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E75",
+   "i": "B1'",
+   "j": "B2'",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E76",
+   "i": "B2'",
+   "j": "B3'",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E77",
+   "i": "B3'",
+   "j": "B4'",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E78",
+   "i": "B4'",
+   "j": "B5'",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E79",
+   "i": "B5'",
+   "j": "B6'",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E80",
+   "i": "B6'",
+   "j": "B7'",
+   "sec": "SB02",
+   "grp": "Bottom chord",
+   "note": "",
+   "sec2": "SB01",
+   "spliceX": 40185
+  },
+  {
+   "id": "E81",
+   "i": "B7'",
+   "j": "B8'",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E82",
+   "i": "B8'",
+   "j": "B9'",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E83",
+   "i": "B9'",
+   "j": "B10'",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E84",
+   "i": "B10'",
+   "j": "B11'",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E85",
+   "i": "B11'",
+   "j": "B12'",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E86",
+   "i": "B12'",
+   "j": "B13'",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E87",
+   "i": "B13'",
+   "j": "B14",
+   "sec": "SB01",
+   "grp": "Bottom chord",
+   "note": ""
+  },
+  {
+   "id": "E88",
+   "i": "T0'",
+   "j": "B1'",
+   "sec": "SB08",
+   "grp": "End diagonal",
+   "note": ""
+  },
+  {
+   "id": "E89",
+   "i": "T1'",
+   "j": "B2'",
+   "sec": "SB08",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E90",
+   "i": "T2'",
+   "j": "B3'",
+   "sec": "SB08",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E91",
+   "i": "T3'",
+   "j": "B4'",
+   "sec": "SB08",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E92",
+   "i": "T4'",
+   "j": "B5'",
+   "sec": "SB06",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E93",
+   "i": "T5'",
+   "j": "B6'",
+   "sec": "SB06",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E94",
+   "i": "T6'",
+   "j": "B7'",
+   "sec": "SB06",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E95",
+   "i": "T7'",
+   "j": "B8'",
+   "sec": "SB07",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E96",
+   "i": "T8'",
+   "j": "B9'",
+   "sec": "SB07",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E97",
+   "i": "T9'",
+   "j": "B10'",
+   "sec": "SB07",
+   "grp": "Diagonal",
+   "note": ""
+  },
+  {
+   "id": "E98",
+   "i": "T1'",
+   "j": "B1'",
+   "sec": "2No. SB08",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E99",
+   "i": "T2'",
+   "j": "B2'",
+   "sec": "2No. SB08",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E100",
+   "i": "T3'",
+   "j": "B3'",
+   "sec": "2No. SB08",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E101",
+   "i": "T4'",
+   "j": "B4'",
+   "sec": "2No. SB08",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E102",
+   "i": "T5'",
+   "j": "B5'",
+   "sec": "SB03",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E103",
+   "i": "T6'",
+   "j": "B6'",
+   "sec": "SB03",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E104",
+   "i": "T7'",
+   "j": "B7'",
+   "sec": "SB05",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E105",
+   "i": "T8'",
+   "j": "B8'",
+   "sec": "SB05",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E106",
+   "i": "T9'",
+   "j": "B9'",
+   "sec": "SB05",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E107",
+   "i": "T10'",
+   "j": "B10'",
+   "sec": "SB05",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E108",
+   "i": "T11'",
+   "j": "M11'",
+   "sec": "SB05",
+   "grp": "Vertical (upper)",
+   "note": ""
+  },
+  {
+   "id": "E109",
+   "i": "M11'",
+   "j": "B11'",
+   "sec": "SB05",
+   "grp": "Vertical (lower)",
+   "note": ""
+  },
+  {
+   "id": "E110",
+   "i": "T12'",
+   "j": "B12'",
+   "sec": "SB05",
+   "grp": "Vertical",
+   "note": ""
+  },
+  {
+   "id": "E111",
+   "i": "T13'",
+   "j": "M13'",
+   "sec": "SB05",
+   "grp": "Vertical (upper)",
+   "note": ""
+  },
+  {
+   "id": "E112",
+   "i": "M13'",
+   "j": "B13'",
+   "sec": "SB05",
+   "grp": "Vertical (lower)",
+   "note": ""
+  },
+  {
+   "id": "E113",
+   "i": "T10'",
+   "j": "M11'",
+   "sec": "SB04",
+   "grp": "K diagonal",
+   "note": ""
+  },
+  {
+   "id": "E114",
+   "i": "T12'",
+   "j": "M11'",
+   "sec": "SB04",
+   "grp": "K diagonal (long, upper)",
+   "note": ""
+  },
+  {
+   "id": "E115",
+   "i": "M11'",
+   "j": "B10'",
+   "sec": "SB04",
+   "grp": "K diagonal (long, lower)",
+   "note": ""
+  },
+  {
+   "id": "E116",
+   "i": "T12'",
+   "j": "M13'",
+   "sec": "SB04",
+   "grp": "K diagonal",
+   "note": ""
+  },
+  {
+   "id": "E117",
+   "i": "T14",
+   "j": "M13'",
+   "sec": "SB04",
+   "grp": "K diagonal (long, upper)",
+   "note": ""
+  },
+  {
+   "id": "E118",
+   "i": "M13'",
+   "j": "B12'",
+   "sec": "SB04",
+   "grp": "K diagonal (long, lower)",
+   "note": ""
+  },
+  {
+   "id": "E119",
+   "i": "T14",
+   "j": "B14",
+   "sec": "SB05",
+   "grp": "Vertical (apex)",
+   "note": ""
+  },
+  {
+   "id": "E120",
+   "i": "B0",
+   "j": "T0",
+   "sec": "SC01",
+   "grp": "Column (frame model only)",
+   "note": "533x210x82 UB, rigidly connected at both chord levels per DR-S-201; omit for pin/roller truss model"
+  },
+  {
+   "id": "E121",
+   "i": "B0'",
+   "j": "T0'",
+   "sec": "SC01",
+   "grp": "Column (frame model only)",
+   "note": "as above"
+  }
+ ],
+ "sections": [
+  {
+   "ref": "SB02",
+   "des": "TEE 191x229x37",
+   "note": "Top chord (flange up) and bottom chord ends (flange down). Cut from 457x191x74 UB"
+  },
+  {
+   "ref": "SB02+D1",
+   "des": "TEE+2RSA 191x229x37 + 90x90x7 tp0",
+   "note": "Detail 1: SB02 + 2No. 90x90x7 RSA (S355) bolted either side, M16 at 300 crs"
+  },
+  {
+   "ref": "SB01",
+   "des": "TEE 210x267x51",
+   "note": "Bottom chord, middle. Cut from 533x210x101 UB, flange down"
+  },
+  {
+   "ref": "SB08",
+   "des": "RSA 60x60x6",
+   "note": "End diagonal, diagonals 1-3; 2No. for verticals 1-4"
+  },
+  {
+   "ref": "SB06",
+   "des": "RSA 90x90x6",
+   "note": "Diagonals 4-6"
+  },
+  {
+   "ref": "SB07",
+   "des": "RSA 80x60x7",
+   "note": "Diagonals 7-9"
+  },
+  {
+   "ref": "SB03",
+   "des": "RSA 100x100x8",
+   "note": "Verticals 5-6"
+  },
+  {
+   "ref": "SB05",
+   "des": "RSA 90x90x7",
+   "note": "Verticals 7-14"
+  },
+  {
+   "ref": "SB04",
+   "des": "RSA 100x65x7",
+   "note": "K diagonals"
+  },
+  {
+   "ref": "SC01",
+   "des": "UB 533x210x82",
+   "note": "Columns"
+  }
+ ],
+ "loads": {
+  "top": [
+   {
+    "desc": "Fibre-cement sheeting",
+    "case": "G",
+    "w": 0.05,
+    "basis": "plan",
+    "side": "both",
+    "stage1": true
+   },
+   {
+    "desc": "Purlins",
+    "case": "G",
+    "w": 0.03,
+    "basis": "plan",
+    "side": "both",
+    "stage1": true
+   },
+   {
+    "desc": "Snow (reduced, basis not recorded)",
+    "case": "S",
+    "w": 0.5,
+    "basis": "plan",
+    "side": "both"
+   },
+   {
+    "desc": "Roof imposed, Category H (UK NA)",
+    "case": "Qr",
+    "w": 0.6,
+    "basis": "plan",
+    "side": "both"
+   },
+   {
+    "desc": "Wind, net pressure normal to roof (TBC, + = towards roof)",
+    "case": "W",
+    "w": 0,
+    "basis": "normal",
+    "side": "both"
+   }
+  ],
+  "bot": [
+   {
+    "desc": "Composite ceiling panels",
+    "case": "G",
+    "w": 0.2,
+    "unit": "kN/m2",
+    "x1": "",
+    "x2": "",
+    "stage1": false
+   },
+   {
+    "desc": "Services (nominal)",
+    "case": "G",
+    "w": 0.1,
+    "unit": "kN/m2",
+    "x1": "",
+    "x2": "",
+    "stage1": false
+   },
+   {
+    "desc": "Access walkway structure",
+    "case": "G",
+    "w": 0.15,
+    "unit": "kN/m2",
+    "x1": "",
+    "x2": "",
+    "stage1": false
+   },
+   {
+    "desc": "Pipework (WH1)",
+    "case": "G",
+    "w": 0.025,
+    "unit": "kN/m2",
+    "x1": "",
+    "x2": "",
+    "stage1": false
+   },
+   {
+    "desc": "Access, smeared",
+    "case": "Qa",
+    "w": 0.6,
+    "unit": "kN/m2",
+    "x1": "",
+    "x2": "",
+    "stage1": false
+   },
+   {
+    "desc": "Temporary works, State 1 (level and position TBC)",
+    "case": "Gt",
+    "w": 0.5,
+    "unit": "kN/m2",
+    "x1": "",
+    "x2": "",
+    "stage1": true
+   }
+  ],
+  "points": [],
+  "nodal": []
+ },
+ "combos": {
+  "custom": []
+ }
+}

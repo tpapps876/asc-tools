@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASC-Truss</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header class="topbar no-print">
+  <div class="brand"><span class="logo">A</span><div><b>ASC-Truss</b><small id="projName">Untitled</small></div></div>
+  <nav id="tabs">
+    <button data-tab="project">Project</button>
+    <button data-tab="geometry">Geometry</button>
+    <button data-tab="sections">Sections</button>
+    <button data-tab="loads">Loads</button>
+    <button data-tab="results">Results</button>
+    <button data-tab="checks">Checks</button>
+    <button data-tab="report">Report / PDF</button>
+  </nav>
+  <div class="searchbox"><input id="search" type="search" placeholder="Find member or node: E14, T7…" autocomplete="off"><span id="searchCount"></span></div>
+  <div class="actions">
+    <button id="btnNew" title="Start a new truss">New</button>
+    <button id="btnOpen" title="Open a saved truss (.truss.json)">Open</button>
+    <button id="btnSave" title="Save the truss file">Save</button>
+    <button id="btnImport" title="Import nodes and members CSV files">Import CSV</button>
+    <button id="btnExcel" class="primary" title="Export inputs and results to Excel">Export Excel</button>
+    <button id="btnPrint" class="primary" title="Print or save the calc as PDF">PDF</button>
+  </div>
+</header>
+<div id="statusbar" class="no-print"></div>
+<main id="main" class="no-print"></main>
+<div id="report" class="print-only"></div>
+<div id="modal" class="modal no-print" hidden><div class="modal-box"><button class="modal-x" data-act="closeModal">&times;</button><div id="modalBody"></div></div></div>
+<input type="file" id="fileOpen" accept=".json" hidden>
+<input type="file" id="fileCsv" accept=".csv,.txt,.tsv" multiple hidden>
+<input type="file" id="fileNodeLoads" accept=".csv,.txt,.tsv" hidden>
+<script>/*LIBS*/</script>
+<script>/*APP*/</script>
+</body>
+</html>

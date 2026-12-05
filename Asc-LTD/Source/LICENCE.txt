@@ -1,0 +1,20 @@
+Load Takedown (ASC-LTD) - Licence and terms of use
+
+Copyright (c) 2026 TPS Structures Ltd (Software tools division). All rights reserved.
+
+1. Ownership. Load Takedown (LoadTakedown.html, the Load Takedown spreadsheet, its source code, the samples supplied with it and this documentation) was developed independently by TPS Structures Ltd and remains the property of TPS Structures Ltd. It was not commissioned or paid for by Ascenditur Ltd or anyone else, and no ownership or intellectual property passes to any user.
+
+2. Free use. TPS Structures Ltd grants Ascenditur Ltd and its staff free, unlimited permission to use Load Takedown on any of Ascenditur Ltd's projects, on as many computers as they like. They may also adapt it for their own internal use. This permission continues for as long as these terms are followed.
+
+3. What is not allowed. Without written agreement from TPS Structures Ltd, nobody may:
+   - sell, license, sublicense, rent or otherwise commercially exploit Load Takedown or any adapted version of it;
+   - give or distribute it to anyone outside Ascenditur Ltd;
+   - claim ownership of it, or remove or alter these notices.
+
+4. No warranty. Load Takedown is provided free and "as is", without warranty of any kind. It carries out load takedown arithmetic and rule-based input checks. It does not replace engineering judgement.
+
+5. Engineer's responsibility. The engineer using Load Takedown is responsible for the inputs, reactions, loads, member data and design assumptions, and for checking every output before it is relied on or issued. TPS Structures Ltd accepts no liability for any loss or damage arising from its use, to the extent permitted by law.
+
+6. Third-party software. Load Takedown includes ExcelJS (MIT licence), dxf-parser (MIT licence) and PDF.js (Apache License 2.0) under their own open-source licences.
+
+TPS Structures Ltd (Software tools division)
