@@ -1,6 +1,7 @@
 name: CI
 on:
   pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
   push:
     branches: [main]
 jobs:
@@ -40,7 +41,20 @@ jobs:
           cp tools/baseline.js /tmp/base/tools/baseline.js 2>/dev/null || (mkdir -p /tmp/base/tools && cp tools/baseline.js /tmp/base/tools/)
           ln -s "$PWD/Asc-LTD/Source/app/node_modules" /tmp/base/Asc-LTD/Source/app/node_modules
           node /tmp/base/tools/baseline.js /tmp/before
-          node tools/compare.js /tmp/before /tmp/after | tee results-diff.txt
+          set -o pipefail
+          # rule 9: any changed result fails CI unless the PR carries the label "results-changed"
+          # (add it only after every change is listed and explained in the PR description)
+          if ! node tools/compare.js /tmp/before /tmp/after | tee results-diff.txt; then
+            if [ "${{ contains(github.event.pull_request.labels.*.name, 'results-changed') }}" = "true" ]; then
+              echo "Results changed; PR is labelled results-changed (explained in the description)."
+            else
+              echo "::error::Results changed. List and explain every change in the PR, then add the label results-changed."; exit 1
+            fi
+          fi
+      - name: Upload results diff
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with: { name: results-diff, path: results-diff.txt, if-no-files-found: ignore }
       - name: Built pages match source
         run: |
           python Asc-LTD/Source/app/build.py /tmp/LoadTakedown.html
