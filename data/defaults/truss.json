@@ -1,0 +1,73 @@
+{
+ "_note": "Generic starting values for a new ASC-Truss project. No values from any job. null = project input, shown as CHECK until entered.",
+ "from": {
+  "fyE": "materials/steel.grades.S275.fy",
+  "fuE": "materials/steel.grades.S275.fu",
+  "fyN": "materials/steel.grades.S355.fy",
+  "fuN": "materials/steel.grades.S355.fu",
+  "E": "materials/steel.E",
+  "G": "materials/steel.G",
+  "rho": "materials/steel.density",
+  "gM0": "codes/en1993-1-1_uk.gamma_M0",
+  "gM1": "codes/en1993-1-1_uk.gamma_M1",
+  "gM2": "codes/en1993-1-1_uk.gamma_M2",
+  "gMb": "codes/en1993-1-8_uk.gamma_Mb",
+  "gGsup": "codes/en1990_uk.gamma_G_sup",
+  "gGinf": "codes/en1990_uk.gamma_G_inf",
+  "xi": "codes/en1990_uk.xi",
+  "gQ": "codes/en1990_uk.gamma_Q",
+  "psi.Qa": "codes/en1990_uk.psi0.imposed_A_to_D",
+  "psi.Qr": "codes/en1990_uk.psi0.roof_H",
+  "psi.S": "codes/en1990_uk.psi0.snow_below_1000m",
+  "psi.W": "codes/en1990_uk.psi0.wind",
+  "swAllow": "standards/asc.truss.self_weight_allowance_pct",
+  "deflTot": "standards/asc.truss.deflection_total_span_over",
+  "deflVar": "standards/asc.truss.deflection_variable_span_over",
+  "rules": "standards/asc.truss.audit"
+ },
+ "values": {
+  "combo": "6.10ab",
+  "webEnds": "pinned",
+  "support": "truss",
+  "base": "pinned",
+  "baseY": 0,
+  "colRestraint": "none",
+  "kIn": 1.0,
+  "kOut": 1.0,
+  "kWeb": 1.0,
+  "defaultConn": "welded",
+  "scenario": "existing",
+  "code": "EC3",
+  "compare": true,
+  "spacing": null,
+  "topLout": null,
+  "botLout": 0,
+  "purlin": {
+   "first": null,
+   "spacing": null,
+   "perSide": null,
+   "ridge": true,
+   "custom": ""
+  },
+  "d0": null,
+  "bolt": {
+   "d": null,
+   "d0": null,
+   "grade": "8.8",
+   "p1": null,
+   "tp": 0,
+   "e1": null,
+   "shearPlanes": 2
+  }
+ },
+ "required": {
+  "spacing": "Truss spacing (mm)",
+  "topLout": "Top chord out-of-plane restraint spacing (mm)",
+  "purlin.first": "First purlin position (mm)",
+  "purlin.spacing": "Purlin spacing (mm)",
+  "purlin.perSide": "Purlins per side",
+  "bolt.d": "Bolt diameter for the strengthened top chord (mm)",
+  "bolt.p1": "Bolt pitch along the top chord (mm)",
+  "bolt.e1": "Bolt end distance (mm)"
+ }
+}

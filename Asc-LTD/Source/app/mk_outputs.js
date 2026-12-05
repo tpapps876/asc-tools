@@ -1,5 +1,5 @@
 require('./src/engine.js'); require('./src/legacy.js'); globalThis.ExcelJS=require('exceljs'); require('./src/xlsx.js'); require('./src/rev.js');
-const LTD=globalThis.LTD, fs=require('fs'); const D='/mnt/project-files/Asc-tools/Asc-LTD/';
+const LTD=globalThis.LTD, fs=require('fs'); const D=require('path').join(__dirname,'..','..')+'/';
 (async()=>{
  const wb0=new ExcelJS.Workbook(); await wb0.xlsx.readFile(D+'Reference/Load Take Down Block A_Rev01_Water Tank Added.xlsx');
  const p=LTD.importLegacy(wb0);

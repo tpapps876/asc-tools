@@ -597,7 +597,7 @@
       delSec: () => { snap(); P.sections.splice(i, 1); changed(); },
       addLoad: () => { snap(); const t = el.dataset.t; const d = { top: { desc: '', case: 'G', w: 0, basis: 'plan', side: 'both', stage1: false }, bot: { desc: '', case: 'G', w: 0, unit: 'kN/m2', x1: '', x2: '', stage1: false }, points: { desc: '', case: 'G', P: 0, x: 0, chord: 'bot', stage1: false }, nodal: { node: '', case: 'G', Fy: 0, Fx: 0, desc: '', stage1: false } }[t]; P.loads[t].push(d); changed(); },
       delLoad: () => { snap(); P.loads[el.dataset.t].splice(i, 1); changed(); },
-      addCC: () => { snap(); P.combos.custom.push({ name: 'Custom', type: 'ULS', f: { G: 1.35 }, scenario: 'all' }); changed(); },
+      addCC: () => { snap(); P.combos.custom.push({ name: 'Custom', type: 'ULS', f: { G: +P.settings.gGsup }, scenario: 'all' }); changed(); },
       delCC: () => { snap(); P.combos.custom.splice(i, 1); changed(); },
       purlinsAtNodes: () => { snap(); const tn = new Set(); P.members.filter(m => TR.role(m) === 'top').forEach(m => { tn.add(m.i); tn.add(m.j); }); P.settings.purlin.custom = P.nodes.filter(n => tn.has(n.id)).map(n => Math.round(n.x)).sort((a, b) => a - b).join(', '); changed(); toast('Purlins placed at the top chord nodes (comparison case)'); },
       purlinsReset: () => { snap(); Object.assign(P.settings.purlin, TR.defaultSettings().purlin); changed(); },

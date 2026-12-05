@@ -1,0 +1,8 @@
+{
+ "_source": "BS EN 1990:2002+A1:2005 and UK National Annex, Tables NA.A1.1 and NA.A1.2(B)",
+ "gamma_G_sup": 1.35,
+ "gamma_G_inf": 1.0,
+ "gamma_Q": 1.5,
+ "xi": 0.925,
+ "psi0": { "imposed_A_to_D": 0.7, "roof_H": 0.7, "snow_below_1000m": 0.5, "wind": 0.5 }
+}

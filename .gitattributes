@@ -1,0 +1,2 @@
+# keep source and built pages byte-identical on Windows and CI
+* -text

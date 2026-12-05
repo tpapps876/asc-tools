@@ -14,6 +14,8 @@ The tool is `ASC-Truss.html` in the folder above: one offline file, no install. 
 - `app/build.py` inlines everything into `ASC-Truss.html`.
 - `app/tests/test_all.js` engine tests (section tables, closed-form beam and triangle, brief 2.3 hand check, equilibrium, Class 4 tee hand check). `ui_test.js` Playwright smoke test. `test_xlsx.js` writes an example spreadsheet.
 
+Section tables, material values, partial factors and defaults live in the repo's `data/` folder and are read through `shared/data.js` (see the root README).
+
 ## Rebuild
 1. `cd app && npm install ../libs/exceljs-4.4.0.tgz`
 2. `node tools/mksample.js` (only if the 2638 CSVs or example loads change)

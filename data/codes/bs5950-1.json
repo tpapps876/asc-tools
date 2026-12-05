@@ -1,0 +1,4 @@
+{
+ "_source": "BS 5950-1:2000 Table 2, load factors",
+ "dead": 1.4, "imposed": 1.6, "wind": 1.4, "dead_restoring": 1.0, "combined": 1.2
+}

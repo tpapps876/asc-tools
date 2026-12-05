@@ -1,0 +1,9 @@
+{
+ "_source": "BS EN 1993-1-1 cl 3.2.6 (E, G); BS EN 1991-1-1 Table A.4 (density); BS EN 10025-2 (grades)",
+ "E": 210000,
+ "G": 81000,
+ "density": 78.5,
+ "grades": { "S235": { "fy": 235, "fu": 360 }, "S275": { "fy": 275, "fu": 430 }, "S355": { "fy": 355, "fu": 470 } },
+ "_fy_reduction_note": "fy drops by 'reduce' N/mm2 for each thickness step passed (t > over mm), BS EN 10025-2 Table 7",
+ "fy_reduction_by_thickness": [ { "over": 16, "reduce": 10 }, { "over": 40, "reduce": 10 } ]
+}

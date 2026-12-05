@@ -326,7 +326,89 @@ https://github.com/nodeca/pako/blob/main/LICENSE
  */function n(e){return e>=65&&e<=90||95===e||e>=97&&e<=122||e>=192&&e<=214||e>=216&&e<=246||e>=248&&e<=767||e>=880&&e<=893||e>=895&&e<=8191||e>=8204&&e<=8205||e>=8304&&e<=8591||e>=11264&&e<=12271||e>=12289&&e<=55295||e>=63744&&e<=64975||e>=65008&&e<=65533||e>=65536&&e<=983039}Object.defineProperty(r,"__esModule",{value:!0}),r.NC_NAME_START_CHAR="A-Z_a-z\xc0-\xd6\xd8-\xf6\xf8-\u02ff\u0370-\u037d\u037f-\u1fff\u200c-\u200d\u2070-\u218f\u2c00-\u2fef\u3001-\ud7ff\uf900-\ufdcf\ufdf0-\ufffd\ud800\udc00-\udb7f\udfff",r.NC_NAME_CHAR="-"+r.NC_NAME_START_CHAR+".0-9\xb7\u0300-\u036f\u203f-\u2040",r.NC_NAME_START_CHAR_RE=new RegExp("^["+r.NC_NAME_START_CHAR+"]$","u"),r.NC_NAME_CHAR_RE=new RegExp("^["+r.NC_NAME_CHAR+"]$","u"),r.NC_NAME_RE=new RegExp("^["+r.NC_NAME_START_CHAR+"]["+r.NC_NAME_CHAR+"]*$","u"),r.isNCNameStartChar=n,r.isNCNameChar=function(e){return n(e)||45===e||46===e||e>=48&&e<=57||183===e||e>=768&&e<=879||e>=8255&&e<=8256}},{}]},{},[15])(15)}));
 //# sourceMappingURL=exceljs.min.js.map
 </script>
-<script>/* ASC-Truss section library.
+<script>globalThis.ASC_DATA={"codes/bs449-2":{"_source":"BS 449-2:1969 cl 13: permissible stresses may be increased by 25% for wind","wind_overstress":1.25},"codes/bs5950-1":{"_source":"BS 5950-1:2000 Table 2, load factors","combined":1.2,"dead":1.4,"dead_restoring":1.0,"imposed":1.6,"wind":1.4},"codes/en1090-2":{"_source":"BS EN 1090-2 Table 11: nominal clearance for normal round holes (mm), by bolt diameter","hole_clearance":[{"c":1,"max_d":14},{"c":2,"max_d":24},{"c":3,"max_d":999}]},"codes/en1990_uk":{"_source":"BS EN 1990:2002+A1:2005 and UK National Annex, Tables NA.A1.1 and NA.A1.2(B)","gamma_G_inf":1.0,"gamma_G_sup":1.35,"gamma_Q":1.5,"psi0":{"imposed_A_to_D":0.7,"roof_H":0.7,"snow_below_1000m":0.5,"wind":0.5},"xi":0.925},"codes/en1992-1-1":{"_source":"BS EN 1992-1-1:2004 cl 5.2(5): basic imperfection inclination theta0 = 1/200","theta0":0.005},"codes/en1993-1-1_uk":{"_source":"BS EN 1993-1-1:2005 and UK National Annex, NA.2.15","gamma_M0":1.0,"gamma_M1":1.0,"gamma_M2":1.1},"codes/en1993-1-8_uk":{"_bolt_As_source":"Tensile stress area As (mm2), ISO 898-1","_source":"BS EN 1993-1-8:2005 Tables 3.1 and 3.4, UK National Annex (gamma_M2 for bolts)","bolt_As":{"12":84.3,"16":157,"20":245,"22":303,"24":353,"27":459,"30":561},"bolt_grades":{"10.9":{"alpha_v":0.5,"fub":1000},"4.6":{"alpha_v":0.6,"fub":400},"8.8":{"alpha_v":0.6,"fub":800}},"gamma_Mb":1.25},"defaults/ltd":{"_note":"Generic starting values for a new Load Takedown project. No values from any job. null = project input, shown as CHECK until entered.","from":{"colStress":"standards/asc.ltd.col_stress_min_size","contG":"standards/asc.ltd.contingency_G_pct","contQ":"standards/asc.ltd.contingency_Q_pct","density":"materials/concrete.density_reinforced","gG":"codes/en1990_uk.gamma_G_sup","gQ":"codes/en1990_uk.gamma_Q","llrPsi0":"codes/en1990_uk.psi0.imposed_A_to_D","psi0":"codes/en1990_uk.psi0.imposed_A_to_D","theta0":"codes/en1992-1-1.theta0","xi":"codes/en1990_uk.xi"},"levels":[{"datum":null,"name":"Roof"},{"datum":null,"name":"L1"},{"datum":null,"name":"L0"}],"required":{"baseLift":"Lift below the lowest level (m)","bearing":"Allowable bearing pressure (kPa)","piles":"Pile capacities (kN)"},"values":{"alphaH":1,"alphaM":1,"baseLift":null,"bearing":null,"combo":"6.10","llrMode":"none","llrPercent":0,"piles":[],"units":"mm"}},"defaults/truss":{"_note":"Generic starting values for a new ASC-Truss project. No values from any job. null = project input, shown as CHECK until entered.","from":{"E":"materials/steel.E","G":"materials/steel.G","deflTot":"standards/asc.truss.deflection_total_span_over","deflVar":"standards/asc.truss.deflection_variable_span_over","fuE":"materials/steel.grades.S275.fu","fuN":"materials/steel.grades.S355.fu","fyE":"materials/steel.grades.S275.fy","fyN":"materials/steel.grades.S355.fy","gGinf":"codes/en1990_uk.gamma_G_inf","gGsup":"codes/en1990_uk.gamma_G_sup","gM0":"codes/en1993-1-1_uk.gamma_M0","gM1":"codes/en1993-1-1_uk.gamma_M1","gM2":"codes/en1993-1-1_uk.gamma_M2","gMb":"codes/en1993-1-8_uk.gamma_Mb","gQ":"codes/en1990_uk.gamma_Q","psi.Qa":"codes/en1990_uk.psi0.imposed_A_to_D","psi.Qr":"codes/en1990_uk.psi0.roof_H","psi.S":"codes/en1990_uk.psi0.snow_below_1000m","psi.W":"codes/en1990_uk.psi0.wind","rho":"materials/steel.density","rules":"standards/asc.truss.audit","swAllow":"standards/asc.truss.self_weight_allowance_pct","xi":"codes/en1990_uk.xi"},"required":{"bolt.d":"Bolt diameter for the strengthened top chord (mm)","bolt.e1":"Bolt end distance (mm)","bolt.p1":"Bolt pitch along the top chord (mm)","purlin.first":"First purlin position (mm)","purlin.perSide":"Purlins per side","purlin.spacing":"Purlin spacing (mm)","spacing":"Truss spacing (mm)","topLout":"Top chord out-of-plane restraint spacing (mm)"},"values":{"base":"pinned","baseY":0,"bolt":{"d":null,"d0":null,"e1":null,"grade":"8.8","p1":null,"shearPlanes":2,"tp":0},"botLout":0,"code":"EC3","colRestraint":"none","combo":"6.10ab","compare":true,"d0":null,"defaultConn":"welded","kIn":1.0,"kOut":1.0,"kWeb":1.0,"purlin":{"custom":"","first":null,"perSide":null,"ridge":true,"spacing":null},"scenario":"existing","spacing":null,"support":"truss","topLout":null,"webEnds":"pinned"}},"materials/concrete":{"_source":"BS EN 1991-1-1 Table A.1: normal weight reinforced concrete","density_reinforced":25},"materials/steel":{"E":210000,"G":81000,"_fy_reduction_note":"fy drops by 'reduce' N/mm2 for each thickness step passed (t > over mm), BS EN 10025-2 Table 7","_source":"BS EN 1993-1-1 cl 3.2.6 (E, G); BS EN 1991-1-1 Table A.4 (density); BS EN 10025-2 (grades)","density":78.5,"fy_reduction_by_thickness":[{"over":16,"reduce":10},{"over":40,"reduce":10}],"grades":{"S235":{"fu":360,"fy":235},"S275":{"fu":430,"fy":275},"S355":{"fu":470,"fy":355}}},"sections/uk_steel":{"RSA":{"100x100x10":12,"100x100x12":12,"100x100x8":12,"100x65x7":10,"100x65x8":10,"100x75x8":10,"120x120x10":13,"120x120x12":13,"120x80x10":11,"120x80x8":11,"150x100x10":12,"150x150x10":16,"150x150x12":16,"150x150x15":16,"150x90x10":12,"40x40x4":6,"40x40x5":6,"45x45x5":7,"50x50x5":7,"50x50x6":7,"60x60x5":8,"60x60x6":8,"60x60x8":8,"65x65x7":9,"70x70x6":9,"70x70x7":9,"75x50x6":7,"75x50x8":7,"75x75x6":9,"75x75x8":9,"80x60x7":8,"80x80x10":10,"80x80x8":10,"90x90x10":11,"90x90x6":11,"90x90x7":11,"90x90x8":11,"_note":"h x b x t -> root radius r1 (mm)"},"TEE":{"178x203x27":"406x178x54","178x203x30":"406x178x60","178x203x34":"406x178x67","191x229x34":"457x191x67","191x229x37":"457x191x74","191x229x41":"457x191x82","191x229x45":"457x191x89","210x267x41":"533x210x82","210x267x46":"533x210x92","210x267x51":"533x210x101","210x267x55":"533x210x109","_note":"tee designation -> parent UB"},"UB":{"254x146x31":[251.4,146.1,6,8.6,7.6],"254x146x37":[256,146.4,6.3,10.9,7.6],"254x146x43":[259.6,147.3,7.2,12.7,7.6],"305x165x40":[303.4,165,6,10.2,8.9],"356x171x45":[351.4,171.1,7,9.7,10.2],"406x178x54":[402.6,177.7,7.7,10.9,10.2],"406x178x60":[406.4,177.9,7.9,12.8,10.2],"406x178x67":[409.4,178.8,8.8,14.3,10.2],"457x191x67":[453.4,189.9,8.5,12.7,10.2],"457x191x74":[457,190.4,9,14.5,10.2],"457x191x82":[460,191.3,9.9,16,10.2],"457x191x89":[463.4,191.9,10.5,17.7,10.2],"533x210x101":[536.7,210,10.8,17.4,12.7],"533x210x109":[539.5,210.8,11.6,18.8,12.7],"533x210x82":[528.3,208.8,9.6,13.2,12.7],"533x210x92":[533.1,209.3,10.1,15.6,12.7],"_fields":["h","b","tw","tf","r"],"_units":"mm"},"_source":"UB and tees cut from UB: BS 4-1. Angles: EN 10056-1. Nominal dimensions only; properties are calculated."},"standards/asc":{"_source":"Ascenditur house standards. Engineering judgement, not code values. Change here only.","ltd":{"_col_stress_note":"N/mm2 ULS stress used to size the minimum square column at base","audit":{"colStressMax":20,"jump":3,"outlierHigh":2.5,"outlierLow":0.2,"pileMax":6,"qgMax":1.0,"qgMin":0.05,"wallMax":400},"col_stress_min_size":26,"contingency_G_pct":5,"contingency_Q_pct":5},"truss":{"audit":{"slenderC":180,"slenderT":350,"utilWarn":0.9},"deflection_total_span_over":250,"deflection_variable_span_over":360,"self_weight_allowance_pct":10}}};
+/* ASC shared data loader. The ONLY way any tool reads data/.
+ * Browser: build.py inlines every data/**.json as globalThis.ASC_DATA before this file.
+ * Node: reads data/ from disk (cached per process; call ASC.data.reload() after editing data/).
+ * Override order (rule 2): codes < materials/products < house standards < defaults < project inputs.
+ * Keys starting with "_" are notes/sources and are stripped before use.
+ */
+(function (root) {
+  'use strict';
+  const ASC = root.ASC = root.ASC || {};
+  let DB = null;
+
+  function strip(o) {
+    if (Array.isArray(o)) return o.map(strip);
+    if (o === null || typeof o !== 'object') return o;
+    const r = {}; Object.keys(o).forEach(k => { if (k[0] !== '_') r[k] = strip(o[k]); }); return r;
+  }
+  function readDisk() {
+    const fs = require('fs'), path = require('path');
+    const dir = path.join(__dirname, '..', 'data'), out = {};
+    (function walk(d) {
+      fs.readdirSync(d).sort().forEach(f => {
+        const p = path.join(d, f);
+        if (fs.statSync(p).isDirectory()) walk(p);
+        else if (f.endsWith('.json')) out[path.relative(dir, p).replace(/\\/g, '/').replace(/\.json$/, '')] = JSON.parse(fs.readFileSync(p, 'utf8'));
+      });
+    })(dir);
+    return out;
+  }
+  function db() {
+    if (DB) return DB;
+    const raw = root.ASC_DATA || (typeof require === 'function' && typeof __dirname === 'string' ? readDisk() : null);
+    if (!raw) throw new Error('ASC data not loaded: build must inline data/ as ASC_DATA');
+    DB = {}; Object.keys(raw).forEach(k => { DB[k] = strip(raw[k]); });
+    return DB;
+  }
+  const clone = (v) => v === undefined ? undefined : JSON.parse(JSON.stringify(v));
+
+  /** get('codes/en1990_uk') or get('codes/en1990_uk.psi0.wind'). Missing = error, never a guess (rule 5/12). */
+  function get(ref) {
+    const D = db(); const files = Object.keys(D).sort((a, b) => b.length - a.length);
+    const file = files.find(f => ref === f || ref.startsWith(f + '.'));
+    if (!file) throw new Error('ASC data: no file for ' + ref);
+    let v = D[file];
+    ref.slice(file.length + 1).split('.').filter(Boolean).forEach(k => {
+      if (v === null || typeof v !== 'object' || !(k in v)) throw new Error('ASC data: missing ' + ref);
+      v = v[k];
+    });
+    return clone(v);
+  }
+  function setPath(o, p, v) { const ks = p.split('.'); let t = o; ks.slice(0, -1).forEach(k => { t = t[k] = (t[k] && typeof t[k] === 'object') ? t[k] : {}; }); t[ks[ks.length - 1]] = v; }
+  function getPath(o, p) { return p.split('.').reduce((t, k) => (t === null || t === undefined ? undefined : t[k]), o); }
+
+  /** Starting settings for a tool: resolved "from" references (code/material/standard), then generic "values". */
+  function defaults(tool) {
+    const d = get('defaults/' + tool), s = {};
+    Object.keys(d.from || {}).forEach(k => setPath(s, k, get(d.from[k])));
+    (function merge(t, v) { Object.keys(v).forEach(k => { if (v[k] && typeof v[k] === 'object' && !Array.isArray(v[k]) && t[k] && typeof t[k] === 'object') merge(t[k], v[k]); else t[k] = clone(v[k]); }); })(s, d.values || {});
+    return s;
+  }
+  const isMissing = (v) => v === null || v === undefined || v === '' || (typeof v === 'number' && !isFinite(v)) || (Array.isArray(v) && !v.length);
+  /** Required project inputs that are missing: [{field, label}] (rule 5: flagged as CHECK, never guessed). */
+  function missing(tool, settings, extra) {
+    const req = Object.assign({}, get('defaults/' + tool).required || {}, extra || {});
+    return Object.keys(req).filter(k => isMissing(getPath(settings, k))).map(k => ({ field: k, label: req[k] }));
+  }
+  /** fy for a grade value and thickness, using the thickness steps in materials/steel. */
+  function fyAtThickness(fy, t) {
+    get('materials/steel.fy_reduction_by_thickness').forEach(st => { if (t > st.over) fy -= st.reduce; });
+    return fy;
+  }
+  /** Normal hole diameter d0 = d + clearance (EN 1090-2), worked out from the bolt size (rule 6). */
+  function holeDia(d) {
+    if (isMissing(d)) return NaN;
+    const row = get('codes/en1090-2.hole_clearance').find(r => +d <= r.max_d);
+    return +d + row.c;
+  }
+  ASC.data = { get, defaults, missing, isMissing, getPath, fyAtThickness, holeDia, reload() { DB = null; } };
+  ASC.CHECK = 'CHECK';
+  if (typeof module !== 'undefined') module.exports = ASC;
+})(typeof globalThis !== 'undefined' ? globalThis : this);
+
+/* ASC-Truss section library.
  * Sections are built from plate rectangles and root fillets, so every property is calculated
  * from the nominal dimensions (EN 10056-1 angles, BS 4-1 UB and tees cut from UB).
  * Section coordinates: z = across the truss (out of plane), y = in the plane of the truss (up).
@@ -335,28 +417,10 @@ https://github.com/nodeca/pako/blob/main/LICENSE
   'use strict';
   const TR = root.TR = root.TR || {};
 
-  // UB: h, b, tw, tf, r (mm)  BS 4-1
-  const UB = {
-    '254x146x31': [251.4, 146.1, 6.0, 8.6, 7.6], '254x146x37': [256.0, 146.4, 6.3, 10.9, 7.6], '254x146x43': [259.6, 147.3, 7.2, 12.7, 7.6],
-    '305x165x40': [303.4, 165.0, 6.0, 10.2, 8.9], '356x171x45': [351.4, 171.1, 7.0, 9.7, 10.2],
-    '406x178x54': [402.6, 177.7, 7.7, 10.9, 10.2], '406x178x60': [406.4, 177.9, 7.9, 12.8, 10.2], '406x178x67': [409.4, 178.8, 8.8, 14.3, 10.2],
-    '457x191x67': [453.4, 189.9, 8.5, 12.7, 10.2], '457x191x74': [457.0, 190.4, 9.0, 14.5, 10.2], '457x191x82': [460.0, 191.3, 9.9, 16.0, 10.2], '457x191x89': [463.4, 191.9, 10.5, 17.7, 10.2],
-    '533x210x82': [528.3, 208.8, 9.6, 13.2, 12.7], '533x210x92': [533.1, 209.3, 10.1, 15.6, 12.7], '533x210x101': [536.7, 210.0, 10.8, 17.4, 12.7], '533x210x109': [539.5, 210.8, 11.6, 18.8, 12.7],
-  };
-  // Tees cut from UB: designation b x d x mass -> parent UB
-  const TEE = {
-    '178x203x27': '406x178x54', '178x203x30': '406x178x60', '178x203x34': '406x178x67',
-    '191x229x34': '457x191x67', '191x229x37': '457x191x74', '191x229x41': '457x191x82', '191x229x45': '457x191x89',
-    '210x267x41': '533x210x82', '210x267x46': '533x210x92', '210x267x51': '533x210x101', '210x267x55': '533x210x109',
-  };
-  // RSA: h x b x t -> root radius r1 (mm)  EN 10056-1
-  const RSA = {
-    '40x40x4': 6, '40x40x5': 6, '45x45x5': 7, '50x50x5': 7, '50x50x6': 7, '60x60x5': 8, '60x60x6': 8, '60x60x8': 8,
-    '65x65x7': 9, '70x70x6': 9, '70x70x7': 9, '75x75x6': 9, '75x75x8': 9, '80x80x8': 10, '80x80x10': 10,
-    '90x90x6': 11, '90x90x7': 11, '90x90x8': 11, '90x90x10': 11, '100x100x8': 12, '100x100x10': 12, '100x100x12': 12,
-    '120x120x10': 13, '120x120x12': 13, '150x150x10': 16, '150x150x12': 16, '150x150x15': 16,
-    '75x50x6': 7, '75x50x8': 7, '80x60x7': 8, '100x65x7': 10, '100x65x8': 10, '100x75x8': 10, '120x80x8': 11, '120x80x10': 11, '150x90x10': 12, '150x100x10': 12,
-  };
+  // section tables live in data/sections/uk_steel.json (BS 4-1, EN 10056-1)
+  const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
+  const LIB = ASC.data.get('sections/uk_steel');
+  const UB = LIB.UB, TEE = LIB.TEE, RSA = LIB.RSA;
   TR.library = { UB, TEE, RSA };
 
   // ---------- polygon integration (Green's theorem, 3-point Gauss on each edge: exact to degree 5) ----------
@@ -654,6 +718,10 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 (function (root) {
   'use strict';
   const TR = root.TR = root.TR || {};
+  // all numbers come from data/ through the shared loader (rules 1-4)
+  const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
+  const D = ASC.data;
+  const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> CHECK (rule 5)
   TR.version = '1.0';
   const CASES = ['G1', 'G2', 'Gt', 'Qa', 'Qr', 'S', 'W'];
   TR.CASES = CASES;
@@ -668,28 +736,13 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     strengthened: 'Strengthened, all load on the strengthened section',
   };
   TR.fmt = function (v, d) {
+    if (typeof v === 'number' && isNaN(v)) return ASC.CHECK; // a missing input fed this value
     if (v === null || v === undefined || v === '' || !isFinite(v)) return '';
     d = d === undefined ? 0 : d;
     const s = Number(v).toFixed(d); return (s === '-0' || /^-0\.0*$/.test(s)) ? s.slice(1) : s;
   };
 
-  TR.defaultSettings = function () {
-    return {
-      fyE: 275, fuE: 430, fyN: 355, fuN: 470, E: 210000, G: 81000, rho: 78.5,
-      gM0: 1.0, gM1: 1.0, gM2: 1.1, gMb: 1.25,
-      combo: '6.10ab', gGsup: 1.35, gGinf: 1.0, xi: 0.925, gQ: 1.5,
-      psi: { Qa: 0.7, Qr: 0.7, S: 0.5, W: 0.5 },
-      spacing: 6000, swAllow: 10,
-      webEnds: 'pinned', support: 'truss', base: 'pinned', baseY: 0, colRestraint: 'none',
-      deflTot: 250, deflVar: 360,
-      topLout: 1675, botLout: 0, kIn: 1.0, kOut: 1.0, kWeb: 1.0,
-      purlin: { first: 400, spacing: 1675, perSide: 16, ridge: true, custom: '' },
-      defaultConn: 'welded', d0: 18,
-      bolt: { d: 16, d0: 18, grade: '8.8', p1: 300, tp: 0, e1: 40, shearPlanes: 2 },
-      scenario: 'existing', code: 'EC3', compare: true,
-      rules: { utilWarn: 0.9, slenderC: 180, slenderT: 350 },
-    };
-  };
+  TR.defaultSettings = function () { return D.defaults('truss'); };
   TR.newProject = function () {
     return {
       v: 1, meta: { job: '', title: 'Untitled truss', client: '', truss: 'Typical truss', by: '', checked: '', date: new Date().toISOString().slice(0, 10), rev: 'P01', notes: '' },
@@ -758,7 +811,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     const custom = String(pu.custom || '').split(/[\s,;]+/).map(Number).filter(v => isFinite(v) && v !== 0 || v === 0 && String(pu.custom).trim().startsWith('0'));
     if (String(pu.custom || '').trim()) S = custom.map(sAtX);
     else {
-      const sp = +pu.spacing || 1675, f = +pu.first || 0, n = Math.max(0, Math.round(+pu.perSide || 0));
+      const sp = num(pu.spacing), f = num(pu.first), n = Math.max(0, Math.round(num(pu.perSide)));
       for (let k = 0; k < n; k++) { const v = f + k * sp; if (v < apexS - 1) S.push(v); }
       for (let k = 0; k < n; k++) { const v = Ltot - (f + k * sp); if (v > apexS + 1) S.push(v); }
       if (pu.ridge) S.push(apexS);
@@ -894,13 +947,13 @@ https://github.com/nodeca/pako/blob/main/LICENSE
   // ---------------- loads per case ----------------
   /** returns per case: {F: nodal loads [ {k, fx, fy, m} ], q: Map(el -> {qx,qy} global N/mm)} for model which */
   TR.buildLoads = function (P, T, sec, which, secE) {
-    const s = P.settings, sp = (+s.spacing || 0) / 1000; // m
+    const s = P.settings, sp = num(s.spacing) / 1000; // m
     const L = {}; CASES.forEach(c => { L[c] = { nodal: [], qg: new Map() }; });
     const addQ = (c, ei, wx, wy) => { const o = L[c].qg.get(ei) || { wx: 0, wy: 0 }; o.wx += wx; o.wy += wy; L[c].qg.set(ei, o); };
     const g1 = (row) => row.stage1 === undefined ? true : !!row.stage1;
     const caseOf = (row) => row.case === 'G' ? (g1(row) ? 'G1' : 'G2') : row.case;
     // self-weight (N/mm): existing part -> G1, added steel -> G2
-    const allow = 1 + (+s.swAllow || 0) / 100, rho = (s.rho === "" || s.rho === undefined ? 78.5 : +s.rho) * 1e-6;
+    const allow = 1 + num(s.swAllow) / 100, rho = num(s.rho) * 1e-6;
     T.els.forEach((e, i) => {
       const p = sec.prop[i]; if (!p) return;
       const pe = secE ? secE.prop[i] : p;
@@ -959,7 +1012,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 
   // ---------------- solver ----------------
   TR.solveModel = function (P, T, sec, loads) {
-    const s = P.settings, E = +s.E || 210000;
+    const s = P.settings, E = num(s.E);
     const nn = T.nodes.length, n = nn * 3;
     const dofOf = (k, i) => T.nodes[k].eq * 3 + i;
     // element matrices
@@ -1105,7 +1158,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
         out.push({ type, eq, f: v, lead, name: comboName(v, state1) });
       }
     };
-    const psi = (c) => +(ps[c] !== undefined ? ps[c] : 0.7);
+    const psi = (c) => num(ps[c]);
     if (s.combo === '6.10') {
       add('ULS', '6.10', G(gs));
       for (const set of subsets) for (const lead of set) { const f = G(gs); set.forEach(c => { f[c] = c === lead ? gQ : gQ * psi(c); }); add('ULS', '6.10', f, lead); }
@@ -1352,14 +1405,18 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 (function (root) {
   'use strict';
   const TR = root.TR = root.TR || {};
+  // all numbers come from data/ through the shared loader (rules 1-4)
+  const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
+  const D = ASC.data;
+  const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> CHECK (rule 5)
   const ALPHA = { a0: 0.13, a: 0.21, b: 0.34, c: 0.49, d: 0.76 };
-  const BOLT_AS = { 12: 84.3, 16: 157, 20: 245, 22: 303, 24: 353, 27: 459, 30: 561 };
-  const BOLT_GRADE = { '4.6': { fub: 400, av: 0.6 }, '8.8': { fub: 800, av: 0.6 }, '10.9': { fub: 1000, av: 0.5 } };
+  const BOLT_AS = D.get('codes/en1993-1-8_uk.bolt_As');
+  const holeD0 = TR.holeD0 = (s) => (D.isMissing(s.d0) ? D.holeDia((s.bolt || {}).d) : num(s.d0)); // d0 from bolt size (rule 6)
+  const BOLT_GRADE = {}; Object.entries(D.get('codes/en1993-1-8_uk.bolt_grades')).forEach(([k, g]) => { BOLT_GRADE[k] = { fub: g.fub, av: g.alpha_v }; });
 
   function fyOf(P, mat, t) {
-    const s = P.settings; let fy = mat === 'new' ? +s.fyN : +s.fyE;
-    if (t > 16) fy -= 10; if (t > 40) fy -= 10;
-    return fy;
+    const s = P.settings;
+    return D.fyAtThickness(mat === 'new' ? num(s.fyN) : num(s.fyE), t);
   }
   const fuOf = (P, mat) => mat === 'new' ? +P.settings.fuN : +P.settings.fuE;
   function chi(lam, curve) {
@@ -1558,7 +1615,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     // tension
     if (Nmax > 0) {
       const A = g.A, Npl = A * fy / gM0;
-      const m = mo.m, conn = m.conn || (mo.role === 'web' ? s.defaultConn : 'welded'), d0 = +s.d0 || 18;
+      const m = mo.m, conn = m.conn || (mo.role === 'web' ? s.defaultConn : 'welded'), d0 = holeD0(s);
       const fu = fuOf(P, 'exist');
       let Nu = Infinity, note = '';
       const holes = +m.holes || 0;
@@ -1649,11 +1706,11 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     const angPolys = angIdx.map(i => p.s.parts[i]);
     const A1 = TR.sectionProps({ parts: angPolys.slice(0, 3) }), A2 = TR.sectionProps({ parts: angPolys.slice(3) });
     const Q = A1.A * Math.abs(A1.yc - g.yc) + A2.A * Math.abs(A2.yc - g.yc);
-    const d = +b.d || 16, d0 = +b.d0 || d + 2, p1 = +b.p1 || 300, tp = +b.tp || 0, e1 = +b.e1 || 40;
-    const gr = BOLT_GRADE[b.grade] || BOLT_GRADE['8.8'], As = BOLT_AS[d] || 0.78 * Math.PI * d * d / 4;
-    const gMb = +s.gMb || 1.25;
+    const d = num(b.d), d0 = D.isMissing(b.d0) ? D.holeDia(d) : num(b.d0), p1 = num(b.p1), tp = +b.tp || 0, e1 = num(b.e1);
+    const gr = BOLT_GRADE[b.grade] || { fub: NaN, av: NaN }, As = BOLT_AS[d] || 0.78 * Math.PI * d * d / 4;
+    const gMb = num(s.gMb);
     const betaP = tp > d / 3 ? Math.min(1, 9 * d / (8 * d + 3 * tp)) : 1;
-    const FvRd = (+b.shearPlanes || 2) * gr.av * gr.fub * As / gMb * betaP;
+    const FvRd = num(b.shearPlanes) * gr.av * gr.fub * As / gMb * betaP;
     const fuT = fuOf(P, 'exist'), fuA = fuOf(P, 'new'), tw = cp.tw, ta = cp.ang.t;
     const alphaB = Math.min(e1 / (3 * d0), p1 / (3 * d0) - 0.25, gr.fub / fuT, 1);
     const FbStem = 2.5 * alphaB * fuT * d * tw / gMb, FbAng = 2 * 2.5 * Math.min(e1 / (3 * d0), p1 / (3 * d0) - 0.25, gr.fub / fuA, 1) * fuA * d * ta / gMb;
@@ -1735,7 +1792,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       });
       supp.forEach(n => { if (n.sup === 'roller') { const h = d[n.k][0]; if (Math.abs(h) > Math.abs(defl.spread.v)) defl.spread = { v: h, node: n.id, combo: S.combos[i].id }; } });
     });
-    defl.limTot = span / (+P.settings.deflTot || 250); defl.limVar = span / (+P.settings.deflVar || 360);
+    defl.limTot = span / num(P.settings.deflTot); defl.limVar = span / num(P.settings.deflVar);
     defl.uTot = Math.abs(defl.tot.v) / defl.limTot; defl.uVar = Math.abs(defl.varr.v) / defl.limVar;
     // reactions envelope
     const reac = {};
@@ -1865,6 +1922,10 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     const C = out.codes[code] || {}, compare = out.compare;
     const sc = C[P.settings.scenario] ? P.settings.scenario : Object.keys(C)[0];
     const audit = TR.audit(P, R, C[sc], code);
+    // rule 5: missing project inputs are flagged as CHECK, never guessed
+    const customPurlins = String((P.settings.purlin || {}).custom || '').trim() !== '';
+    D.missing('truss', P.settings).filter(x => !(customPurlins && /^purlin\./.test(x.field)))
+      .reverse().forEach(x => audit.unshift({ sev: 'error', id: 'R00', msg: `CHECK: ${x.label} not entered` }));
     const cs = compare.scen[sc];
     if (cs && compare.codes.length > 1) {
       const parts = compare.codes.map(k => `${TR.CODE_SHORT[k]} ${(cs.max[k] || 0).toFixed(2)}`);
@@ -1883,11 +1944,15 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 (function (root) {
   'use strict';
   const TR = root.TR = root.TR || {};
+  // all numbers come from data/ through the shared loader (rules 1-4)
+  const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
+  const D = ASC.data;
+  const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> CHECK (rule 5)
   TR.CODES = { EC3: 'BS EN 1993-1-1 + UK NA', BS5950: 'BS 5950-1:2000', BS449: 'BS 449-2:1969' };
   TR.CODE_SHORT = { EC3: 'EN 1993', BS5950: 'BS 5950', BS449: 'BS 449' };
 
   // ---------- strengths ----------
-  const fyPart = (P, mat, t) => { let fy = mat === 'new' ? +P.settings.fyN : +P.settings.fyE; if (t > 16) fy -= 10; if (t > 40) fy -= 10; return fy; };
+  const fyPart = (P, mat, t) => D.fyAtThickness(mat === 'new' ? num(P.settings.fyN) : num(P.settings.fyE), t);
   // BS 449 Table 2 / Table 17: grade 43 pbt 165 (Ys 250), grade 50 pbt 230 (Ys 350); others 0.6 fy
   function bs449Grade(fy) {
     if (fy >= 345) return { pbt: 230, Ys: 350, pq: 140, name: 'grade 50' };
@@ -1940,15 +2005,16 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       }
     };
     if (code === 'BS5950') {
-      isets.forEach(set => { const f = G(1.4); set.forEach(c => { f[c] = 1.6; }); add('ULS', 'D + I', f); });
+      const F = D.get('codes/bs5950-1');
+      isets.forEach(set => { const f = G(F.dead); set.forEach(c => { f[c] = F.imposed; }); add('ULS', 'D + I', f); });
       if (wind) {
-        add('ULS', 'D + W', Object.assign(G(1.4), { W: 1.4 }));
-        add('ULS', 'D + W (uplift)', Object.assign(G(1.0), { W: 1.4 }));
-        isets.forEach(set => { if (!set.length || set.includes('Qr')) return; const f = G(1.2); set.forEach(c => { f[c] = 1.2; }); f.W = 1.2; add('ULS', 'D + I + W', f); });
+        add('ULS', 'D + W', Object.assign(G(F.dead), { W: F.wind }));
+        add('ULS', 'D + W (uplift)', Object.assign(G(F.dead_restoring), { W: F.wind }));
+        isets.forEach(set => { if (!set.length || set.includes('Qr')) return; const f = G(F.combined); set.forEach(c => { f[c] = F.combined; }); f.W = F.combined; add('ULS', 'D + I + W', f); });
       }
     } else {
       isets.forEach(set => { const f = G(1); set.forEach(c => { f[c] = 1; }); add('ULS', 'D + I', f, 1); });
-      if (wind) isets.forEach(set => { if (set.includes('Qr')) return; const f = G(1); set.forEach(c => { f[c] = 1; }); f.W = 1; add('ULS', set.length ? 'D + I + W' : 'D + W', f, 1.25); });
+      if (wind) isets.forEach(set => { if (set.includes('Qr')) return; const f = G(1); set.forEach(c => { f[c] = 1; }); f.W = 1; add('ULS', set.length ? 'D + I + W' : 'D + W', f, D.get('codes/bs449-2.wind_overstress')); });
     }
     // serviceability: unfactored
     isets.forEach(set => { const f = G(1); set.forEach(c => { f[c] = 1; }); add('SLS', 'service', f); });
@@ -1956,7 +2022,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     (P.combos && P.combos.custom || []).forEach(cu => {
       if (cu.code !== code) return; if (cu.scenario && cu.scenario !== 'all' && cu.scenario !== scenario) return; // custom combinations apply to the code they name
       const f = {}; TR.CASES.forEach(c => { f[c] = +((cu.f || {})[c] ?? ((c === 'G1' || c === 'G2') ? (cu.f || {}).G : 0)) || 0; });
-      const al = code === 'BS449' && f.W ? 1.25 : 1; out.push({ type: cu.type || 'ULS', eq: 'custom', f, allow: al, name: (cu.name || TR.comboName(f, state1)) + (al > 1 ? ' (stresses +25%)' : ''), custom: true });
+      const al = code === 'BS449' && f.W ? D.get('codes/bs449-2.wind_overstress') : 1; out.push({ type: cu.type || 'ULS', eq: 'custom', f, allow: al, name: (cu.name || TR.comboName(f, state1)) + (al > 1 ? ' (stresses +25%)' : ''), custom: true });
     });
     let u = 0, sl = 0; out.forEach(c => { c.id = c.type === 'ULS' ? (code === 'BS449' ? 'W' : 'F') + (++u) : 'S' + (++sl); });
     return out;
@@ -2041,7 +2107,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     } else { lam = Math.max(geo.Lin / g.iy, geo.Lout / g.iz); lamNote = 'Lin/ry, Lout/rz'; }
     // tension
     if (Nmax > 0) {
-      const holes = +mo.m.holes || 0, d0 = +s.d0 || 18;
+      const holes = +mo.m.holes || 0, d0 = TR.holeD0(s);
       const tH = sec.angle ? sec.angle.t : (sec.dims && sec.dims.tw) || 10;
       const Anet = g.A - holes * d0 * tH;
       let Pt, note = '';
@@ -2849,7 +2915,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       delSec: () => { snap(); P.sections.splice(i, 1); changed(); },
       addLoad: () => { snap(); const t = el.dataset.t; const d = { top: { desc: '', case: 'G', w: 0, basis: 'plan', side: 'both', stage1: false }, bot: { desc: '', case: 'G', w: 0, unit: 'kN/m2', x1: '', x2: '', stage1: false }, points: { desc: '', case: 'G', P: 0, x: 0, chord: 'bot', stage1: false }, nodal: { node: '', case: 'G', Fy: 0, Fx: 0, desc: '', stage1: false } }[t]; P.loads[t].push(d); changed(); },
       delLoad: () => { snap(); P.loads[el.dataset.t].splice(i, 1); changed(); },
-      addCC: () => { snap(); P.combos.custom.push({ name: 'Custom', type: 'ULS', f: { G: 1.35 }, scenario: 'all' }); changed(); },
+      addCC: () => { snap(); P.combos.custom.push({ name: 'Custom', type: 'ULS', f: { G: +P.settings.gGsup }, scenario: 'all' }); changed(); },
       delCC: () => { snap(); P.combos.custom.splice(i, 1); changed(); },
       purlinsAtNodes: () => { snap(); const tn = new Set(); P.members.filter(m => TR.role(m) === 'top').forEach(m => { tn.add(m.i); tn.add(m.j); }); P.settings.purlin.custom = P.nodes.filter(n => tn.has(n.id)).map(n => Math.round(n.x)).sort((a, b) => a - b).join(', '); changed(); toast('Purlins placed at the top chord nodes (comparison case)'); },
       purlinsReset: () => { snap(); Object.assign(P.settings.purlin, TR.defaultSettings().purlin); changed(); },

@@ -1,0 +1,16 @@
+{
+ "_source": "Ascenditur house standards. Engineering judgement, not code values. Change here only.",
+ "ltd": {
+  "contingency_G_pct": 5,
+  "contingency_Q_pct": 5,
+  "_col_stress_note": "N/mm2 ULS stress used to size the minimum square column at base",
+  "col_stress_min_size": 26,
+  "audit": { "outlierHigh": 2.5, "outlierLow": 0.2, "jump": 3, "qgMax": 1.0, "qgMin": 0.05, "colStressMax": 20, "wallMax": 400, "pileMax": 6 }
+ },
+ "truss": {
+  "self_weight_allowance_pct": 10,
+  "deflection_total_span_over": 250,
+  "deflection_variable_span_over": 360,
+  "audit": { "utilWarn": 0.9, "slenderC": 180, "slenderT": 350 }
+ }
+}

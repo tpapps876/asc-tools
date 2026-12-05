@@ -1,0 +1,4 @@
+{
+ "_source": "BS EN 1090-2 Table 11: nominal clearance for normal round holes (mm), by bolt diameter",
+ "hole_clearance": [ { "max_d": 14, "c": 1 }, { "max_d": 24, "c": 2 }, { "max_d": 999, "c": 3 } ]
+}

@@ -20,9 +20,9 @@ The built tool is `../LoadTakedown.html`: a single offline file that needs no in
 ## Rebuild
 1. `cd app && npm install` installs exceljs and dxf-parser.
 2. `mkdir -p ../libs/pdfjs && tar -xzf ../libs/pdfjs-dist-3.11.174.tgz -C ../libs/pdfjs`
-3. Edit `out=` in `build.py` if needed, then run `python3 build.py`.
+3. `python3 build.py` writes `../../LoadTakedown.html` (or pass an output path).
 
-The tests were run from the build folder. Their paths point at the files in `Asc-tools/Asc-LTD`.
+All numbers (load factors, densities, defaults, audit thresholds) come from the repo's `data/` folder through `shared/data.js`; see the root README. The older `tests/test_*.js` scripts are one-off checks with paths from the original build machine; the repo-level checks are `tools/baseline.js` and CI.
 
 ---
 Load Takedown v1.0. © 2026 TPS Structures Ltd (Software tools division). All rights reserved. Licensed for use by Ascenditur Ltd; ownership remains with TPS Structures Ltd.

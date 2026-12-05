@@ -1,0 +1,32 @@
+{
+ "_note": "Generic starting values for a new Load Takedown project. No values from any job. null = project input, shown as CHECK until entered.",
+ "from": {
+  "gG": "codes/en1990_uk.gamma_G_sup",
+  "gQ": "codes/en1990_uk.gamma_Q",
+  "xi": "codes/en1990_uk.xi",
+  "psi0": "codes/en1990_uk.psi0.imposed_A_to_D",
+  "llrPsi0": "codes/en1990_uk.psi0.imposed_A_to_D",
+  "theta0": "codes/en1992-1-1.theta0",
+  "density": "materials/concrete.density_reinforced",
+  "contG": "standards/asc.ltd.contingency_G_pct",
+  "contQ": "standards/asc.ltd.contingency_Q_pct",
+  "colStress": "standards/asc.ltd.col_stress_min_size"
+ },
+ "values": {
+  "combo": "6.10",
+  "llrMode": "none",
+  "llrPercent": 0,
+  "alphaH": 1,
+  "alphaM": 1,
+  "units": "mm",
+  "baseLift": null,
+  "piles": [],
+  "bearing": null
+ },
+ "levels": [ { "name": "Roof", "datum": null }, { "name": "L1", "datum": null }, { "name": "L0", "datum": null } ],
+ "required": {
+  "baseLift": "Lift below the lowest level (m)",
+  "bearing": "Allowable bearing pressure (kPa)",
+  "piles": "Pile capacities (kN)"
+ }
+}
