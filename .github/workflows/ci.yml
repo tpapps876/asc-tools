@@ -1,0 +1,48 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Install app libraries (pinned tarballs in libs/)
+        run: |
+          (cd Asc-LTD/Source/app && npm install --no-save --no-audit --no-fund ../libs/exceljs-4.4.0.tgz ../libs/dxf-parser-1.1.2.tgz)
+          (cd Asc-TRUSS/Source/app && npm install --no-save --no-audit --no-fund ../libs/exceljs-4.4.0.tgz)
+          mkdir -p Asc-LTD/Source/libs/pdfjs && tar -xzf Asc-LTD/Source/libs/pdfjs-dist-3.11.174.tgz -C Asc-LTD/Source/libs/pdfjs
+      - name: Data tests
+        run: node tests/test_data.js
+      - name: TRUSS engine tests
+        run: node Asc-TRUSS/Source/app/tests/test_all.js
+      - name: No new hardcoded values (rule 10)
+        run: node tools/check_literals.js
+      - name: TEDDS runner compiles
+        run: python -m py_compile Asc-TEDDS/runner/tedds_runner.py
+      - name: Results unchanged against the base branch (rule 9)
+        if: github.event_name == 'pull_request'
+        run: |
+          node tools/baseline.js /tmp/after
+          git worktree add /tmp/base origin/${{ github.base_ref }}
+          cp tools/baseline.js /tmp/base/tools/baseline.js 2>/dev/null || (mkdir -p /tmp/base/tools && cp tools/baseline.js /tmp/base/tools/)
+          ln -s "$PWD/Asc-LTD/Source/app/node_modules" /tmp/base/Asc-LTD/Source/app/node_modules
+          node /tmp/base/tools/baseline.js /tmp/before
+          node tools/compare.js /tmp/before /tmp/after | tee results-diff.txt
+      - name: Built pages match source
+        run: |
+          python Asc-LTD/Source/app/build.py /tmp/LoadTakedown.html
+          python Asc-TRUSS/Source/app/build.py /tmp/ASC-Truss.html
+          cmp /tmp/LoadTakedown.html Asc-LTD/LoadTakedown.html || { echo "Asc-LTD/LoadTakedown.html is stale: rebuild it"; exit 1; }
+          cmp /tmp/ASC-Truss.html Asc-TRUSS/ASC-Truss.html || { echo "Asc-TRUSS/ASC-Truss.html is stale: rebuild it"; exit 1; }
+      - name: UI smoke test (built pages open without errors)
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1
+          npx playwright install --with-deps chromium
+          node tools/smoke_ui.js Asc-LTD/LoadTakedown.html Asc-TRUSS/ASC-Truss.html

@@ -32,17 +32,21 @@
     const wout = wb.getWorksheet('WALLS OUTPUT');
     if (!cin || !cout) throw new Error('This does not look like the legacy load takedown workbook (no COLUMNS INPUT / COLUMNS OUTPUT sheets).');
 
-    const storeys = num(cout.getCell('C21')) || 7;
-    const h = num(cout.getCell('C12')) || 3.5;
+    // missing cells are never replaced by another job's numbers (rules 4 and 5)
+    const storeys = num(cout.getCell('C21'));
+    const h = num(cout.getCell('C12'));
+    if (!(storeys > 0) || !(h > 0)) throw new Error('The old sheet has no number of storeys (COLUMNS OUTPUT C21) or storey height (C12), so the levels cannot be set up.');
     const s = p.settings;
     s.contG = s.contQ = num(cout.getCell('C19'));
-    s.gG = num(cout.getCell('C17')) || 1.35;
-    s.gQ = num(cout.getCell('D17')) || 1.5;
+    const or = (v, d) => (v ? v : d); // empty cell keeps the code value from data/
+    s.gG = or(num(cout.getCell('C17')), s.gG);
+    s.gQ = or(num(cout.getCell('D17')), s.gQ);
     const llr = num(cout.getCell('C14'));
     s.llrMode = llr ? 'percent' : 'none'; s.llrPercent = llr;
     s.baseLift = h;
-    s.piles = [{ name: 'Pile 1', cap: num(cout.getCell('CC10')) || 1125 }, { name: 'Pile 2', cap: num(cout.getCell('CC13')) || 1600 }];
-    s.bearing = num(cout.getCell('CC16')) || 250;
+    s.piles = [{ name: 'Pile 1', cap: num(cout.getCell('CC10')) }, { name: 'Pile 2', cap: num(cout.getCell('CC13')) }].filter(pl => pl.cap > 0);
+    s.bearing = num(cout.getCell('CC16')) || null;
+    if (s.piles.length < 2 || !s.bearing) notes.push('Pile capacities or bearing pressure are blank in the old sheet. They show as CHECK until entered.');
 
     // Levels: Roof + (storeys-1 .. 0). Datums reproduce the legacy model: uniform storey height, roof lift = 0.
     const lv = [];

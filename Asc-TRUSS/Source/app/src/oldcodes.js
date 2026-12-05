@@ -6,11 +6,15 @@
 (function (root) {
   'use strict';
   const TR = root.TR = root.TR || {};
+  // all numbers come from data/ through the shared loader (rules 1-4)
+  const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
+  const D = ASC.data;
+  const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> CHECK (rule 5)
   TR.CODES = { EC3: 'BS EN 1993-1-1 + UK NA', BS5950: 'BS 5950-1:2000', BS449: 'BS 449-2:1969' };
   TR.CODE_SHORT = { EC3: 'EN 1993', BS5950: 'BS 5950', BS449: 'BS 449' };
 
   // ---------- strengths ----------
-  const fyPart = (P, mat, t) => { let fy = mat === 'new' ? +P.settings.fyN : +P.settings.fyE; if (t > 16) fy -= 10; if (t > 40) fy -= 10; return fy; };
+  const fyPart = (P, mat, t) => D.fyAtThickness(mat === 'new' ? num(P.settings.fyN) : num(P.settings.fyE), t);
   // BS 449 Table 2 / Table 17: grade 43 pbt 165 (Ys 250), grade 50 pbt 230 (Ys 350); others 0.6 fy
   function bs449Grade(fy) {
     if (fy >= 345) return { pbt: 230, Ys: 350, pq: 140, name: 'grade 50' };
@@ -63,15 +67,16 @@
       }
     };
     if (code === 'BS5950') {
-      isets.forEach(set => { const f = G(1.4); set.forEach(c => { f[c] = 1.6; }); add('ULS', 'D + I', f); });
+      const F = D.get('codes/bs5950-1');
+      isets.forEach(set => { const f = G(F.dead); set.forEach(c => { f[c] = F.imposed; }); add('ULS', 'D + I', f); });
       if (wind) {
-        add('ULS', 'D + W', Object.assign(G(1.4), { W: 1.4 }));
-        add('ULS', 'D + W (uplift)', Object.assign(G(1.0), { W: 1.4 }));
-        isets.forEach(set => { if (!set.length || set.includes('Qr')) return; const f = G(1.2); set.forEach(c => { f[c] = 1.2; }); f.W = 1.2; add('ULS', 'D + I + W', f); });
+        add('ULS', 'D + W', Object.assign(G(F.dead), { W: F.wind }));
+        add('ULS', 'D + W (uplift)', Object.assign(G(F.dead_restoring), { W: F.wind }));
+        isets.forEach(set => { if (!set.length || set.includes('Qr')) return; const f = G(F.combined); set.forEach(c => { f[c] = F.combined; }); f.W = F.combined; add('ULS', 'D + I + W', f); });
       }
     } else {
       isets.forEach(set => { const f = G(1); set.forEach(c => { f[c] = 1; }); add('ULS', 'D + I', f, 1); });
-      if (wind) isets.forEach(set => { if (set.includes('Qr')) return; const f = G(1); set.forEach(c => { f[c] = 1; }); f.W = 1; add('ULS', set.length ? 'D + I + W' : 'D + W', f, 1.25); });
+      if (wind) isets.forEach(set => { if (set.includes('Qr')) return; const f = G(1); set.forEach(c => { f[c] = 1; }); f.W = 1; add('ULS', set.length ? 'D + I + W' : 'D + W', f, D.get('codes/bs449-2.wind_overstress')); });
     }
     // serviceability: unfactored
     isets.forEach(set => { const f = G(1); set.forEach(c => { f[c] = 1; }); add('SLS', 'service', f); });
@@ -79,7 +84,7 @@
     (P.combos && P.combos.custom || []).forEach(cu => {
       if (cu.code !== code) return; if (cu.scenario && cu.scenario !== 'all' && cu.scenario !== scenario) return; // custom combinations apply to the code they name
       const f = {}; TR.CASES.forEach(c => { f[c] = +((cu.f || {})[c] ?? ((c === 'G1' || c === 'G2') ? (cu.f || {}).G : 0)) || 0; });
-      const al = code === 'BS449' && f.W ? 1.25 : 1; out.push({ type: cu.type || 'ULS', eq: 'custom', f, allow: al, name: (cu.name || TR.comboName(f, state1)) + (al > 1 ? ' (stresses +25%)' : ''), custom: true });
+      const al = code === 'BS449' && f.W ? D.get('codes/bs449-2.wind_overstress') : 1; out.push({ type: cu.type || 'ULS', eq: 'custom', f, allow: al, name: (cu.name || TR.comboName(f, state1)) + (al > 1 ? ' (stresses +25%)' : ''), custom: true });
     });
     let u = 0, sl = 0; out.forEach(c => { c.id = c.type === 'ULS' ? (code === 'BS449' ? 'W' : 'F') + (++u) : 'S' + (++sl); });
     return out;
@@ -164,7 +169,7 @@
     } else { lam = Math.max(geo.Lin / g.iy, geo.Lout / g.iz); lamNote = 'Lin/ry, Lout/rz'; }
     // tension
     if (Nmax > 0) {
-      const holes = +mo.m.holes || 0, d0 = +s.d0 || 18;
+      const holes = +mo.m.holes || 0, d0 = TR.holeD0(s);
       const tH = sec.angle ? sec.angle.t : (sec.dims && sec.dims.tw) || 10;
       const Anet = g.A - holes * d0 * tH;
       let Pt, note = '';

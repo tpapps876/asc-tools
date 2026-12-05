@@ -100,7 +100,7 @@
     ];
     const piles = (s.piles && s.piles.length ? s.piles : [{ name: 'Pile 1', cap: 0 }]).slice(0, 4);
     while (piles.length < 2) piles.push({ name: 'Pile ' + (piles.length + 1), cap: 0 });
-    piles.forEach((pl, i) => params.push(['p_pile' + i, (pl.name || 'Pile ' + (i + 1)) + ' working capacity (rename in column D)', +pl.cap || 0, 'kN', pl.name || 'Pile ' + (i + 1)]));
+    piles.forEach((pl, i) => params.push(['p_pile' + i, (pl.name || 'Pile ' + (i + 1)) + ' working capacity (rename in column D)', pl.cap > 0 ? +pl.cap : null, 'kN', pl.name || 'Pile ' + (i + 1)]));
     params.push(['p_rOutlier', 'Check: flag a floor load above the average of the other floors ×', rules.outlierHigh, '', 'Automatic checks on Summary']);
     params.push(['p_rStress', 'Check: flag base column ULS stress above', rules.colStressMax, 'N/mm²', '']);
     params.push(['p_rWall', 'Check: flag wall SLS line load above', rules.wallMax, 'kN/m', '']);

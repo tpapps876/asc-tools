@@ -9,3 +9,4 @@ Outgoing/
 release/
 # Tedds run logs
 Asc-TEDDS/_dev/log_*.txt
+Asc-LTD/Source/libs/pdfjs/

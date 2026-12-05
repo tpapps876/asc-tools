@@ -2,14 +2,18 @@
 (function (root) {
   'use strict';
   const TR = root.TR = root.TR || {};
+  // all numbers come from data/ through the shared loader (rules 1-4)
+  const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
+  const D = ASC.data;
+  const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> CHECK (rule 5)
   const ALPHA = { a0: 0.13, a: 0.21, b: 0.34, c: 0.49, d: 0.76 };
-  const BOLT_AS = { 12: 84.3, 16: 157, 20: 245, 22: 303, 24: 353, 27: 459, 30: 561 };
-  const BOLT_GRADE = { '4.6': { fub: 400, av: 0.6 }, '8.8': { fub: 800, av: 0.6 }, '10.9': { fub: 1000, av: 0.5 } };
+  const BOLT_AS = D.get('codes/en1993-1-8_uk.bolt_As');
+  const holeD0 = TR.holeD0 = (s) => (D.isMissing(s.d0) ? D.holeDia((s.bolt || {}).d) : num(s.d0)); // d0 from bolt size (rule 6)
+  const BOLT_GRADE = {}; Object.entries(D.get('codes/en1993-1-8_uk.bolt_grades')).forEach(([k, g]) => { BOLT_GRADE[k] = { fub: g.fub, av: g.alpha_v }; });
 
   function fyOf(P, mat, t) {
-    const s = P.settings; let fy = mat === 'new' ? +s.fyN : +s.fyE;
-    if (t > 16) fy -= 10; if (t > 40) fy -= 10;
-    return fy;
+    const s = P.settings;
+    return D.fyAtThickness(mat === 'new' ? num(s.fyN) : num(s.fyE), t);
   }
   const fuOf = (P, mat) => mat === 'new' ? +P.settings.fuN : +P.settings.fuE;
   function chi(lam, curve) {
@@ -208,7 +212,7 @@
     // tension
     if (Nmax > 0) {
       const A = g.A, Npl = A * fy / gM0;
-      const m = mo.m, conn = m.conn || (mo.role === 'web' ? s.defaultConn : 'welded'), d0 = +s.d0 || 18;
+      const m = mo.m, conn = m.conn || (mo.role === 'web' ? s.defaultConn : 'welded'), d0 = holeD0(s);
       const fu = fuOf(P, 'exist');
       let Nu = Infinity, note = '';
       const holes = +m.holes || 0;
@@ -299,11 +303,11 @@
     const angPolys = angIdx.map(i => p.s.parts[i]);
     const A1 = TR.sectionProps({ parts: angPolys.slice(0, 3) }), A2 = TR.sectionProps({ parts: angPolys.slice(3) });
     const Q = A1.A * Math.abs(A1.yc - g.yc) + A2.A * Math.abs(A2.yc - g.yc);
-    const d = +b.d || 16, d0 = +b.d0 || d + 2, p1 = +b.p1 || 300, tp = +b.tp || 0, e1 = +b.e1 || 40;
-    const gr = BOLT_GRADE[b.grade] || BOLT_GRADE['8.8'], As = BOLT_AS[d] || 0.78 * Math.PI * d * d / 4;
-    const gMb = +s.gMb || 1.25;
+    const d = num(b.d), d0 = D.isMissing(b.d0) ? D.holeDia(d) : num(b.d0), p1 = num(b.p1), tp = +b.tp || 0, e1 = num(b.e1);
+    const gr = BOLT_GRADE[b.grade] || { fub: NaN, av: NaN }, As = BOLT_AS[d] || 0.78 * Math.PI * d * d / 4;
+    const gMb = num(s.gMb);
     const betaP = tp > d / 3 ? Math.min(1, 9 * d / (8 * d + 3 * tp)) : 1;
-    const FvRd = (+b.shearPlanes || 2) * gr.av * gr.fub * As / gMb * betaP;
+    const FvRd = num(b.shearPlanes) * gr.av * gr.fub * As / gMb * betaP;
     const fuT = fuOf(P, 'exist'), fuA = fuOf(P, 'new'), tw = cp.tw, ta = cp.ang.t;
     const alphaB = Math.min(e1 / (3 * d0), p1 / (3 * d0) - 0.25, gr.fub / fuT, 1);
     const FbStem = 2.5 * alphaB * fuT * d * tw / gMb, FbAng = 2 * 2.5 * Math.min(e1 / (3 * d0), p1 / (3 * d0) - 0.25, gr.fub / fuA, 1) * fuA * d * ta / gMb;
@@ -385,7 +389,7 @@
       });
       supp.forEach(n => { if (n.sup === 'roller') { const h = d[n.k][0]; if (Math.abs(h) > Math.abs(defl.spread.v)) defl.spread = { v: h, node: n.id, combo: S.combos[i].id }; } });
     });
-    defl.limTot = span / (+P.settings.deflTot || 250); defl.limVar = span / (+P.settings.deflVar || 360);
+    defl.limTot = span / num(P.settings.deflTot); defl.limVar = span / num(P.settings.deflVar);
     defl.uTot = Math.abs(defl.tot.v) / defl.limTot; defl.uVar = Math.abs(defl.varr.v) / defl.limVar;
     // reactions envelope
     const reac = {};
@@ -515,6 +519,10 @@
     const C = out.codes[code] || {}, compare = out.compare;
     const sc = C[P.settings.scenario] ? P.settings.scenario : Object.keys(C)[0];
     const audit = TR.audit(P, R, C[sc], code);
+    // rule 5: missing project inputs are flagged as CHECK, never guessed
+    const customPurlins = String((P.settings.purlin || {}).custom || '').trim() !== '';
+    D.missing('truss', P.settings).filter(x => !(customPurlins && /^purlin\./.test(x.field)))
+      .reverse().forEach(x => audit.unshift({ sev: 'error', id: 'R00', msg: `CHECK: ${x.label} not entered` }));
     const cs = compare.scen[sc];
     if (cs && compare.codes.length > 1) {
       const parts = compare.codes.map(k => `${TR.CODE_SHORT[k]} ${(cs.max[k] || 0).toFixed(2)}`);

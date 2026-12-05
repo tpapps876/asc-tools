@@ -1,33 +1,17 @@
 /* Load takedown calculation engine. Pure functions, no DOM. */
 (function (root) {
   'use strict';
+  // all numbers come from data/ through the shared loader (rules 1-4)
+  const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
+  const D = ASC.data;
+  const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> shown as CHECK (rule 5)
 
   const uid = (p) => (p || 'id') + Math.random().toString(36).slice(2, 9);
 
-  function defaultSettings() {
-    return {
-      combo: '6.10',          // '6.10' or '6.10ab'
-      gG: 1.35, gQ: 1.5, xi: 0.925, psi0: 0.7,
-      contG: 5, contQ: 5,     // % contingency on input floor loads (not self-weight)
-      density: 25,            // kN/m3 member self-weight
-      llrMode: 'none',        // 'none' | 'ec1' | 'percent'
-      llrPercent: 0,          // used when llrMode = 'percent' (legacy behaviour)
-      llrPsi0: 0.7,           // psi0 for EC1 6.2.2(2) alpha_n
-      baseLift: 0,            // m of member below the lowest level (to pile cap / foundation)
-      piles: [{ name: 'Pile 1', cap: 1125 }, { name: 'Pile 2', cap: 1600 }],
-      bearing: 250,           // kPa allowable bearing for pad sizing (SLS)
-      colStress: 26,          // N/mm2 used for min square column size at base (ULS / stress)
-      theta0: 1 / 200, alphaH: 1, alphaM: 1, // EHF imperfection factors
-      units: 'mm'             // keyplan drawing units
-    };
-  }
+  function defaultSettings() { return D.defaults('ltd'); }
 
   function newProject() {
-    const levels = [
-      { id: uid('L'), name: 'Roof', datum: 19.3 },
-      { id: uid('L'), name: 'L1', datum: 3.5 },
-      { id: uid('L'), name: 'L0', datum: 0 }
-    ];
+    const levels = D.get('defaults/ltd.levels').map(l => ({ id: uid('L'), name: l.name, datum: l.datum }));
     return {
       version: 1,
       meta: { title: '', jobNo: '', block: '', ref: '', calcBy: '', checkedBy: '', date: new Date().toISOString().slice(0, 10), revision: '01', notes: '' },
@@ -51,8 +35,8 @@
   /** Height of the member lift BELOW level i (m). */
   function liftBelow(project, i) {
     const L = project.levels;
-    if (i < L.length - 1) return Math.max(0, (+L[i].datum || 0) - (+L[i + 1].datum || 0));
-    return Math.max(0, +project.settings.baseLift || 0);
+    if (i < L.length - 1) return Math.max(0, num(L[i].datum) - num(L[i + 1].datum));
+    return Math.max(0, num(project.settings.baseLift));
   }
   /** Member size applicable at level index i (size stages: later stage applies from its level downward). */
   function sizeAt(project, m, i, li) {
@@ -125,17 +109,17 @@
         const gIn = +inp.g || 0, qIn = +inp.q || 0;
         const gEx = ex.reduce((a, x) => a + (+x.g || 0), 0);
         const qEx = ex.reduce((a, x) => a + (+x.q || 0), 0);
-        const gF = (gIn + gEx) * (1 + (+s.contG || 0) / 100);
-        const qF = (qIn + qEx) * (1 + (+s.contQ || 0) / 100);
+        const gF = (gIn + gEx) * (1 + num(s.contG) / 100);
+        const qF = (qIn + qEx) * (1 + num(s.contQ) / 100);
         const sz = sizeAt(project, m, i, li);
         const h = liftBelow(project, i);
-        const sw = m.sw === false ? 0 : sectionArea(m, sz) * (+s.density || 0) * h;
+        const sw = m.sw === false ? 0 : sectionArea(m, sz) * num(s.density) * h;
         G += gF + sw;
         Qraw += qF;
         if (qF > 0) nQ++;
         let factor = 1;
-        if (s.llrMode === 'ec1') factor = alphaN(nQ, +s.llrPsi0);
-        else if (s.llrMode === 'percent') factor = 1 - (+s.llrPercent || 0) / 100;
+        if (s.llrMode === 'ec1') factor = alphaN(nQ, num(s.llrPsi0));
+        else if (s.llrMode === 'percent') factor = 1 - num(s.llrPercent) / 100;
         const Q = Qraw * factor;
         const SLS = G + Q, ULS = uls(s, G, Q);
         rows.push({ levelId: lv.id, level: lv.name, i, gIn, qIn, gEx, qEx, gF, qF, sw, h, size: sz, G, Qraw, factor, Q, SLS, ULS, nQ });
@@ -162,7 +146,7 @@
       const f = floorAcc[i];
       f.uls = uls(s, f.g + f.sw, f.q);
       cumULS += f.uls;
-      const theta = (+s.theta0 || 0) * (+s.alphaH || 1) * (+s.alphaM || 1);
+      const theta = num(s.theta0) * num(s.alphaH) * num(s.alphaM);
       out.floors.push({ levelId: lv.id, level: lv.name, datum: lv.datum, g: f.g, q: f.q, sw: f.sw, sls: f.sls, uls: f.uls, cumULS, theta, ehf: theta * f.uls });
     });
 
@@ -178,7 +162,7 @@
 
   /** Rule-based input audit. Each check: {sev, rule, memberId, ref, level, msg}. Thresholds in settings.rules. */
   const RULES = {
-    R01: 'Duplicate member reference', R02: 'Missing section size', R03: 'Wall length missing', R04: 'Imposed more than dead (swapped?)',
+    R00: 'Missing project input (CHECK)', R01: 'Duplicate member reference', R02: 'Missing section size', R03: 'Wall length missing', R04: 'Imposed more than dead (swapped?)',
     R05: 'Placeholder value (exactly 1 kN)', R06: 'Floor load much higher than typical', R07: 'Floor load much lower than typical',
     R08: 'Negative / uplift reaction', R09: 'No loads entered', R10: 'Gap: no load on a floor within the member run',
     R11: 'Sudden jump between adjacent floors', R12: 'Unusual Qk/Gk ratio', R13: 'Column stress at base too high for its size',
@@ -186,7 +170,7 @@
     R18: 'Extra load without description', R19: 'Level order / datum', R20: 'Loads entered outside the member run', R21: 'Same values on every floor of a non-typical member',
     R22: 'Self-weight switched off'
   };
-  function defaultRules() { return { outlierHigh: 2.5, outlierLow: 0.2, jump: 3, qgMax: 1.0, qgMin: 0.05, colStressMax: 20, wallMax: 400, pileMax: 6 }; }
+  function defaultRules() { return D.get('standards/asc.ltd.audit'); }
 
   function runChecks(project, out) {
     const checks = [];
@@ -245,12 +229,17 @@
         else if (a === b) checks.push({ sev: 'info', rule: 'R19', level: l.name, msg: `Level ${l.name} has the same datum as ${project.levels[i + 1].name}, so no self-weight is added for the lift between them` });
       }
     });
+    // rule 5: missing project inputs are flagged, never guessed
+    D.missing('ltd', project.settings).forEach(x => checks.unshift({ sev: 'error', rule: 'R00', level: '', msg: `CHECK: ${x.label} not entered` }));
+    project.levels.forEach(l => { if (D.isMissing(l.datum)) checks.unshift({ sev: 'error', rule: 'R00', level: l.name, msg: `CHECK: datum of ${l.name} not entered` }); });
     const names = {}; project.levels.forEach(l => { if (names[l.name]) checks.push({ sev: 'error', rule: 'R19', level: l.name, msg: `Level name ${l.name} is used twice` }); names[l.name] = 1; });
     return checks;
   }
 
   function fmt(v, dp) {
-    if (v === null || v === undefined || isNaN(v)) return '';
+    if (v === null || v === undefined) return '';
+    if (typeof v === 'number' && isNaN(v)) return ASC.CHECK; // a missing input fed this value
+    if (isNaN(v)) return '';
     dp = dp === undefined ? (Math.abs(v) >= 100 ? 0 : 1) : dp;
     return (+v).toLocaleString('en-GB', { minimumFractionDigits: dp, maximumFractionDigits: dp });
   }

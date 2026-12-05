@@ -4,6 +4,10 @@
 (function (root) {
   'use strict';
   const TR = root.TR = root.TR || {};
+  // all numbers come from data/ through the shared loader (rules 1-4)
+  const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
+  const D = ASC.data;
+  const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> CHECK (rule 5)
   TR.version = '1.0';
   const CASES = ['G1', 'G2', 'Gt', 'Qa', 'Qr', 'S', 'W'];
   TR.CASES = CASES;
@@ -18,28 +22,13 @@
     strengthened: 'Strengthened, all load on the strengthened section',
   };
   TR.fmt = function (v, d) {
+    if (typeof v === 'number' && isNaN(v)) return ASC.CHECK; // a missing input fed this value
     if (v === null || v === undefined || v === '' || !isFinite(v)) return '';
     d = d === undefined ? 0 : d;
     const s = Number(v).toFixed(d); return (s === '-0' || /^-0\.0*$/.test(s)) ? s.slice(1) : s;
   };
 
-  TR.defaultSettings = function () {
-    return {
-      fyE: 275, fuE: 430, fyN: 355, fuN: 470, E: 210000, G: 81000, rho: 78.5,
-      gM0: 1.0, gM1: 1.0, gM2: 1.1, gMb: 1.25,
-      combo: '6.10ab', gGsup: 1.35, gGinf: 1.0, xi: 0.925, gQ: 1.5,
-      psi: { Qa: 0.7, Qr: 0.7, S: 0.5, W: 0.5 },
-      spacing: 6000, swAllow: 10,
-      webEnds: 'pinned', support: 'truss', base: 'pinned', baseY: 0, colRestraint: 'none',
-      deflTot: 250, deflVar: 360,
-      topLout: 1675, botLout: 0, kIn: 1.0, kOut: 1.0, kWeb: 1.0,
-      purlin: { first: 400, spacing: 1675, perSide: 16, ridge: true, custom: '' },
-      defaultConn: 'welded', d0: 18,
-      bolt: { d: 16, d0: 18, grade: '8.8', p1: 300, tp: 0, e1: 40, shearPlanes: 2 },
-      scenario: 'existing', code: 'EC3', compare: true,
-      rules: { utilWarn: 0.9, slenderC: 180, slenderT: 350 },
-    };
-  };
+  TR.defaultSettings = function () { return D.defaults('truss'); };
   TR.newProject = function () {
     return {
       v: 1, meta: { job: '', title: 'Untitled truss', client: '', truss: 'Typical truss', by: '', checked: '', date: new Date().toISOString().slice(0, 10), rev: 'P01', notes: '' },
@@ -108,7 +97,7 @@
     const custom = String(pu.custom || '').split(/[\s,;]+/).map(Number).filter(v => isFinite(v) && v !== 0 || v === 0 && String(pu.custom).trim().startsWith('0'));
     if (String(pu.custom || '').trim()) S = custom.map(sAtX);
     else {
-      const sp = +pu.spacing || 1675, f = +pu.first || 0, n = Math.max(0, Math.round(+pu.perSide || 0));
+      const sp = num(pu.spacing), f = num(pu.first), n = Math.max(0, Math.round(num(pu.perSide)));
       for (let k = 0; k < n; k++) { const v = f + k * sp; if (v < apexS - 1) S.push(v); }
       for (let k = 0; k < n; k++) { const v = Ltot - (f + k * sp); if (v > apexS + 1) S.push(v); }
       if (pu.ridge) S.push(apexS);
@@ -244,13 +233,13 @@
   // ---------------- loads per case ----------------
   /** returns per case: {F: nodal loads [ {k, fx, fy, m} ], q: Map(el -> {qx,qy} global N/mm)} for model which */
   TR.buildLoads = function (P, T, sec, which, secE) {
-    const s = P.settings, sp = (+s.spacing || 0) / 1000; // m
+    const s = P.settings, sp = num(s.spacing) / 1000; // m
     const L = {}; CASES.forEach(c => { L[c] = { nodal: [], qg: new Map() }; });
     const addQ = (c, ei, wx, wy) => { const o = L[c].qg.get(ei) || { wx: 0, wy: 0 }; o.wx += wx; o.wy += wy; L[c].qg.set(ei, o); };
     const g1 = (row) => row.stage1 === undefined ? true : !!row.stage1;
     const caseOf = (row) => row.case === 'G' ? (g1(row) ? 'G1' : 'G2') : row.case;
     // self-weight (N/mm): existing part -> G1, added steel -> G2
-    const allow = 1 + (+s.swAllow || 0) / 100, rho = (s.rho === "" || s.rho === undefined ? 78.5 : +s.rho) * 1e-6;
+    const allow = 1 + num(s.swAllow) / 100, rho = num(s.rho) * 1e-6;
     T.els.forEach((e, i) => {
       const p = sec.prop[i]; if (!p) return;
       const pe = secE ? secE.prop[i] : p;
@@ -309,7 +298,7 @@
 
   // ---------------- solver ----------------
   TR.solveModel = function (P, T, sec, loads) {
-    const s = P.settings, E = +s.E || 210000;
+    const s = P.settings, E = num(s.E);
     const nn = T.nodes.length, n = nn * 3;
     const dofOf = (k, i) => T.nodes[k].eq * 3 + i;
     // element matrices
@@ -455,7 +444,7 @@
         out.push({ type, eq, f: v, lead, name: comboName(v, state1) });
       }
     };
-    const psi = (c) => +(ps[c] !== undefined ? ps[c] : 0.7);
+    const psi = (c) => num(ps[c]);
     if (s.combo === '6.10') {
       add('ULS', '6.10', G(gs));
       for (const set of subsets) for (const lead of set) { const f = G(gs); set.forEach(c => { f[c] = c === lead ? gQ : gQ * psi(c); }); add('ULS', '6.10', f, lead); }
