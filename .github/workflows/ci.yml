@@ -22,6 +22,12 @@ jobs:
         run: node tests/test_data.js
       - name: TRUSS engine tests
         run: node Asc-TRUSS/Source/app/tests/test_all.js
+      - name: Engine rules 12, 13, 19 (fail early, typed model, no stale caches)
+        run: node tests/test_engines.js
+      - name: TEDDS job contract and template XML (rules 17, 18)
+        run: python tests/test_tedds_job.py
+      - name: Layering, no loops (rule 15)
+        run: node tools/check_layers.js
       - name: No new hardcoded values (rule 10)
         run: node tools/check_literals.js
       - name: TEDDS runner compiles

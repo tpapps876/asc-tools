@@ -113,7 +113,7 @@
     const p = LTD.newProject();
     const wp = wb.getWorksheet('Project'), wl = wb.getWorksheet('Levels'), wm = wb.getWorksheet('Members'), wd = wb.getWorksheet('Loads'), wx = wb.getWorksheet('Extra loads');
     if (!wp || !wl || !wm || !wd) throw new Error('This is not a Load Takedown spreadsheet (needs Project, Levels, Members and Loads sheets).');
-    const named = (n) => { try { const r = wb.definedNames.getRanges(n); if (r && r.ranges && r.ranges[0]) { const ref = r.ranges[0].split('!')[1].replace(/\$/g, ''); return wp.getCell(ref); } } catch (e) { /* none */ } return null; };
+    const named = (n) => { const r = wb.definedNames.getRanges(n); if (!r.ranges.length) return null; const ref = r.ranges[0].split('!')[1].replace(/\$/g, ''); return wp.getCell(ref); }; // no catch-all (rule 12)
     const nv = (n, d) => { const c = named(n); if (!c) return d; const v = val(c); return v === null || v === '' || isNaN(+v) ? d : +v; };
     // meta: rows labelled in column A
     const metaMap = { 'Project': 'title', 'Job no.': 'jobNo', 'Block / element': 'block', 'Calc reference': 'ref', 'Calcs by': 'calcBy', 'Checked by': 'checkedBy', 'Date': 'date', 'Revision': 'revision', 'Notes': 'notes' };
@@ -156,7 +156,7 @@
     // revisions: full records (with frozen copies) from the app, plus any rows added to the history in Excel
     p.revisions = [];
     const wv = wb.getWorksheet('_revdata');
-    if (wv) { try { let js = ''; for (let r = 1; r <= wv.rowCount; r++) { const v = val(wv.getCell(r, 1)); if (v) js += String(v); } p.revisions = JSON.parse(js) || []; } catch (e) { p.revisions = []; } }
+    if (wv) { let js = ''; for (let r = 1; r <= wv.rowCount; r++) { const v = val(wv.getCell(r, 1)); if (v) js += String(v); } try { p.revisions = js ? JSON.parse(js) : []; } catch (e) { throw new Error('The issued-revision record in this spreadsheet (_revdata sheet) is damaged, so it was not imported: ' + e.message); } }
     const wr = wb.getWorksheet('Revisions');
     if (wr) for (let r = 5; r <= Math.min(wr.rowCount, 200); r++) {
       const code = val(wr.getCell(r, 1)); if (code === null || code === '') continue;

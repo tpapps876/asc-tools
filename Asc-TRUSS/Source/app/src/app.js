@@ -17,20 +17,11 @@
 
   // ---------------- state ----------------
   function load() {
-    try { const s = localStorage.getItem(KEY); if (s) { P = migrate(JSON.parse(s)); return; } } catch (e) { /* storage unavailable */ }
+    let s = null; try { s = localStorage.getItem(KEY); } catch (e) { /* storage unavailable */ }
+    if (s) { try { P = migrate(JSON.parse(s)); return; } catch (e) { setTimeout(() => toast('The autosaved truss could not be loaded, so the example was opened instead. ' + esc(e.message), 12000), 500); } }
     P = migrate(JSON.parse(JSON.stringify(TR.sample)));
   }
-  function migrate(p) {
-    const d = TR.newProject();
-    const ds = TR.defaultSettings();
-    p.settings = Object.assign(ds, p.settings || {});
-    ['psi', 'purlin', 'bolt', 'rules'].forEach(k => { p.settings[k] = Object.assign({}, ds[k], (p.settings || {})[k] || {}); });
-    p.meta = Object.assign(d.meta, p.meta || {});
-    p.loads = Object.assign({ top: [], bot: [], points: [], nodal: [] }, p.loads || {});
-    p.combos = Object.assign({ custom: [] }, p.combos || {});
-    p.nodes = p.nodes || []; p.members = p.members || []; p.sections = p.sections || [];
-    return p;
-  }
+  function migrate(p) { return TR.loadProject(p); } // typed model, schema-checked (rule 13)
   let saveTimer = null, calcTimer = null;
   function snap() { history.push(JSON.stringify(P)); if (history.length > 60) history.shift(); future = []; }
   function recalc() {

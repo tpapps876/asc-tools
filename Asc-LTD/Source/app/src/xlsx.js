@@ -133,7 +133,7 @@
       const r = j + 1; const lv = P.levels[j - 1];
       wl.getCell(r, 1).value = j;
       wl.getCell(r, 2).value = lv ? lv.name : null; fillc(wl.getCell(r, 2), C.input);
-      wl.getCell(r, 3).value = lv ? +lv.datum : null; fillc(wl.getCell(r, 3), C.input); wl.getCell(r, 3).numFmt = '0.000';
+      wl.getCell(r, 3).value = lv && lv.datum !== null && lv.datum !== '' ? +lv.datum : null; fillc(wl.getCell(r, 3), C.input); wl.getCell(r, 3).numFmt = '0.000';
       fx(wl.getCell(r, 4), `IF(B${r}="","",IF(B${r + 1}="",p_baseLift,MAX(0,C${r}-C${r + 1})))`, '0.000');
       const sa = lv && lv.sameAs ? P.levels.find(x => x.id === lv.sameAs) : null;
       wl.getCell(r, 5).value = sa ? sa.name : null; fillc(wl.getCell(r, 5), C.input);

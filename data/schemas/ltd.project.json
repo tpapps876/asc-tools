@@ -1,0 +1,273 @@
+{
+ "_source": "Load Takedown project file (.ltd.json), version 1. Settings types come from data/defaults/ltd.json.",
+ "type": "object",
+ "required": [
+  "version",
+  "meta",
+  "settings",
+  "levels",
+  "members",
+  "loads"
+ ],
+ "properties": {
+  "version": {
+   "type": "integer",
+   "enum": [
+    1
+   ]
+  },
+  "meta": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": "string",
+     "nullable": true
+    },
+    "jobNo": {
+     "type": "string",
+     "nullable": true
+    },
+    "block": {
+     "type": "string",
+     "nullable": true
+    },
+    "ref": {
+     "type": "string",
+     "nullable": true
+    },
+    "calcBy": {
+     "type": "string",
+     "nullable": true
+    },
+    "checkedBy": {
+     "type": "string",
+     "nullable": true
+    },
+    "date": {
+     "type": "string",
+     "nullable": true
+    },
+    "revision": {
+     "type": "string",
+     "nullable": true
+    },
+    "notes": {
+     "type": "string",
+     "nullable": true
+    }
+   }
+  },
+  "settings": {
+   "type": "object",
+   "settingsOf": "ltd",
+   "properties": {
+    "piles": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "cap"
+      ],
+      "properties": {
+       "name": {
+        "type": "string",
+        "nullable": true
+       },
+       "cap": {
+        "type": "number",
+        "nullable": true
+       }
+      }
+     }
+    },
+    "combo": {
+     "type": "string",
+     "enum": [
+      "6.10",
+      "6.10ab"
+     ]
+    },
+    "llrMode": {
+     "type": "string",
+     "enum": [
+      "none",
+      "ec1",
+      "percent"
+     ]
+    }
+   }
+  },
+  "levels": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "name"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "datum": {
+      "type": "number",
+      "nullable": true
+     },
+     "sameAs": {
+      "type": "string",
+      "nullable": true
+     }
+    }
+   }
+  },
+  "members": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "ref",
+     "type"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "ref": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string",
+      "enum": [
+       "column",
+       "wall"
+      ]
+     },
+     "shape": {
+      "type": "string",
+      "nullable": true
+     },
+     "b": {
+      "type": "number",
+      "nullable": true
+     },
+     "d": {
+      "type": "number",
+      "nullable": true
+     },
+     "sw": {
+      "type": "boolean"
+     },
+     "topLevel": {
+      "type": "string",
+      "nullable": true
+     },
+     "bottomLevel": {
+      "type": "string",
+      "nullable": true
+     },
+     "x": {
+      "type": "number",
+      "nullable": true
+     },
+     "y": {
+      "type": "number",
+      "nullable": true
+     },
+     "stages": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "fromLevel": {
+         "type": "string",
+         "nullable": true
+        },
+        "b": {
+         "type": "number",
+         "nullable": true
+        },
+        "d": {
+         "type": "number",
+         "nullable": true
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "loads": {
+   "type": "object",
+   "values": {
+    "type": "object",
+    "values": {
+     "type": "object",
+     "properties": {
+      "g": {
+       "type": "number",
+       "nullable": true
+      },
+      "q": {
+       "type": "number",
+       "nullable": true
+      }
+     }
+    }
+   }
+  },
+  "extras": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "memberId",
+     "levelId"
+    ],
+    "properties": {
+     "memberId": {
+      "type": "string"
+     },
+     "levelId": {
+      "type": "string"
+     },
+     "desc": {
+      "type": "string",
+      "nullable": true
+     },
+     "g": {
+      "type": "number",
+      "nullable": true
+     },
+     "q": {
+      "type": "number",
+      "nullable": true
+     }
+    }
+   }
+  },
+  "areaLoads": {
+   "type": "object",
+   "values": {
+    "type": "object",
+    "properties": {
+     "g": {
+      "type": "number",
+      "nullable": true
+     },
+     "q": {
+      "type": "number",
+      "nullable": true
+     }
+    }
+   }
+  },
+  "revisions": {
+   "type": "array"
+  }
+ }
+}

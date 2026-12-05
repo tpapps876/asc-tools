@@ -1,18 +1,23 @@
 /* ASC shared data loader. The ONLY way any tool reads data/.
  * Browser: build.py inlines every data/**.json as globalThis.ASC_DATA before this file.
- * Node: reads data/ from disk (cached per process; call ASC.data.reload() after editing data/).
+ * Node: reads data/ from disk and re-reads it when any file in data/ changes (rule 19: no stale data).
  * Override order (rule 2): codes < materials/products < house standards < defaults < project inputs.
  * Keys starting with "_" are notes/sources and are stripped before use.
  */
 (function (root) {
   'use strict';
   const ASC = root.ASC = root.ASC || {};
-  let DB = null;
+  let DB = null, STAMP = '', CHECKED = 0;
 
   function strip(o) {
     if (Array.isArray(o)) return o.map(strip);
     if (o === null || typeof o !== 'object') return o;
     const r = {}; Object.keys(o).forEach(k => { if (k[0] !== '_') r[k] = strip(o[k]); }); return r;
+  }
+  function diskStamp() { // names + modification times of every data file
+    const fs = require('fs'), path = require('path'), dir = path.join(__dirname, '..', 'data'), parts = [];
+    (function walk(d) { fs.readdirSync(d).sort().forEach(f => { const p = path.join(d, f), st = fs.statSync(p); if (st.isDirectory()) walk(p); else parts.push(f + ':' + st.mtimeMs + ':' + st.size); }); })(dir);
+    return parts.join('|');
   }
   function readDisk() {
     const fs = require('fs'), path = require('path');
@@ -26,9 +31,12 @@
     })(dir);
     return out;
   }
+  const onDisk = () => !root.ASC_DATA && typeof require === 'function' && typeof __dirname === 'string';
   function db() {
+    if (DB && onDisk() && Date.now() - CHECKED > 1000) { CHECKED = Date.now(); if (diskStamp() !== STAMP) DB = null; }
     if (DB) return DB;
-    const raw = root.ASC_DATA || (typeof require === 'function' && typeof __dirname === 'string' ? readDisk() : null);
+    if (onDisk()) { STAMP = diskStamp(); CHECKED = Date.now(); }
+    const raw = root.ASC_DATA || (onDisk() ? readDisk() : null);
     if (!raw) throw new Error('ASC data not loaded: build must inline data/ as ASC_DATA');
     DB = {}; Object.keys(raw).forEach(k => { DB[k] = strip(raw[k]); });
     return DB;

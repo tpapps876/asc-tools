@@ -1,0 +1,390 @@
+{
+ "_source": "ASC-TEDDS job file contract, version 1: written by ASC-TEDDS.html, read by runner/tedds_job.py. Change = new version file.",
+ "type": "object",
+ "required": [
+  "app",
+  "version",
+  "meta",
+  "templateDir",
+  "calcs"
+ ],
+ "properties": {
+  "app": {
+   "type": "string",
+   "enum": [
+    "asc-tedds-job"
+   ]
+  },
+  "version": {
+   "type": "integer"
+  },
+  "meta": {
+   "type": "object",
+   "required": [
+    "jobNo"
+   ],
+   "properties": {
+    "title": {
+     "type": "string"
+    },
+    "jobNo": {
+     "type": "string"
+    },
+    "calcBy": {
+     "type": "string"
+    },
+    "date": {
+     "type": "string"
+    },
+    "revision": {
+     "type": "string"
+    }
+   }
+  },
+  "templateDir": {
+   "type": "string"
+  },
+  "calcs": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "kind",
+     "template",
+     "inputs"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "beam",
+       "column",
+       "wall"
+      ]
+     },
+     "template": {
+      "type": "string"
+     },
+     "inputs": {
+      "type": "object"
+     },
+     "covers": {
+      "type": "array"
+     }
+    }
+   }
+  }
+ },
+ "kinds": {
+  "beam": {
+   "type": "object",
+   "required": [
+    "conc",
+    "fyk",
+    "cover",
+    "aggSize",
+    "fireMins",
+    "wk",
+    "b",
+    "h",
+    "top1",
+    "bot1",
+    "links",
+    "MEdPos",
+    "MEdNeg",
+    "VEd",
+    "MQPpos",
+    "MQPneg"
+   ],
+   "properties": {
+    "fyk": {
+     "type": "number"
+    },
+    "cover": {
+     "type": "number"
+    },
+    "aggSize": {
+     "type": "number"
+    },
+    "fireMins": {
+     "type": "number"
+    },
+    "wk": {
+     "type": "number"
+    },
+    "b": {
+     "type": "number"
+    },
+    "h": {
+     "type": "number"
+    },
+    "MEdPos": {
+     "type": "number"
+    },
+    "MEdNeg": {
+     "type": "number"
+    },
+    "VEd": {
+     "type": "number"
+    },
+    "MQPpos": {
+     "type": "number"
+    },
+    "MQPneg": {
+     "type": "number"
+    },
+    "conc": {
+     "type": "string"
+    },
+    "top1": {
+     "type": "object",
+     "required": [
+      "n",
+      "dia"
+     ],
+     "properties": {
+      "n": {
+       "type": "integer"
+      },
+      "dia": {
+       "type": "number"
+      }
+     }
+    },
+    "bot1": {
+     "type": "object",
+     "required": [
+      "n",
+      "dia"
+     ],
+     "properties": {
+      "n": {
+       "type": "integer"
+      },
+      "dia": {
+       "type": "number"
+      }
+     }
+    },
+    "top2": {
+     "type": "object",
+     "required": [
+      "n",
+      "dia"
+     ],
+     "properties": {
+      "n": {
+       "type": "integer"
+      },
+      "dia": {
+       "type": "number"
+      }
+     }
+    },
+    "bot2": {
+     "type": "object",
+     "required": [
+      "n",
+      "dia"
+     ],
+     "properties": {
+      "n": {
+       "type": "integer"
+      },
+      "dia": {
+       "type": "number"
+      }
+     }
+    },
+    "links": {
+     "type": "object",
+     "required": [
+      "legs",
+      "dia",
+      "s"
+     ],
+     "properties": {
+      "legs": {
+       "type": "integer"
+      },
+      "dia": {
+       "type": "number"
+      },
+      "s": {
+       "type": "number"
+      }
+     }
+    }
+   }
+  },
+  "column": {
+   "type": "object",
+   "required": [
+    "conc",
+    "fyk",
+    "cover",
+    "aggSize",
+    "fireMins",
+    "b",
+    "h",
+    "L",
+    "nb",
+    "nh",
+    "dia",
+    "linkDia",
+    "braced",
+    "betaY",
+    "betaZ",
+    "NEd",
+    "MyTop",
+    "MyBot",
+    "MzTop",
+    "MzBot"
+   ],
+   "properties": {
+    "fyk": {
+     "type": "number"
+    },
+    "cover": {
+     "type": "number"
+    },
+    "aggSize": {
+     "type": "number"
+    },
+    "fireMins": {
+     "type": "number"
+    },
+    "b": {
+     "type": "number"
+    },
+    "h": {
+     "type": "number"
+    },
+    "L": {
+     "type": "number"
+    },
+    "dia": {
+     "type": "number"
+    },
+    "linkDia": {
+     "type": "number"
+    },
+    "betaY": {
+     "type": "number"
+    },
+    "betaZ": {
+     "type": "number"
+    },
+    "NEd": {
+     "type": "number"
+    },
+    "MyTop": {
+     "type": "number"
+    },
+    "MyBot": {
+     "type": "number"
+    },
+    "MzTop": {
+     "type": "number"
+    },
+    "MzBot": {
+     "type": "number"
+    },
+    "nb": {
+     "type": "integer"
+    },
+    "nh": {
+     "type": "integer"
+    },
+    "conc": {
+     "type": "string"
+    },
+    "braced": {
+     "type": "boolean"
+    }
+   }
+  },
+  "wall": {
+   "type": "object",
+   "required": [
+    "conc",
+    "fyk",
+    "cover",
+    "aggSize",
+    "fireMins",
+    "wk",
+    "t",
+    "L",
+    "vDia",
+    "vS",
+    "hDia",
+    "hS",
+    "braced",
+    "beta",
+    "NEd",
+    "MTop",
+    "MBot"
+   ],
+   "properties": {
+    "fyk": {
+     "type": "number"
+    },
+    "cover": {
+     "type": "number"
+    },
+    "aggSize": {
+     "type": "number"
+    },
+    "fireMins": {
+     "type": "number"
+    },
+    "wk": {
+     "type": "number"
+    },
+    "t": {
+     "type": "number"
+    },
+    "L": {
+     "type": "number"
+    },
+    "vDia": {
+     "type": "number"
+    },
+    "vS": {
+     "type": "number"
+    },
+    "hDia": {
+     "type": "number"
+    },
+    "hS": {
+     "type": "number"
+    },
+    "beta": {
+     "type": "number"
+    },
+    "NEd": {
+     "type": "number"
+    },
+    "MTop": {
+     "type": "number"
+    },
+    "MBot": {
+     "type": "number"
+    },
+    "qpRatio": {
+     "type": "number"
+    },
+    "conc": {
+     "type": "string"
+    },
+    "braced": {
+     "type": "boolean"
+    }
+   }
+  }
+ }
+}

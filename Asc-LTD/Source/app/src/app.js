@@ -15,18 +15,11 @@
 
   // ---------------- state ----------------
   function load() {
-    try { const s = localStorage.getItem(KEY); if (s) { P = migrate(JSON.parse(s)); return; } } catch (e) { /* storage unavailable */ }
+    let s = null; try { s = localStorage.getItem(KEY); } catch (e) { /* storage unavailable */ }
+    if (s) { try { P = migrate(JSON.parse(s)); return; } catch (e) { setTimeout(() => toast('The autosaved project could not be loaded, so a new project was started. ' + esc(e.message), 12000), 500); } }
     P = LTD.newProject();
   }
-  function migrate(p) {
-    const d = LTD.newProject();
-    p.settings = Object.assign(LTD.defaultSettings(), p.settings || {});
-    p.meta = Object.assign(d.meta, p.meta || {});
-    p.loads = p.loads || {}; p.extras = p.extras || []; p.areaLoads = p.areaLoads || {};
-    p.members = p.members || []; p.levels = p.levels && p.levels.length ? p.levels : d.levels;
-    p.revisions = p.revisions || [];
-    return p;
-  }
+  function migrate(p) { return LTD.loadProject(p); } // typed model, schema-checked (rule 13)
   let saveTimer = null;
   function commit(opts) {
     opts = opts || {};
@@ -1215,7 +1208,7 @@
     const t = ev.target;
     if (t.id === 'fileOpen' || t.id === 'fileLegacy' || t.id === 'fileDxf' || t.id === 'fileImg' || t.id === 'fileCsv') {
       const f = t.files[0]; t.value = ''; if (!f) return;
-      if (t.id === 'fileOpen') f.text().then(s => { try { const p = JSON.parse(s); snap(); P = migrate(p); ui.kpView = null; ui.trib = null; changed(true); render(); toast('Opened ' + esc(f.name)); } catch (e) { toast('Not a valid project file'); } });
+      if (t.id === 'fileOpen') f.text().then(s => { try { const p = JSON.parse(s); snap(); P = migrate(p); ui.kpView = null; ui.trib = null; changed(true); render(); toast('Opened ' + esc(f.name)); } catch (e) { toast('Could not open: ' + esc(e.message), 12000); } });
       if (t.id === 'fileLegacy') importLegacyFile(f);
       if (t.id === 'fileDxf') importDxfFile(f);
       if (t.id === 'fileImg') importImageFile(f);
