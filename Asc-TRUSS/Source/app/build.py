@@ -8,7 +8,7 @@ def r(p): return open(p, encoding='utf-8').read()
 def safe(js): return js.replace('</script', '<\\/script')
 html = r(f'{S}/index.html')
 libs = [r('node_modules/exceljs/dist/exceljs.min.js')]
-app = [asc_data_js()] + [r(f'{S}/{f}') for f in ['sections.js', 'engine.js', 'io.js', 'checks.js', 'oldcodes.js', 'sample.js', 'xlsx.js', 'app.js']]
+app = [asc_data_js()] + [r(f'{S}/{f}') for f in ['sections.js', 'engine.js', 'members.js', 'io.js', 'checks.js', 'oldcodes.js', 'sample.js', 'xlsx.js', 'app.js']]
 html = html.replace('/*CSS*/', r(f'{S}/style.css'))
 html = html.replace('<script>/*LIBS*/</script>', '\n'.join('<script>' + safe(x) + '\n</script>' for x in libs))
 html = html.replace('<script>/*APP*/</script>', '<script>' + safe('\n'.join(app)) + '</script>')

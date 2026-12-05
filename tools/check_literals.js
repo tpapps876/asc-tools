@@ -7,11 +7,11 @@ const ROOT = path.join(__dirname, '..');
 const BUDGET = path.join(__dirname, 'literal_budget.json');
 const FILES = [
   ...['engine', 'legacy', 'dxf', 'xlsx', 'reactions', 'rev', 'app'].map(f => `Asc-LTD/Source/app/src/${f}.js`),
-  ...['sections', 'engine', 'io', 'checks', 'oldcodes', 'xlsx', 'app'].map(f => `Asc-TRUSS/Source/app/src/${f}.js`),
-  'Asc-TEDDS/runner/tedds_runner.py', 'shared/data.js',
+  ...['sections', 'engine', 'members', 'io', 'checks', 'oldcodes', 'xlsx', 'app'].map(f => `Asc-TRUSS/Source/app/src/${f}.js`),
+  'Asc-TEDDS/runner/tedds_runner.py', 'Asc-TEDDS/runner/tedds_job.py', 'shared/data.js', 'shared/model.js',
 ];
 // values with one home in data/ (rule 3) and job values that must not be defaults (rule 4)
-const BANNED = ['1.35', '0.925', '210000', '81000', '78.5', '1675', '1125', '1600', '19.3'];
+const BANNED = ['1.35', '0.925', '210000', '81000', '78.5', '1675', '1125', '1600', '19.3', '0.65'];
 const TRIVIAL = new Set(['0', '1', '2', '0.5', '10', '100', '1000', '1e3', '1e6', '1e-6', '1e-9', '1e9']);
 const strip = (src, py) => src
   .replace(py ? /#[^\n]*/g : /\/\*[\s\S]*?\*\/|\/\/[^\n]*/g, '')           // comments

@@ -19,6 +19,9 @@ Ascenditur engineering tools. Freelance work, kept separate from TPS code.
 - `shared/build_data.py`: inlines `data/` into each built page, so the apps and the engines read the same data.
 - `tools/baseline.js` + `tools/compare.js`: results snapshot and before/after compare (rule 9).
 - `tools/check_literals.js`: CI guard. Fails on a banned value in code or on any new numeric literal (rule 10).
+- `shared/model.js` + `data/schemas/`: the typed project model. Every project enters a tool through `LTD.loadProject` / `TR.loadProject`; files that do not fit are refused with reasons (rules 12, 13).
+- `data/contracts/tedds-job.v1.json`: the versioned contract between ASC-TEDDS.html and the runner, checked by `runner/tedds_job.py` before anything runs (rule 18).
+- `tools/check_layers.js`: CI guard for data > model > analysis > checks > outputs > apps with no loops (rule 15).
 
 ## Test and build
 ```
@@ -27,6 +30,8 @@ cd Asc-TRUSS/Source/app && npm install --no-save ../libs/exceljs-4.4.0.tgz
 node tests/test_data.js
 node Asc-TRUSS/Source/app/tests/test_all.js
 node tools/check_literals.js
+node tools/check_layers.js
+node tests/test_data.js && node tests/test_engines.js && python tests/test_tedds_job.py
 python Asc-LTD/Source/app/build.py      # writes Asc-LTD/LoadTakedown.html
 python Asc-TRUSS/Source/app/build.py    # writes Asc-TRUSS/ASC-Truss.html
 ```

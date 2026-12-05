@@ -7,6 +7,7 @@
   // all numbers come from data/ through the shared loader (rules 1-4)
   const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
   const D = ASC.data;
+  const M = (ASC.model || require('../../../../shared/model.js').model);
   const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> CHECK (rule 5)
   TR.version = '1.0';
   const CASES = ['G1', 'G2', 'Gt', 'Qa', 'Qr', 'S', 'W'];
@@ -36,6 +37,8 @@
       loads: { top: [], bot: [], points: [], nodal: [] }, combos: { custom: [] },
     };
   };
+  /** The one way a project enters the tool (rule 13): checked against data/schemas/truss.project.json. */
+  TR.loadProject = function (raw) { return M.load('truss', raw, TR.newProject); };
   TR.role = function (m) {
     const g = String(m.grp || '').toLowerCase();
     if (/col/.test(g)) return 'col';
@@ -471,6 +474,51 @@
     let u = 0, sl = 0; out.forEach(c => { c.id = c.type === 'ULS' ? 'U' + (++u) : 'S' + (++sl); });
     return out;
   };
+
+  // load combinations belong to analysis (rule 15); member checks for these codes stay in oldcodes.js
+  // ---------- combinations ----------
+  /** BS 5950-1 Table 2 and BS 449 working-load combinations */
+  TR.combinationsOld = function (P, scenario, present, code) {
+    const has = (c) => present[c], state1 = scenario === 'state1';
+    const imp = ['Qa', 'Qr', 'S'].filter(c => has(c) && !(state1 && c === 'Qa'));
+    const wind = has('W');
+    const isets = [[]];
+    for (let mask = 1; mask < (1 << imp.length); mask++) { const set = imp.filter((v, i) => mask & (1 << i)); if (set.includes('Qr') && set.includes('S')) continue; isets.push(set); }
+    const out = [], seen = new Set();
+    const G = (f) => state1 ? { G1: f, G2: 0 } : { G1: f, G2: f };
+    const add = (type, eq, f, allow) => {
+      const full = Object.assign({ G1: 0, G2: 0, Gt: 0, Qa: 0, Qr: 0, S: 0, W: 0 }, f);
+      const variants = state1 && has('Gt') ? [Object.assign({}, full, { Gt: full.G1 }), full] : [full];
+      for (const v of variants) {
+        const key = type + TR.CASES.map(c => (+v[c]).toFixed(4)).join(',');
+        if (seen.has(key)) continue; seen.add(key);
+        out.push({ type, eq, f: v, allow: allow || 1, name: TR.comboName(v, state1) + (allow > 1 ? ' (stresses +25%)' : '') });
+      }
+    };
+    if (code === 'BS5950') {
+      const F = D.get('codes/bs5950-1');
+      isets.forEach(set => { const f = G(F.dead); set.forEach(c => { f[c] = F.imposed; }); add('ULS', 'D + I', f); });
+      if (wind) {
+        add('ULS', 'D + W', Object.assign(G(F.dead), { W: F.wind }));
+        add('ULS', 'D + W (uplift)', Object.assign(G(F.dead_restoring), { W: F.wind }));
+        isets.forEach(set => { if (!set.length || set.includes('Qr')) return; const f = G(F.combined); set.forEach(c => { f[c] = F.combined; }); f.W = F.combined; add('ULS', 'D + I + W', f); });
+      }
+    } else {
+      isets.forEach(set => { const f = G(1); set.forEach(c => { f[c] = 1; }); add('ULS', 'D + I', f, 1); });
+      if (wind) isets.forEach(set => { if (set.includes('Qr')) return; const f = G(1); set.forEach(c => { f[c] = 1; }); f.W = 1; add('ULS', set.length ? 'D + I + W' : 'D + W', f, D.get('codes/bs449-2.wind_overstress')); });
+    }
+    // serviceability: unfactored
+    isets.forEach(set => { const f = G(1); set.forEach(c => { f[c] = 1; }); add('SLS', 'service', f); });
+    if (wind) isets.forEach(set => { if (set.includes('Qr')) return; const f = G(1); set.forEach(c => { f[c] = 1; }); f.W = 1; add('SLS', 'service', f); });
+    (P.combos && P.combos.custom || []).forEach(cu => {
+      if (cu.code !== code) return; if (cu.scenario && cu.scenario !== 'all' && cu.scenario !== scenario) return; // custom combinations apply to the code they name
+      const f = {}; TR.CASES.forEach(c => { f[c] = +((cu.f || {})[c] ?? ((c === 'G1' || c === 'G2') ? (cu.f || {}).G : 0)) || 0; });
+      const al = code === 'BS449' && f.W ? D.get('codes/bs449-2.wind_overstress') : 1; out.push({ type: cu.type || 'ULS', eq: 'custom', f, allow: al, name: (cu.name || TR.comboName(f, state1)) + (al > 1 ? ' (stresses +25%)' : ''), custom: true });
+    });
+    let u = 0, sl = 0; out.forEach(c => { c.id = c.type === 'ULS' ? (code === 'BS449' ? 'W' : 'F') + (++u) : 'S' + (++sl); });
+    return out;
+  };
+
   function comboName(f, state1) {
     const parts = [];
     const fmtf = (v) => { const t = (Math.round(v * 100) / 100).toString(); return t === '1' ? '' : t; };

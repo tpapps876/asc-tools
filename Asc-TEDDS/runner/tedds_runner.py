@@ -39,6 +39,10 @@ import pywintypes
 import win32api
 import win32com.client
 
+# the pure, testable part (job contract, mappings, template XML) lives in tedds_job.py
+from tedds_job import (KIND_MAPS, RESULT_VARS, STALE_RESULT_VARS, build_overrides,  # noqa: F401
+                       read_template, validate_job, wrap)
+
 TEDDS_VERSION = "27.0.1.19"
 SHORT_CREDIT = "© 2026 TPS Structures Ltd"
 CREDIT = "© 2026 TPS Structures Ltd (Software tools division). All rights reserved. Licensed for use by Ascenditur Ltd; ownership remains with TPS Structures Ltd."
@@ -60,167 +64,6 @@ CALC_UI_HIDDEN = int(os.environ.get("ASC_TEDDS_CALCUI", "0"))
 
 # Result/summary variables are removed from the template before a run, so a value that Tedds
 # did not recalculate can never be reported (no PASS from the template's stored results).
-STALE_RESULT_VARS = re.compile(r"^(_CalcResult.*|_Result.*|_Utilisation|_Preview\d+.*|_TableSubs\d+.*|"
-                               r"_TabOutput\d+|_TabShearOutput\d+|UF|UF_\{.*|_URAxialLoad.*|_SectionStatus.*|"
-                               r"_SectionU_.*|_Zone\d+.*(Chk|U)_.*|_ZUSpanMax|_SpanCheckOA)$")
-
-
-# ═════════════════════════════════════════════════════════════════════════════════════════════
-#  INPUT MAPPINGS  (app units -> Tedds variable, SI base units)
-#  Each entry: Tedds variable name -> function(inputs) returning the SI value.
-#  Strings are written with quotes, exactly as Tedds stores them ("C32/40").
-#  Every mapped variable is read back after the calc and compared (see verify_inputs).
-#  Edit here if a template changes.
-# ═════════════════════════════════════════════════════════════════════════════════════════════
-def mm(v):            # mm -> m
-    return float(v) / 1000.0
-
-
-def kn(v):            # kN (or kN/m) -> N (or N/m)
-    return float(v) * 1000.0
-
-
-def knm(v):           # kNm (or kNm/m) -> N.m (or N.m/m)
-    return float(v) * 1000.0
-
-
-def mpa(v):           # N/mm2 -> Pa
-    return float(v) * 1e6
-
-
-def qstr(v):          # Tedds string literal
-    return '"' + str(v) + '"'
-
-
-def fire_s(i):        # fire period, minutes -> seconds
-    return float(i.get("fireMins", 60)) * 60.0
-
-
-COMMON = {
-    "f_{yk}": lambda i: mpa(i["fyk"]),
-}
-
-BEAM_MAP = {
-    **COMMON,
-    "b_{s1}": lambda i: mm(i["b"]),
-    "h_{s1}": lambda i: mm(i["h"]),
-    "c_{nom_t}": lambda i: mm(i["cover"]),
-    "c_{nom_b}": lambda i: mm(i["cover"]),
-    "c_{nom_s}": lambda i: mm(i["cover"]),
-    "_ConcreteClass": lambda i: qstr(i["conc"]),
-    "_ConcreteClassMain": lambda i: qstr(i["conc"]),
-    "h_{agg}": lambda i: mm(i["aggSize"]),
-    "w_{k}": lambda i: mm(i["wk"]),                       # crack width limit
-    "R": fire_s,
-    "M_{pos_s1}": lambda i: knm(i["MEdPos"]),
-    "M_{neg_s1}": lambda i: knm(i["MEdNeg"]),
-    "V_{s1}": lambda i: kn(i["VEd"]),
-    "V_{Ed,max_s1}": lambda i: kn(i["VEd"]),               # max shear at support (strut check)
-    "M_{pos_QP_s1}": lambda i: knm(i["MQPpos"]),
-    "M_{neg_QP_s1}": lambda i: knm(i["MQPneg"]),
-    # top / bottom main bars (layer 1)
-    "N_{s1_t_L1}": lambda i: i["top1"]["n"],
-    "\\66_{s1_t_L1}": lambda i: mm(i["top1"]["dia"]),
-    "N_{s1_b_L1}": lambda i: i["bot1"]["n"],
-    "\\66_{s1_b_L1}": lambda i: mm(i["bot1"]["dia"]),
-    # links
-    "N_{s1_v}": lambda i: i["links"]["legs"],
-    "\\66_{s1_v}": lambda i: mm(i["links"]["dia"]),
-    "s_{s1_v}": lambda i: mm(i["links"]["s"]),
-}
-# 2nd layers: only applied when the template has them (2T / 2B templates).
-BEAM_MAP_L2_TOP = {
-    "N_{s1_tL}": lambda i: 2 if i.get("top2", {}).get("n", 0) > 0 else 1,
-    "N_{s1_t_L2}": lambda i: i["top2"]["n"] if i["top2"]["n"] > 0 else 2,
-    "\\66_{s1_t_L2}": lambda i: mm(i["top2"]["dia"]) if i["top2"]["n"] > 0 else mm(i["top1"]["dia"]),
-}
-BEAM_MAP_L2_BOT = {
-    "N_{s1_bL}": lambda i: 2 if i.get("bot2", {}).get("n", 0) > 0 else 1,
-    "N_{s1_b_L2}": lambda i: i["bot2"]["n"] if i["bot2"]["n"] > 0 else 2,
-    "\\66_{s1_b_L2}": lambda i: mm(i["bot2"]["dia"]) if i["bot2"]["n"] > 0 else mm(i["bot1"]["dia"]),
-}
-# The library templates carry "additional bars" (2H16 top and bottom) that Tedds adds to the
-# provided area. The app has no such input, so they are switched off.
-# (Setting the add-layer count N_{s1_add_tL} to 0 breaks the calc, so the bar counts are zeroed.)
-BEAM_ADDITIONAL_BARS_OFF = {
-    "N_{s1_add_t_L1}": 0, "N_{s1_add_t_L2}": 0,
-    "N_{s1_add_b_L1}": 0, "N_{s1_add_b_L2}": 0,
-}
-
-COLUMN_MAP = {
-    **COMMON,
-    # h = overall depth perpendicular to the y axis (My uses h); b = breadth perpendicular to z.
-    "b": lambda i: mm(i["b"]),
-    "h": lambda i: mm(i["h"]),
-    "c_{nom}": lambda i: mm(i["cover"]),
-    "_rcc.ColumnGrade": lambda i: qstr(i["conc"]),
-    "_ConcreteClassMain": lambda i: qstr(i["conc"]),
-    "d_{g}": lambda i: mm(i["aggSize"]),
-    "R": fire_s,
-    # N_y = bars per face parallel to the y axis = along b; N_z = along h (both incl. corners)
-    "N_{y}": lambda i: i["nb"],
-    "N_{z}": lambda i: i["nh"],
-    "\\66": lambda i: mm(i["dia"]),
-    "\\66_{v}": lambda i: mm(i["linkDia"]),
-    # the template enters effective lengths directly ("Eff length direct")
-    "l_{y}": lambda i: float(i["L"]),
-    "l_{z}": lambda i: float(i["L"]),
-    "l_{0y}": lambda i: float(i["L"]) * float(i.get("betaY", 1)),
-    "l_{0z}": lambda i: float(i["L"]) * float(i.get("betaZ", 1)),
-    "_rcc.BracedY": lambda i: 1 if i.get("braced", True) else 0,
-    "_rcc.BracedZ": lambda i: 1 if i.get("braced", True) else 0,
-    # The column item reads its axial load from N_{Ed1} (and N_{Ed2} for a 2nd load case) and
-    # rebuilds N_{Ed} from them; setting N_{Ed} alone is silently ignored. All five are set.
-    "N_{Ed1}": lambda i: kn(i["NEd"]),
-    "N_{Ed2}": lambda i: kn(i["NEd"]),
-    "N_{Ed.max}": lambda i: kn(i["NEd"]),
-    "N_{Ed.min}": lambda i: kn(i["NEd"]),
-    "N_{Ed}": lambda i: kn(i["NEd"]),
-    "M_{topy}": lambda i: knm(i["MyTop"]),
-    "M_{btmy}": lambda i: knm(i["MyBot"]),
-    "M_{topz}": lambda i: knm(i["MzTop"]),
-    "M_{btmz}": lambda i: knm(i["MzBot"]),
-}
-COLUMN_UNMAPPED = {"linkS": "the RC column design item has no link-spacing input (no shear check in this template)",
-                   "wk": "no crack-width check in the RC column design item"}
-
-# Quasi-permanent / ULS ratio used for the wall crack-width actions (the app sends ULS only).
-# Override per calc with inputs.qpRatio. The supplied template used 0.65.
-WALL_QP_RATIO = 0.65
-WALL_MAP = {
-    **COMMON,
-    "h": lambda i: mm(i["t"]),                             # wall thickness
-    "l": lambda i: float(i["L"]),                          # clear height between restraints
-    "c_{nom}": lambda i: mm(i["cover"]),
-    "_rcc.WallGrade": lambda i: qstr(i["conc"]),
-    "d_{g}": lambda i: mm(i["aggSize"]),
-    "w_{k_max}": lambda i: mm(i["wk"]),
-    "R": fire_s,
-    "\\66_{v}": lambda i: mm(i["vDia"]),
-    "s_{v}": lambda i: mm(i["vS"]),
-    "\\66_{h}": lambda i: mm(i["hDia"]),
-    "s_{h}": lambda i: mm(i["hS"]),
-    "_rcc.Braced": lambda i: 1 if i.get("braced", True) else 0,
-    "f": lambda i: float(i.get("beta", 1)),                # effective length factor
-    "N_{Ed}": lambda i: kn(i["NEd"]),                      # per metre run
-    "M_{top}": lambda i: knm(i["MTop"]),
-    "M_{btm}": lambda i: knm(i["MBot"]),
-    "N_{Ed_SLS}": lambda i: kn(i["NEd"]) * float(i.get("qpRatio", WALL_QP_RATIO)),
-    "M_{top_SLS}": lambda i: knm(i["MTop"]) * float(i.get("qpRatio", WALL_QP_RATIO)),
-    "M_{btm_SLS}": lambda i: knm(i["MBot"]) * float(i.get("qpRatio", WALL_QP_RATIO)),
-}
-
-KIND_MAPS = {"beam": BEAM_MAP, "column": COLUMN_MAP, "wall": WALL_MAP}
-
-# Result variables per kind, first one found wins.
-RESULT_VARS = {
-    "beam":   {"result": ["_CalcResult"], "util": ["_CalcResultUtil"], "msg": ["_CalcResultMsg"]},
-    "column": {"result": ["_CalcResult", "_ResultColumn"], "util": ["_CalcResultUtil", "_ResultUtilColumn"],
-               "msg": ["_CalcResultMsg", "_ResultMsgColumn"]},
-    "wall":   {"result": ["_CalcResult", "_Result"], "util": ["_CalcResultUtil", "_Utilisation"],
-               "msg": ["_CalcResultMsg"]},
-}
-
 
 # ═════════════════════════════════════════════════════════════════════════════════════════════
 #  Process tracking and clean-up
@@ -435,89 +278,6 @@ class Tedds:
 # ═════════════════════════════════════════════════════════════════════════════════════════════
 #  Template / XML helpers
 # ═════════════════════════════════════════════════════════════════════════════════════════════
-def read_template(path):
-    txt = open(path, encoding="utf-8-sig").read()
-    lib = re.search(r"<CalcItem[^>]*>\s*<FileName>(.*?)</FileName>", txt, re.S)
-    item = re.search(r"<DataItem>\s*<Name>(.*?)</Name>", txt, re.S)
-    vars_block = re.search(r"<VariableSections>\s*<VariableSection[^>]*>\s*(<Variables>.*?</Variables>)", txt, re.S)
-    if not (lib and item and vars_block):
-        raise ValueError("template has no CalcItem FileName / DataItem Name / VariableSections")
-    unesc = lambda s: s.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">").strip()
-    return txt, unesc(lib.group(1)), unesc(item.group(1)), vars_block.group(1)
-
-
-def has_var(block, name):
-    return f"<Name>{xml_escape(name)}</Name>" in block
-
-
-def fmt_value(v):
-    if isinstance(v, str):
-        return xml_escape(v)
-    if isinstance(v, bool):
-        return "1" if v else "0"
-    v = float(v)
-    return str(int(v)) if v.is_integer() and abs(v) < 1e15 else repr(v)
-
-
-def set_var(block, name, value):
-    pat = re.compile(r"(<Name>" + re.escape(xml_escape(name)) + r"</Name>\s*<Value[^>]*>)(.*?)(</Value>)", re.S)
-    new, n = pat.subn(lambda m: m.group(1) + fmt_value(value) + m.group(3), block, count=1)
-    if n != 1:
-        raise KeyError(name)
-    return new
-
-
-def add_var(block, name, value, vtype="Dim"):
-    var = f"<Variable>\n<Name>{xml_escape(name)}</Name>\n<Value Type=\"{vtype}\">{fmt_value(value)}</Value>\n</Variable>\n"
-    return block.replace("</Variables>", var + "</Variables>", 1)
-
-
-def strip_results(block):
-    def keep(m):
-        name = re.search(r"<Name>(.*?)</Name>", m.group(0), re.S).group(1)
-        return "" if STALE_RESULT_VARS.match(name) else m.group(0)
-    return re.sub(r"<Variable(?: [^>]*)?>.*?</Variable>\s*", keep, block, flags=re.S)
-
-
-def wrap(block):
-    return (f'<VariableSections xmlns="{VARS_NS}"><VariableSection Id="0">'
-            + block + "</VariableSection></VariableSections>")
-
-
-def build_overrides(calc_def, block):
-    """Return ({var: SI value}, [notes]) for one job calc, or raise ValueError."""
-    kind = calc_def["kind"]
-    inp = calc_def["inputs"]
-    if kind not in KIND_MAPS:
-        raise ValueError(f"unknown kind '{kind}'")
-    mapping = dict(KIND_MAPS[kind])
-    notes = []
-    fixed = {}
-    if kind == "beam":
-        for side, l2map, key in (("top", BEAM_MAP_L2_TOP, "top2"), ("bottom", BEAM_MAP_L2_BOT, "bot2")):
-            want2 = inp.get(key, {}).get("n", 0) > 0
-            tvar = "N_{s1_t_L2}" if side == "top" else "N_{s1_b_L2}"
-            if has_var(block, tvar):
-                mapping.update(l2map)
-            elif want2:
-                raise ValueError(f"{side} layer 2 given but template '{calc_def['template']}' has no 2nd {side} layer")
-        fixed.update({k: v for k, v in BEAM_ADDITIONAL_BARS_OFF.items() if has_var(block, k)})
-        if inp.get("span") is not None:
-            notes.append("span not used by the 'RC beam design' item")
-    if kind == "column":
-        notes += [f"{k} not mapped ({why})" for k, why in COLUMN_UNMAPPED.items() if k in inp]
-    if kind == "wall":
-        r = float(inp.get("qpRatio", WALL_QP_RATIO))
-        notes.append(f"crack-width (quasi-permanent) actions taken as {r:g} x ULS")
-    values = {}
-    for var, fn in mapping.items():
-        try:
-            values[var] = fn(inp)
-        except (KeyError, TypeError, ValueError) as e:
-            raise ValueError(f"input for {var} missing or invalid ({e})")
-    values.update(fixed)
-    return values, notes
-
 
 def as_float(cv):
     try:
@@ -936,18 +696,20 @@ def run_one(tedds: Tedds, watcher: Watcher, c, tdir, outdir, meta, timeout, keep
         ttxt, lib, item, block = read_template(tpath)
         values, notes = build_overrides(c, block)
         for var, v in values.items():
-            if not has_var(block, var):
+            if not block.has(var):
                 raise ValueError(f"template '{c['template']}' has no variable {var} (mapping needs fixing)")
-            block = set_var(block, var, v)
-        block = strip_results(block)
-        block = add_var(block, "_CalcUI", CALC_UI_HIDDEN) if not has_var(block, "_CalcUI") \
-            else set_var(block, "_CalcUI", CALC_UI_HIDDEN)
+            block.set(var, v)
+        block.strip_results()
+        if block.has("_CalcUI"):
+            block.set("_CalcUI", CALC_UI_HIDDEN)
+        else:
+            block.add("_CalcUI", CALC_UI_HIDDEN)
 
         calc = tedds.calc
         calc.errors = []
         watcher.arm(timeout)
         try:
-            calc.InitializeCalc(lib, item, wrap(block))
+            calc.InitializeCalc(lib, item, wrap(block, VARS_NS))
         except pywintypes.com_error as e:
             watcher.disarm()
             if ABORT.is_set():
@@ -1041,12 +803,18 @@ def main(argv=None):
     job_path = os.path.abspath(job_path)
     try:
         job = json.load(open(job_path, encoding="utf-8-sig"))
-        if not isinstance(job, dict) or job.get("app") != "asc-tedds-job":
-            raise ValueError("not an ASC-TEDDS job")
     except (OSError, ValueError) as e:
         log(f"This isn't an ASC-TEDDS job file: {job_path}")
         log("Export the job from ASC-TEDDS.html (Export job) and run that file.")
         log_detail(f"job file rejected: {e!r}")
+        return 2
+    problems = validate_job(job)                # rule 18: versioned contract, checked before any run
+    if problems:
+        log(f"The job file does not meet the ASC-TEDDS job contract: {job_path}")
+        for p in problems[:20]:
+            log("  - " + p)
+        log("Nothing was run. Fix the inputs in ASC-TEDDS.html and export the job again.")
+        log_detail("job contract problems: " + "; ".join(problems))
         return 2
     meta = job.get("meta", {}) or {}
     calcs = job.get("calcs", []) or []

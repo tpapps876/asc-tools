@@ -1,0 +1,191 @@
+{
+ "_source": "ASC-Truss project file (.truss.json), version 1. Settings types come from data/defaults/truss.json.",
+ "type": "object",
+ "required": [
+  "v",
+  "meta",
+  "settings",
+  "nodes",
+  "members",
+  "sections",
+  "loads"
+ ],
+ "properties": {
+  "v": {
+   "type": "integer",
+   "enum": [
+    1
+   ]
+  },
+  "meta": {
+   "type": "object",
+   "properties": {
+    "job": {
+     "type": "string",
+     "nullable": true
+    },
+    "title": {
+     "type": "string",
+     "nullable": true
+    },
+    "client": {
+     "type": "string",
+     "nullable": true
+    },
+    "truss": {
+     "type": "string",
+     "nullable": true
+    },
+    "by": {
+     "type": "string",
+     "nullable": true
+    },
+    "checked": {
+     "type": "string",
+     "nullable": true
+    },
+    "date": {
+     "type": "string",
+     "nullable": true
+    },
+    "rev": {
+     "type": "string",
+     "nullable": true
+    },
+    "notes": {
+     "type": "string",
+     "nullable": true
+    }
+   }
+  },
+  "settings": {
+   "type": "object",
+   "settingsOf": "truss",
+   "properties": {
+    "combo": {
+     "type": "string",
+     "enum": [
+      "6.10",
+      "6.10ab"
+     ]
+    },
+    "scenario": {
+     "type": "string",
+     "enum": [
+      "existing",
+      "state1",
+      "staged",
+      "strengthened"
+     ]
+    },
+    "code": {
+     "type": "string",
+     "enum": [
+      "EC3",
+      "BS5950",
+      "BS449"
+     ]
+    }
+   }
+  },
+  "nodes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "x",
+     "y"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "x": {
+      "type": "number"
+     },
+     "y": {
+      "type": "number"
+     }
+    }
+   }
+  },
+  "members": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "i",
+     "j"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "i": {
+      "type": "string"
+     },
+     "j": {
+      "type": "string"
+     },
+     "sec": {
+      "type": "string",
+      "nullable": true
+     },
+     "Lin": {
+      "type": "number",
+      "nullable": true
+     },
+     "Lout": {
+      "type": "number",
+      "nullable": true
+     }
+    }
+   }
+  },
+  "sections": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "ref",
+     "des"
+    ],
+    "properties": {
+     "ref": {
+      "type": "string"
+     },
+     "des": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "loads": {
+   "type": "object",
+   "properties": {
+    "top": {
+     "type": "array"
+    },
+    "bot": {
+     "type": "array"
+    },
+    "points": {
+     "type": "array"
+    },
+    "nodal": {
+     "type": "array"
+    }
+   }
+  },
+  "combos": {
+   "type": "object",
+   "properties": {
+    "custom": {
+     "type": "array"
+    }
+   }
+  }
+ }
+}

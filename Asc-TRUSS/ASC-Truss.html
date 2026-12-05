@@ -326,22 +326,27 @@ https://github.com/nodeca/pako/blob/main/LICENSE
  */function n(e){return e>=65&&e<=90||95===e||e>=97&&e<=122||e>=192&&e<=214||e>=216&&e<=246||e>=248&&e<=767||e>=880&&e<=893||e>=895&&e<=8191||e>=8204&&e<=8205||e>=8304&&e<=8591||e>=11264&&e<=12271||e>=12289&&e<=55295||e>=63744&&e<=64975||e>=65008&&e<=65533||e>=65536&&e<=983039}Object.defineProperty(r,"__esModule",{value:!0}),r.NC_NAME_START_CHAR="A-Z_a-z\xc0-\xd6\xd8-\xf6\xf8-\u02ff\u0370-\u037d\u037f-\u1fff\u200c-\u200d\u2070-\u218f\u2c00-\u2fef\u3001-\ud7ff\uf900-\ufdcf\ufdf0-\ufffd\ud800\udc00-\udb7f\udfff",r.NC_NAME_CHAR="-"+r.NC_NAME_START_CHAR+".0-9\xb7\u0300-\u036f\u203f-\u2040",r.NC_NAME_START_CHAR_RE=new RegExp("^["+r.NC_NAME_START_CHAR+"]$","u"),r.NC_NAME_CHAR_RE=new RegExp("^["+r.NC_NAME_CHAR+"]$","u"),r.NC_NAME_RE=new RegExp("^["+r.NC_NAME_START_CHAR+"]["+r.NC_NAME_CHAR+"]*$","u"),r.isNCNameStartChar=n,r.isNCNameChar=function(e){return n(e)||45===e||46===e||e>=48&&e<=57||183===e||e>=768&&e<=879||e>=8255&&e<=8256}},{}]},{},[15])(15)}));
 //# sourceMappingURL=exceljs.min.js.map
 </script>
-<script>globalThis.ASC_DATA={"codes/bs449-2":{"_source":"BS 449-2:1969 cl 13: permissible stresses may be increased by 25% for wind","wind_overstress":1.25},"codes/bs5950-1":{"_source":"BS 5950-1:2000 Table 2, load factors","combined":1.2,"dead":1.4,"dead_restoring":1.0,"imposed":1.6,"wind":1.4},"codes/en1090-2":{"_source":"BS EN 1090-2 Table 11: nominal clearance for normal round holes (mm), by bolt diameter","hole_clearance":[{"c":1,"max_d":14},{"c":2,"max_d":24},{"c":3,"max_d":999}]},"codes/en1990_uk":{"_source":"BS EN 1990:2002+A1:2005 and UK National Annex, Tables NA.A1.1 and NA.A1.2(B)","gamma_G_inf":1.0,"gamma_G_sup":1.35,"gamma_Q":1.5,"psi0":{"imposed_A_to_D":0.7,"roof_H":0.7,"snow_below_1000m":0.5,"wind":0.5},"xi":0.925},"codes/en1992-1-1":{"_source":"BS EN 1992-1-1:2004 cl 5.2(5): basic imperfection inclination theta0 = 1/200","theta0":0.005},"codes/en1993-1-1_uk":{"_source":"BS EN 1993-1-1:2005 and UK National Annex, NA.2.15","gamma_M0":1.0,"gamma_M1":1.0,"gamma_M2":1.1},"codes/en1993-1-8_uk":{"_bolt_As_source":"Tensile stress area As (mm2), ISO 898-1","_source":"BS EN 1993-1-8:2005 Tables 3.1 and 3.4, UK National Annex (gamma_M2 for bolts)","bolt_As":{"12":84.3,"16":157,"20":245,"22":303,"24":353,"27":459,"30":561},"bolt_grades":{"10.9":{"alpha_v":0.5,"fub":1000},"4.6":{"alpha_v":0.6,"fub":400},"8.8":{"alpha_v":0.6,"fub":800}},"gamma_Mb":1.25},"defaults/ltd":{"_note":"Generic starting values for a new Load Takedown project. No values from any job. null = project input, shown as CHECK until entered.","from":{"colStress":"standards/asc.ltd.col_stress_min_size","contG":"standards/asc.ltd.contingency_G_pct","contQ":"standards/asc.ltd.contingency_Q_pct","density":"materials/concrete.density_reinforced","gG":"codes/en1990_uk.gamma_G_sup","gQ":"codes/en1990_uk.gamma_Q","llrPsi0":"codes/en1990_uk.psi0.imposed_A_to_D","psi0":"codes/en1990_uk.psi0.imposed_A_to_D","theta0":"codes/en1992-1-1.theta0","xi":"codes/en1990_uk.xi"},"levels":[{"datum":null,"name":"Roof"},{"datum":null,"name":"L1"},{"datum":null,"name":"L0"}],"required":{"baseLift":"Lift below the lowest level (m)","bearing":"Allowable bearing pressure (kPa)","piles":"Pile capacities (kN)"},"values":{"alphaH":1,"alphaM":1,"baseLift":null,"bearing":null,"combo":"6.10","llrMode":"none","llrPercent":0,"piles":[],"units":"mm"}},"defaults/truss":{"_note":"Generic starting values for a new ASC-Truss project. No values from any job. null = project input, shown as CHECK until entered.","from":{"E":"materials/steel.E","G":"materials/steel.G","deflTot":"standards/asc.truss.deflection_total_span_over","deflVar":"standards/asc.truss.deflection_variable_span_over","fuE":"materials/steel.grades.S275.fu","fuN":"materials/steel.grades.S355.fu","fyE":"materials/steel.grades.S275.fy","fyN":"materials/steel.grades.S355.fy","gGinf":"codes/en1990_uk.gamma_G_inf","gGsup":"codes/en1990_uk.gamma_G_sup","gM0":"codes/en1993-1-1_uk.gamma_M0","gM1":"codes/en1993-1-1_uk.gamma_M1","gM2":"codes/en1993-1-1_uk.gamma_M2","gMb":"codes/en1993-1-8_uk.gamma_Mb","gQ":"codes/en1990_uk.gamma_Q","psi.Qa":"codes/en1990_uk.psi0.imposed_A_to_D","psi.Qr":"codes/en1990_uk.psi0.roof_H","psi.S":"codes/en1990_uk.psi0.snow_below_1000m","psi.W":"codes/en1990_uk.psi0.wind","rho":"materials/steel.density","rules":"standards/asc.truss.audit","swAllow":"standards/asc.truss.self_weight_allowance_pct","xi":"codes/en1990_uk.xi"},"required":{"bolt.d":"Bolt diameter for the strengthened top chord (mm)","bolt.e1":"Bolt end distance (mm)","bolt.p1":"Bolt pitch along the top chord (mm)","purlin.first":"First purlin position (mm)","purlin.perSide":"Purlins per side","purlin.spacing":"Purlin spacing (mm)","spacing":"Truss spacing (mm)","topLout":"Top chord out-of-plane restraint spacing (mm)"},"values":{"base":"pinned","baseY":0,"bolt":{"d":null,"d0":null,"e1":null,"grade":"8.8","p1":null,"shearPlanes":2,"tp":0},"botLout":0,"code":"EC3","colRestraint":"none","combo":"6.10ab","compare":true,"d0":null,"defaultConn":"welded","kIn":1.0,"kOut":1.0,"kWeb":1.0,"purlin":{"custom":"","first":null,"perSide":null,"ridge":true,"spacing":null},"scenario":"existing","spacing":null,"support":"truss","topLout":null,"webEnds":"pinned"}},"materials/concrete":{"_source":"BS EN 1991-1-1 Table A.1: normal weight reinforced concrete","density_reinforced":25},"materials/steel":{"E":210000,"G":81000,"_fy_reduction_note":"fy drops by 'reduce' N/mm2 for each thickness step passed (t > over mm), BS EN 10025-2 Table 7","_source":"BS EN 1993-1-1 cl 3.2.6 (E, G); BS EN 1991-1-1 Table A.4 (density); BS EN 10025-2 (grades)","density":78.5,"fy_reduction_by_thickness":[{"over":16,"reduce":10},{"over":40,"reduce":10}],"grades":{"S235":{"fu":360,"fy":235},"S275":{"fu":430,"fy":275},"S355":{"fu":470,"fy":355}}},"sections/uk_steel":{"RSA":{"100x100x10":12,"100x100x12":12,"100x100x8":12,"100x65x7":10,"100x65x8":10,"100x75x8":10,"120x120x10":13,"120x120x12":13,"120x80x10":11,"120x80x8":11,"150x100x10":12,"150x150x10":16,"150x150x12":16,"150x150x15":16,"150x90x10":12,"40x40x4":6,"40x40x5":6,"45x45x5":7,"50x50x5":7,"50x50x6":7,"60x60x5":8,"60x60x6":8,"60x60x8":8,"65x65x7":9,"70x70x6":9,"70x70x7":9,"75x50x6":7,"75x50x8":7,"75x75x6":9,"75x75x8":9,"80x60x7":8,"80x80x10":10,"80x80x8":10,"90x90x10":11,"90x90x6":11,"90x90x7":11,"90x90x8":11,"_note":"h x b x t -> root radius r1 (mm)"},"TEE":{"178x203x27":"406x178x54","178x203x30":"406x178x60","178x203x34":"406x178x67","191x229x34":"457x191x67","191x229x37":"457x191x74","191x229x41":"457x191x82","191x229x45":"457x191x89","210x267x41":"533x210x82","210x267x46":"533x210x92","210x267x51":"533x210x101","210x267x55":"533x210x109","_note":"tee designation -> parent UB"},"UB":{"254x146x31":[251.4,146.1,6,8.6,7.6],"254x146x37":[256,146.4,6.3,10.9,7.6],"254x146x43":[259.6,147.3,7.2,12.7,7.6],"305x165x40":[303.4,165,6,10.2,8.9],"356x171x45":[351.4,171.1,7,9.7,10.2],"406x178x54":[402.6,177.7,7.7,10.9,10.2],"406x178x60":[406.4,177.9,7.9,12.8,10.2],"406x178x67":[409.4,178.8,8.8,14.3,10.2],"457x191x67":[453.4,189.9,8.5,12.7,10.2],"457x191x74":[457,190.4,9,14.5,10.2],"457x191x82":[460,191.3,9.9,16,10.2],"457x191x89":[463.4,191.9,10.5,17.7,10.2],"533x210x101":[536.7,210,10.8,17.4,12.7],"533x210x109":[539.5,210.8,11.6,18.8,12.7],"533x210x82":[528.3,208.8,9.6,13.2,12.7],"533x210x92":[533.1,209.3,10.1,15.6,12.7],"_fields":["h","b","tw","tf","r"],"_units":"mm"},"_source":"UB and tees cut from UB: BS 4-1. Angles: EN 10056-1. Nominal dimensions only; properties are calculated."},"standards/asc":{"_source":"Ascenditur house standards. Engineering judgement, not code values. Change here only.","ltd":{"_col_stress_note":"N/mm2 ULS stress used to size the minimum square column at base","audit":{"colStressMax":20,"jump":3,"outlierHigh":2.5,"outlierLow":0.2,"pileMax":6,"qgMax":1.0,"qgMin":0.05,"wallMax":400},"col_stress_min_size":26,"contingency_G_pct":5,"contingency_Q_pct":5},"truss":{"audit":{"slenderC":180,"slenderT":350,"utilWarn":0.9},"deflection_total_span_over":250,"deflection_variable_span_over":360,"self_weight_allowance_pct":10}}};
+<script>globalThis.ASC_DATA={"codes/bs449-2":{"_source":"BS 449-2:1969 cl 13: permissible stresses may be increased by 25% for wind","wind_overstress":1.25},"codes/bs5950-1":{"_source":"BS 5950-1:2000 Table 2, load factors","combined":1.2,"dead":1.4,"dead_restoring":1.0,"imposed":1.6,"wind":1.4},"codes/en1090-2":{"_source":"BS EN 1090-2 Table 11: nominal clearance for normal round holes (mm), by bolt diameter","hole_clearance":[{"c":1,"max_d":14},{"c":2,"max_d":24},{"c":3,"max_d":999}]},"codes/en1990_uk":{"_source":"BS EN 1990:2002+A1:2005 and UK National Annex, Tables NA.A1.1 and NA.A1.2(B)","gamma_G_inf":1.0,"gamma_G_sup":1.35,"gamma_Q":1.5,"psi0":{"imposed_A_to_D":0.7,"roof_H":0.7,"snow_below_1000m":0.5,"wind":0.5},"xi":0.925},"codes/en1992-1-1":{"_source":"BS EN 1992-1-1:2004 cl 5.2(5): basic imperfection inclination theta0 = 1/200","theta0":0.005},"codes/en1993-1-1_uk":{"_source":"BS EN 1993-1-1:2005 and UK National Annex, NA.2.15","gamma_M0":1.0,"gamma_M1":1.0,"gamma_M2":1.1},"codes/en1993-1-8_uk":{"_bolt_As_source":"Tensile stress area As (mm2), ISO 898-1","_source":"BS EN 1993-1-8:2005 Tables 3.1 and 3.4, UK National Annex (gamma_M2 for bolts)","bolt_As":{"12":84.3,"16":157,"20":245,"22":303,"24":353,"27":459,"30":561},"bolt_grades":{"10.9":{"alpha_v":0.5,"fub":1000},"4.6":{"alpha_v":0.6,"fub":400},"8.8":{"alpha_v":0.6,"fub":800}},"gamma_Mb":1.25},"contracts/tedds-job.v1":{"_source":"ASC-TEDDS job file contract, version 1: written by ASC-TEDDS.html, read by runner/tedds_job.py. Change = new version file.","kinds":{"beam":{"properties":{"MEdNeg":{"type":"number"},"MEdPos":{"type":"number"},"MQPneg":{"type":"number"},"MQPpos":{"type":"number"},"VEd":{"type":"number"},"aggSize":{"type":"number"},"b":{"type":"number"},"bot1":{"properties":{"dia":{"type":"number"},"n":{"type":"integer"}},"required":["n","dia"],"type":"object"},"bot2":{"properties":{"dia":{"type":"number"},"n":{"type":"integer"}},"required":["n","dia"],"type":"object"},"conc":{"type":"string"},"cover":{"type":"number"},"fireMins":{"type":"number"},"fyk":{"type":"number"},"h":{"type":"number"},"links":{"properties":{"dia":{"type":"number"},"legs":{"type":"integer"},"s":{"type":"number"}},"required":["legs","dia","s"],"type":"object"},"top1":{"properties":{"dia":{"type":"number"},"n":{"type":"integer"}},"required":["n","dia"],"type":"object"},"top2":{"properties":{"dia":{"type":"number"},"n":{"type":"integer"}},"required":["n","dia"],"type":"object"},"wk":{"type":"number"}},"required":["conc","fyk","cover","aggSize","fireMins","wk","b","h","top1","bot1","links","MEdPos","MEdNeg","VEd","MQPpos","MQPneg"],"type":"object"},"column":{"properties":{"L":{"type":"number"},"MyBot":{"type":"number"},"MyTop":{"type":"number"},"MzBot":{"type":"number"},"MzTop":{"type":"number"},"NEd":{"type":"number"},"aggSize":{"type":"number"},"b":{"type":"number"},"betaY":{"type":"number"},"betaZ":{"type":"number"},"braced":{"type":"boolean"},"conc":{"type":"string"},"cover":{"type":"number"},"dia":{"type":"number"},"fireMins":{"type":"number"},"fyk":{"type":"number"},"h":{"type":"number"},"linkDia":{"type":"number"},"nb":{"type":"integer"},"nh":{"type":"integer"}},"required":["conc","fyk","cover","aggSize","fireMins","b","h","L","nb","nh","dia","linkDia","braced","betaY","betaZ","NEd","MyTop","MyBot","MzTop","MzBot"],"type":"object"},"wall":{"properties":{"L":{"type":"number"},"MBot":{"type":"number"},"MTop":{"type":"number"},"NEd":{"type":"number"},"aggSize":{"type":"number"},"beta":{"type":"number"},"braced":{"type":"boolean"},"conc":{"type":"string"},"cover":{"type":"number"},"fireMins":{"type":"number"},"fyk":{"type":"number"},"hDia":{"type":"number"},"hS":{"type":"number"},"qpRatio":{"type":"number"},"t":{"type":"number"},"vDia":{"type":"number"},"vS":{"type":"number"},"wk":{"type":"number"}},"required":["conc","fyk","cover","aggSize","fireMins","wk","t","L","vDia","vS","hDia","hS","braced","beta","NEd","MTop","MBot"],"type":"object"}},"properties":{"app":{"enum":["asc-tedds-job"],"type":"string"},"calcs":{"items":{"properties":{"covers":{"type":"array"},"id":{"type":"string"},"inputs":{"type":"object"},"kind":{"enum":["beam","column","wall"],"type":"string"},"template":{"type":"string"}},"required":["id","kind","template","inputs"],"type":"object"},"type":"array"},"meta":{"properties":{"calcBy":{"type":"string"},"date":{"type":"string"},"jobNo":{"type":"string"},"revision":{"type":"string"},"title":{"type":"string"}},"required":["jobNo"],"type":"object"},"templateDir":{"type":"string"},"version":{"type":"integer"}},"required":["app","version","meta","templateDir","calcs"],"type":"object"},"defaults/ltd":{"_note":"Generic starting values for a new Load Takedown project. No values from any job. null = project input, shown as CHECK until entered.","from":{"colStress":"standards/asc.ltd.col_stress_min_size","contG":"standards/asc.ltd.contingency_G_pct","contQ":"standards/asc.ltd.contingency_Q_pct","density":"materials/concrete.density_reinforced","gG":"codes/en1990_uk.gamma_G_sup","gQ":"codes/en1990_uk.gamma_Q","llrPsi0":"codes/en1990_uk.psi0.imposed_A_to_D","psi0":"codes/en1990_uk.psi0.imposed_A_to_D","theta0":"codes/en1992-1-1.theta0","xi":"codes/en1990_uk.xi"},"levels":[{"datum":null,"name":"Roof"},{"datum":null,"name":"L1"},{"datum":null,"name":"L0"}],"required":{"baseLift":"Lift below the lowest level (m)","bearing":"Allowable bearing pressure (kPa)","piles":"Pile capacities (kN)"},"values":{"alphaH":1,"alphaM":1,"baseLift":null,"bearing":null,"combo":"6.10","llrMode":"none","llrPercent":0,"piles":[],"units":"mm"}},"defaults/truss":{"_note":"Generic starting values for a new ASC-Truss project. No values from any job. null = project input, shown as CHECK until entered.","from":{"E":"materials/steel.E","G":"materials/steel.G","deflTot":"standards/asc.truss.deflection_total_span_over","deflVar":"standards/asc.truss.deflection_variable_span_over","fuE":"materials/steel.grades.S275.fu","fuN":"materials/steel.grades.S355.fu","fyE":"materials/steel.grades.S275.fy","fyN":"materials/steel.grades.S355.fy","gGinf":"codes/en1990_uk.gamma_G_inf","gGsup":"codes/en1990_uk.gamma_G_sup","gM0":"codes/en1993-1-1_uk.gamma_M0","gM1":"codes/en1993-1-1_uk.gamma_M1","gM2":"codes/en1993-1-1_uk.gamma_M2","gMb":"codes/en1993-1-8_uk.gamma_Mb","gQ":"codes/en1990_uk.gamma_Q","psi.Qa":"codes/en1990_uk.psi0.imposed_A_to_D","psi.Qr":"codes/en1990_uk.psi0.roof_H","psi.S":"codes/en1990_uk.psi0.snow_below_1000m","psi.W":"codes/en1990_uk.psi0.wind","rho":"materials/steel.density","rules":"standards/asc.truss.audit","swAllow":"standards/asc.truss.self_weight_allowance_pct","xi":"codes/en1990_uk.xi"},"required":{"bolt.d":"Bolt diameter for the strengthened top chord (mm)","bolt.e1":"Bolt end distance (mm)","bolt.p1":"Bolt pitch along the top chord (mm)","purlin.first":"First purlin position (mm)","purlin.perSide":"Purlins per side","purlin.spacing":"Purlin spacing (mm)","spacing":"Truss spacing (mm)","topLout":"Top chord out-of-plane restraint spacing (mm)"},"values":{"base":"pinned","baseY":0,"bolt":{"d":null,"d0":null,"e1":null,"grade":"8.8","p1":null,"shearPlanes":2,"tp":0},"botLout":0,"code":"EC3","colRestraint":"none","combo":"6.10ab","compare":true,"d0":null,"defaultConn":"welded","kIn":1.0,"kOut":1.0,"kWeb":1.0,"purlin":{"custom":"","first":null,"perSide":null,"ridge":true,"spacing":null},"scenario":"existing","spacing":null,"support":"truss","topLout":null,"webEnds":"pinned"}},"materials/concrete":{"_source":"BS EN 1991-1-1 Table A.1: normal weight reinforced concrete","density_reinforced":25},"materials/steel":{"E":210000,"G":81000,"_fy_reduction_note":"fy drops by 'reduce' N/mm2 for each thickness step passed (t > over mm), BS EN 10025-2 Table 7","_source":"BS EN 1993-1-1 cl 3.2.6 (E, G); BS EN 1991-1-1 Table A.4 (density); BS EN 10025-2 (grades)","density":78.5,"fy_reduction_by_thickness":[{"over":16,"reduce":10},{"over":40,"reduce":10}],"grades":{"S235":{"fu":360,"fy":235},"S275":{"fu":430,"fy":275},"S355":{"fu":470,"fy":355}}},"schemas/ltd.project":{"_source":"Load Takedown project file (.ltd.json), version 1. Settings types come from data/defaults/ltd.json.","properties":{"areaLoads":{"type":"object","values":{"properties":{"g":{"nullable":true,"type":"number"},"q":{"nullable":true,"type":"number"}},"type":"object"}},"extras":{"items":{"properties":{"desc":{"nullable":true,"type":"string"},"g":{"nullable":true,"type":"number"},"levelId":{"type":"string"},"memberId":{"type":"string"},"q":{"nullable":true,"type":"number"}},"required":["memberId","levelId"],"type":"object"},"type":"array"},"levels":{"items":{"properties":{"datum":{"nullable":true,"type":"number"},"id":{"type":"string"},"name":{"type":"string"},"sameAs":{"nullable":true,"type":"string"}},"required":["id","name"],"type":"object"},"type":"array"},"loads":{"type":"object","values":{"type":"object","values":{"properties":{"g":{"nullable":true,"type":"number"},"q":{"nullable":true,"type":"number"}},"type":"object"}}},"members":{"items":{"properties":{"b":{"nullable":true,"type":"number"},"bottomLevel":{"nullable":true,"type":"string"},"d":{"nullable":true,"type":"number"},"id":{"type":"string"},"ref":{"type":"string"},"shape":{"nullable":true,"type":"string"},"stages":{"items":{"properties":{"b":{"nullable":true,"type":"number"},"d":{"nullable":true,"type":"number"},"fromLevel":{"nullable":true,"type":"string"}},"type":"object"},"type":"array"},"sw":{"type":"boolean"},"topLevel":{"nullable":true,"type":"string"},"type":{"enum":["column","wall"],"type":"string"},"x":{"nullable":true,"type":"number"},"y":{"nullable":true,"type":"number"}},"required":["id","ref","type"],"type":"object"},"type":"array"},"meta":{"properties":{"block":{"nullable":true,"type":"string"},"calcBy":{"nullable":true,"type":"string"},"checkedBy":{"nullable":true,"type":"string"},"date":{"nullable":true,"type":"string"},"jobNo":{"nullable":true,"type":"string"},"notes":{"nullable":true,"type":"string"},"ref":{"nullable":true,"type":"string"},"revision":{"nullable":true,"type":"string"},"title":{"nullable":true,"type":"string"}},"type":"object"},"revisions":{"type":"array"},"settings":{"properties":{"combo":{"enum":["6.10","6.10ab"],"type":"string"},"llrMode":{"enum":["none","ec1","percent"],"type":"string"},"piles":{"items":{"properties":{"cap":{"nullable":true,"type":"number"},"name":{"nullable":true,"type":"string"}},"required":["name","cap"],"type":"object"},"type":"array"}},"settingsOf":"ltd","type":"object"},"version":{"enum":[1],"type":"integer"}},"required":["version","meta","settings","levels","members","loads"],"type":"object"},"schemas/truss.project":{"_source":"ASC-Truss project file (.truss.json), version 1. Settings types come from data/defaults/truss.json.","properties":{"combos":{"properties":{"custom":{"type":"array"}},"type":"object"},"loads":{"properties":{"bot":{"type":"array"},"nodal":{"type":"array"},"points":{"type":"array"},"top":{"type":"array"}},"type":"object"},"members":{"items":{"properties":{"Lin":{"nullable":true,"type":"number"},"Lout":{"nullable":true,"type":"number"},"i":{"type":"string"},"id":{"type":"string"},"j":{"type":"string"},"sec":{"nullable":true,"type":"string"}},"required":["id","i","j"],"type":"object"},"type":"array"},"meta":{"properties":{"by":{"nullable":true,"type":"string"},"checked":{"nullable":true,"type":"string"},"client":{"nullable":true,"type":"string"},"date":{"nullable":true,"type":"string"},"job":{"nullable":true,"type":"string"},"notes":{"nullable":true,"type":"string"},"rev":{"nullable":true,"type":"string"},"title":{"nullable":true,"type":"string"},"truss":{"nullable":true,"type":"string"}},"type":"object"},"nodes":{"items":{"properties":{"id":{"type":"string"},"x":{"type":"number"},"y":{"type":"number"}},"required":["id","x","y"],"type":"object"},"type":"array"},"sections":{"items":{"properties":{"des":{"type":"string"},"ref":{"type":"string"}},"required":["ref","des"],"type":"object"},"type":"array"},"settings":{"properties":{"code":{"enum":["EC3","BS5950","BS449"],"type":"string"},"combo":{"enum":["6.10","6.10ab"],"type":"string"},"scenario":{"enum":["existing","state1","staged","strengthened"],"type":"string"}},"settingsOf":"truss","type":"object"},"v":{"enum":[1],"type":"integer"}},"required":["v","meta","settings","nodes","members","sections","loads"],"type":"object"},"sections/uk_steel":{"RSA":{"100x100x10":12,"100x100x12":12,"100x100x8":12,"100x65x7":10,"100x65x8":10,"100x75x8":10,"120x120x10":13,"120x120x12":13,"120x80x10":11,"120x80x8":11,"150x100x10":12,"150x150x10":16,"150x150x12":16,"150x150x15":16,"150x90x10":12,"40x40x4":6,"40x40x5":6,"45x45x5":7,"50x50x5":7,"50x50x6":7,"60x60x5":8,"60x60x6":8,"60x60x8":8,"65x65x7":9,"70x70x6":9,"70x70x7":9,"75x50x6":7,"75x50x8":7,"75x75x6":9,"75x75x8":9,"80x60x7":8,"80x80x10":10,"80x80x8":10,"90x90x10":11,"90x90x6":11,"90x90x7":11,"90x90x8":11,"_note":"h x b x t -> root radius r1 (mm)"},"TEE":{"178x203x27":"406x178x54","178x203x30":"406x178x60","178x203x34":"406x178x67","191x229x34":"457x191x67","191x229x37":"457x191x74","191x229x41":"457x191x82","191x229x45":"457x191x89","210x267x41":"533x210x82","210x267x46":"533x210x92","210x267x51":"533x210x101","210x267x55":"533x210x109","_note":"tee designation -> parent UB"},"UB":{"254x146x31":[251.4,146.1,6,8.6,7.6],"254x146x37":[256,146.4,6.3,10.9,7.6],"254x146x43":[259.6,147.3,7.2,12.7,7.6],"305x165x40":[303.4,165,6,10.2,8.9],"356x171x45":[351.4,171.1,7,9.7,10.2],"406x178x54":[402.6,177.7,7.7,10.9,10.2],"406x178x60":[406.4,177.9,7.9,12.8,10.2],"406x178x67":[409.4,178.8,8.8,14.3,10.2],"457x191x67":[453.4,189.9,8.5,12.7,10.2],"457x191x74":[457,190.4,9,14.5,10.2],"457x191x82":[460,191.3,9.9,16,10.2],"457x191x89":[463.4,191.9,10.5,17.7,10.2],"533x210x101":[536.7,210,10.8,17.4,12.7],"533x210x109":[539.5,210.8,11.6,18.8,12.7],"533x210x82":[528.3,208.8,9.6,13.2,12.7],"533x210x92":[533.1,209.3,10.1,15.6,12.7],"_fields":["h","b","tw","tf","r"],"_units":"mm"},"_source":"UB and tees cut from UB: BS 4-1. Angles: EN 10056-1. Nominal dimensions only; properties are calculated."},"standards/asc":{"_source":"Ascenditur house standards. Engineering judgement, not code values. Change here only.","ltd":{"_audit_note":"Audit heuristics (kN unless noted; samePositionGrid in drawing units). They raise flags only; they never change loads.","_col_stress_note":"N/mm2 ULS stress used to size the minimum square column at base","audit":{"colStressMax":20,"jump":3,"jumpMinG":20,"lowQgMinG":50,"outlierHigh":2.5,"outlierLow":0.2,"outlierMinMedianHigh":5,"outlierMinMedianLow":20,"pileMax":6,"qgMax":1.0,"qgMin":0.05,"samePositionGrid":50,"swapMinQ":5,"wallMax":400},"col_stress_min_size":26,"contingency_G_pct":5,"contingency_Q_pct":5},"tedds":{"_wall_qp_note":"Quasi-permanent / ULS ratio for RC wall crack-width actions when the job gives no qpRatio. Engineering assumption carried over from the original wall template: confirm.","wall_qp_ratio":0.65},"truss":{"audit":{"slenderC":180,"slenderT":350,"utilWarn":0.9},"deflection_total_span_over":250,"deflection_variable_span_over":360,"self_weight_allowance_pct":10}}};
 /* ASC shared data loader. The ONLY way any tool reads data/.
  * Browser: build.py inlines every data/**.json as globalThis.ASC_DATA before this file.
- * Node: reads data/ from disk (cached per process; call ASC.data.reload() after editing data/).
+ * Node: reads data/ from disk and re-reads it when any file in data/ changes (rule 19: no stale data).
  * Override order (rule 2): codes < materials/products < house standards < defaults < project inputs.
  * Keys starting with "_" are notes/sources and are stripped before use.
  */
 (function (root) {
   'use strict';
   const ASC = root.ASC = root.ASC || {};
-  let DB = null;
+  let DB = null, STAMP = '', CHECKED = 0;
 
   function strip(o) {
     if (Array.isArray(o)) return o.map(strip);
     if (o === null || typeof o !== 'object') return o;
     const r = {}; Object.keys(o).forEach(k => { if (k[0] !== '_') r[k] = strip(o[k]); }); return r;
+  }
+  function diskStamp() { // names + modification times of every data file
+    const fs = require('fs'), path = require('path'), dir = path.join(__dirname, '..', 'data'), parts = [];
+    (function walk(d) { fs.readdirSync(d).sort().forEach(f => { const p = path.join(d, f), st = fs.statSync(p); if (st.isDirectory()) walk(p); else parts.push(f + ':' + st.mtimeMs + ':' + st.size); }); })(dir);
+    return parts.join('|');
   }
   function readDisk() {
     const fs = require('fs'), path = require('path');
@@ -355,9 +360,12 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     })(dir);
     return out;
   }
+  const onDisk = () => !root.ASC_DATA && typeof require === 'function' && typeof __dirname === 'string';
   function db() {
+    if (DB && onDisk() && Date.now() - CHECKED > 1000) { CHECKED = Date.now(); if (diskStamp() !== STAMP) DB = null; }
     if (DB) return DB;
-    const raw = root.ASC_DATA || (typeof require === 'function' && typeof __dirname === 'string' ? readDisk() : null);
+    if (onDisk()) { STAMP = diskStamp(); CHECKED = Date.now(); }
+    const raw = root.ASC_DATA || (onDisk() ? readDisk() : null);
     if (!raw) throw new Error('ASC data not loaded: build must inline data/ as ASC_DATA');
     DB = {}; Object.keys(raw).forEach(k => { DB[k] = strip(raw[k]); });
     return DB;
@@ -407,6 +415,83 @@ https://github.com/nodeca/pako/blob/main/LICENSE
   ASC.CHECK = 'CHECK';
   if (typeof module !== 'undefined') module.exports = ASC;
 })(typeof globalThis !== 'undefined' ? globalThis : this);
+
+/* ASC project model (rule 13): one typed model per tool, checked against data/schemas/<tool>.project.json
+ * and loaded once through ASC.model.load(). Numeric text ("300") becomes a number, "" becomes null;
+ * anything else that does not fit the schema stops the load with a list of problems (rule 12).
+ * Settings field types come from data/defaults/<tool>.json, so each field has one name and one type.
+ */
+(function (root) {
+  'use strict';
+  const ASC = root.ASC && root.ASC.data ? root.ASC : require('./data.js');
+  const D = ASC.data;
+  const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+
+  /** schema for the settings object, derived from the tool's defaults (number/null -> number, etc.) */
+  function settingsSchema(tool, extra) {
+    const props = {};
+    (function walk(def, out) {
+      Object.keys(def).forEach(k => {
+        const v = def[k];
+        if (v === null || typeof v === 'number') out[k] = { type: 'number', nullable: true };
+        else if (typeof v === 'string') out[k] = { type: 'string', nullable: true };
+        else if (typeof v === 'boolean') out[k] = { type: 'boolean' };
+        else if (Array.isArray(v)) out[k] = { type: 'array' };
+        else if (isObj(v)) { out[k] = { type: 'object', properties: {} }; walk(v, out[k].properties); }
+      });
+    })(D.defaults(tool), props);
+    Object.assign(props, extra || {});
+    return { type: 'object', properties: props };
+  }
+
+  /** check + coerce in place; returns the (possibly replaced) value. Problems go to errs. */
+  function check(s, v, path, errs) {
+    if (s.settingsOf) s = settingsSchema(s.settingsOf, s.properties);
+    if (v === null || v === undefined) { if (!s.nullable && v === null) errs.push(`${path}: is empty`); return v; }
+    switch (s.type) {
+      case 'number': case 'integer': {
+        let n = v;
+        if (typeof v === 'string') { if (v.trim() === '') return s.nullable ? null : (errs.push(`${path}: is empty`), v); n = Number(v); }
+        if (typeof n !== 'number' || !isFinite(n) || (s.type === 'integer' && !Number.isInteger(n))) { errs.push(`${path}: expected a ${s.type}, got ${JSON.stringify(v)}`); return v; }
+        v = n; break;
+      }
+      case 'string': if (typeof v === 'number') v = String(v); if (typeof v !== 'string') { errs.push(`${path}: expected text`); return v; } break;
+      case 'boolean': if (typeof v !== 'boolean') { errs.push(`${path}: expected true/false`); return v; } break;
+      case 'array': if (!Array.isArray(v)) { errs.push(`${path}: expected a list`); return v; }
+        if (s.items) v.forEach((x, i) => { v[i] = check(s.items, x, `${path}[${i}]`, errs); }); break;
+      case 'object': if (!isObj(v)) { errs.push(`${path}: expected an object`); return v; }
+        (s.required || []).forEach(k => { if (v[k] === undefined || v[k] === null) errs.push(`${path}.${k}: missing`); });
+        Object.keys(s.properties || {}).forEach(k => { if (v[k] !== undefined) v[k] = check(s.properties[k], v[k], `${path}.${k}`, errs); });
+        if (s.values) Object.keys(v).forEach(k => { v[k] = check(s.values, v[k], `${path}.${k}`, errs); });
+        break;
+    }
+    if (s.enum && !s.enum.includes(v)) errs.push(`${path}: ${JSON.stringify(v)} is not one of ${s.enum.join(', ')}`);
+    return v;
+  }
+
+  /** problems with a project, [] if it fits the schema. Does not change the input. */
+  function validate(tool, project) {
+    const errs = []; check(D.get(`schemas/${tool}.project`), JSON.parse(JSON.stringify(project)), 'project', errs); return errs;
+  }
+
+  /** Load a project: fill sections a newer version added, then check and coerce. Throws on problems. */
+  function load(tool, raw, blank) {
+    const p = JSON.parse(JSON.stringify(raw));
+    const d = blank();
+    // settings: defaults (code < materials < standards < defaults) overridden by the project's own values
+    const ds = d.settings, ps = isObj(p.settings) ? p.settings : {};
+    p.settings = Object.assign({}, ds, ps);
+    Object.keys(ds).forEach(k => { if (isObj(ds[k]) && isObj(ps[k])) p.settings[k] = Object.assign({}, ds[k], ps[k]); });
+    p.meta = Object.assign(d.meta, isObj(p.meta) ? p.meta : {});
+    Object.keys(d).forEach(k => { if (p[k] === undefined) p[k] = d[k]; });
+    const errs = []; check(D.get(`schemas/${tool}.project`), p, 'project', errs);
+    if (errs.length) throw new Error(`This ${tool === 'ltd' ? 'Load Takedown' : 'ASC-Truss'} project does not fit the project format, so it was not loaded:\n- ` + errs.slice(0, 15).join('\n- ') + (errs.length > 15 ? `\n- ...and ${errs.length - 15} more` : ''));
+    return p;
+  }
+  ASC.model = { load, validate, settingsSchema };
+  if (typeof module !== 'undefined') module.exports = ASC;
+})(typeof globalThis !== 'undefined' ? globalThis : this);
+
 
 /* ASC-Truss section library.
  * Sections are built from plate rectangles and root fillets, so every property is calculated
@@ -721,6 +806,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
   // all numbers come from data/ through the shared loader (rules 1-4)
   const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
   const D = ASC.data;
+  const M = (ASC.model || require('../../../../shared/model.js').model);
   const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> CHECK (rule 5)
   TR.version = '1.0';
   const CASES = ['G1', 'G2', 'Gt', 'Qa', 'Qr', 'S', 'W'];
@@ -750,6 +836,8 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       loads: { top: [], bot: [], points: [], nodal: [] }, combos: { custom: [] },
     };
   };
+  /** The one way a project enters the tool (rule 13): checked against data/schemas/truss.project.json. */
+  TR.loadProject = function (raw) { return M.load('truss', raw, TR.newProject); };
   TR.role = function (m) {
     const g = String(m.grp || '').toLowerCase();
     if (/col/.test(g)) return 'col';
@@ -1185,6 +1273,51 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     let u = 0, sl = 0; out.forEach(c => { c.id = c.type === 'ULS' ? 'U' + (++u) : 'S' + (++sl); });
     return out;
   };
+
+  // load combinations belong to analysis (rule 15); member checks for these codes stay in oldcodes.js
+  // ---------- combinations ----------
+  /** BS 5950-1 Table 2 and BS 449 working-load combinations */
+  TR.combinationsOld = function (P, scenario, present, code) {
+    const has = (c) => present[c], state1 = scenario === 'state1';
+    const imp = ['Qa', 'Qr', 'S'].filter(c => has(c) && !(state1 && c === 'Qa'));
+    const wind = has('W');
+    const isets = [[]];
+    for (let mask = 1; mask < (1 << imp.length); mask++) { const set = imp.filter((v, i) => mask & (1 << i)); if (set.includes('Qr') && set.includes('S')) continue; isets.push(set); }
+    const out = [], seen = new Set();
+    const G = (f) => state1 ? { G1: f, G2: 0 } : { G1: f, G2: f };
+    const add = (type, eq, f, allow) => {
+      const full = Object.assign({ G1: 0, G2: 0, Gt: 0, Qa: 0, Qr: 0, S: 0, W: 0 }, f);
+      const variants = state1 && has('Gt') ? [Object.assign({}, full, { Gt: full.G1 }), full] : [full];
+      for (const v of variants) {
+        const key = type + TR.CASES.map(c => (+v[c]).toFixed(4)).join(',');
+        if (seen.has(key)) continue; seen.add(key);
+        out.push({ type, eq, f: v, allow: allow || 1, name: TR.comboName(v, state1) + (allow > 1 ? ' (stresses +25%)' : '') });
+      }
+    };
+    if (code === 'BS5950') {
+      const F = D.get('codes/bs5950-1');
+      isets.forEach(set => { const f = G(F.dead); set.forEach(c => { f[c] = F.imposed; }); add('ULS', 'D + I', f); });
+      if (wind) {
+        add('ULS', 'D + W', Object.assign(G(F.dead), { W: F.wind }));
+        add('ULS', 'D + W (uplift)', Object.assign(G(F.dead_restoring), { W: F.wind }));
+        isets.forEach(set => { if (!set.length || set.includes('Qr')) return; const f = G(F.combined); set.forEach(c => { f[c] = F.combined; }); f.W = F.combined; add('ULS', 'D + I + W', f); });
+      }
+    } else {
+      isets.forEach(set => { const f = G(1); set.forEach(c => { f[c] = 1; }); add('ULS', 'D + I', f, 1); });
+      if (wind) isets.forEach(set => { if (set.includes('Qr')) return; const f = G(1); set.forEach(c => { f[c] = 1; }); f.W = 1; add('ULS', set.length ? 'D + I + W' : 'D + W', f, D.get('codes/bs449-2.wind_overstress')); });
+    }
+    // serviceability: unfactored
+    isets.forEach(set => { const f = G(1); set.forEach(c => { f[c] = 1; }); add('SLS', 'service', f); });
+    if (wind) isets.forEach(set => { if (set.includes('Qr')) return; const f = G(1); set.forEach(c => { f[c] = 1; }); f.W = 1; add('SLS', 'service', f); });
+    (P.combos && P.combos.custom || []).forEach(cu => {
+      if (cu.code !== code) return; if (cu.scenario && cu.scenario !== 'all' && cu.scenario !== scenario) return; // custom combinations apply to the code they name
+      const f = {}; TR.CASES.forEach(c => { f[c] = +((cu.f || {})[c] ?? ((c === 'G1' || c === 'G2') ? (cu.f || {}).G : 0)) || 0; });
+      const al = code === 'BS449' && f.W ? D.get('codes/bs449-2.wind_overstress') : 1; out.push({ type: cu.type || 'ULS', eq: 'custom', f, allow: al, name: (cu.name || TR.comboName(f, state1)) + (al > 1 ? ' (stresses +25%)' : ''), custom: true });
+    });
+    let u = 0, sl = 0; out.forEach(c => { c.id = c.type === 'ULS' ? (code === 'BS449' ? 'W' : 'F') + (++u) : 'S' + (++sl); });
+    return out;
+  };
+
   function comboName(f, state1) {
     const parts = [];
     const fmtf = (v) => { const t = (Math.round(v * 100) / 100).toString(); return t === '1' ? '' : t; };
@@ -1277,6 +1410,188 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     if (q && q.qy) { const x0 = -f[1] / q.qy; if (x0 > 0 && x0 < e.L) xs.push(x0); }
     return xs;
   };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+/* ASC-Truss member data: steel strengths, buckling curves, section properties per member and
+ * effective-section stress checks. Analysis layer: used by checks.js (EN 1993) and oldcodes.js (BS 5950 / BS 449).
+ */
+(function (root) {
+  'use strict';
+  const TR = root.TR = root.TR || {};
+  const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
+  const D = ASC.data;
+  const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> CHECK (rule 5)
+  const ALPHA = { a0: 0.13, a: 0.21, b: 0.34, c: 0.49, d: 0.76 };
+  const BOLT_AS = D.get('codes/en1993-1-8_uk.bolt_As');
+  const holeD0 = TR.holeD0 = (s) => (D.isMissing(s.d0) ? D.holeDia((s.bolt || {}).d) : num(s.d0)); // d0 from bolt size (rule 6)
+  const BOLT_GRADE = {}; Object.entries(D.get('codes/en1993-1-8_uk.bolt_grades')).forEach(([k, g]) => { BOLT_GRADE[k] = { fub: g.fub, av: g.alpha_v }; });
+
+  function fyOf(P, mat, t) {
+    const s = P.settings;
+    return D.fyAtThickness(mat === 'new' ? num(s.fyN) : num(s.fyE), t);
+  }
+  const fuOf = (P, mat) => mat === 'new' ? +P.settings.fuN : +P.settings.fuE;
+  function chi(lam, curve) {
+    if (lam <= 0.2) return 1;
+    const a = ALPHA[curve] !== undefined ? ALPHA[curve] : 0.49;
+    const ph = 0.5 * (1 + a * (lam - 0.2) + lam * lam);
+    return Math.min(1, 1 / (ph + Math.sqrt(Math.max(0, ph * ph - lam * lam))));
+  }
+  TR.chi = chi;
+
+  // ---------------- section data per member ----------------
+  const effCache = new Map();
+  function effProps(s, removes, scale) {
+    const key = s.des + '|' + s.flip + '|' + (scale || 1).toFixed(3) + '|' + removes.map(r => r.part + r.axis + r.from + ':' + r.to).join(',');
+    let v = effCache.get(key);
+    if (!v) { v = TR.sectionProps(s, removes, scale); effCache.set(key, v); if (effCache.size > 20000) effCache.clear(); }
+    return v;
+  }
+  // stress at a point for gross / effective props
+  const sig = (N, M, p, y) => N / p.A - M * (y - p.yc) / p.Iy;
+
+  /** classify one element under a stress pattern; returns {cls, rho, remove, ct, lim, kSig, psi} */
+  function elementClass(P, s, el, sA, sB, eps) {
+    // sA = stress at root (supported edge), sB = at tip; compression negative
+    const ct = Math.abs(el.tip - el.root) / el.t;
+    if (el.kind === 'internal') {
+      if (sA >= 0 && sB >= 0) return { cls: 1, ct, rho: 1 };
+      const s1 = Math.min(sA, sB), s2 = Math.max(sA, sB), psi = s2 / s1; // compression positive ratio
+      const lim3 = psi > -1 ? 42 * eps / (0.67 + 0.33 * psi) : 62 * eps * (1 - psi) * Math.sqrt(-psi);
+      const lim1 = psi >= 1 ? 33 * eps : 396 * eps / 13; // simplified
+      const cls = ct <= lim1 ? 1 : ct <= lim3 ? 3 : 4;
+      return { cls, ct, lim: lim3, rho: 1, psi, internal4: cls === 4 };
+    }
+    if (sA >= 0 && sB >= 0) return { cls: 1, ct, rho: 1 };
+    // outstand: σ1 = max compression
+    let kSig, psi, tipComp = sB < sA;
+    if (tipComp) { psi = sA / sB; kSig = psi >= -3 ? 0.57 - 0.21 * psi + 0.07 * psi * psi : 0.57 - 0.21 * -3 + 0.07 * 9; }
+    else { psi = sB / sA; kSig = psi >= 0 ? 0.578 / (psi + 0.34) : psi >= -1 ? 1.7 - 5 * psi + 17.1 * psi * psi : 23.8; }
+    let cls, lim3;
+    if (el.kind === 'leg' && s.angle && tipComp !== null) {
+      // EN 1993-1-1 Table 5.2 sheet 3 (angles in compression)
+      const a = s.angle; lim3 = 15 * eps;
+      cls = (a.h / a.t <= 15 * eps && (a.b + a.h) / (2 * a.t) <= 11.5 * eps) ? 3 : 4;
+      if (psi < 0.5 && cls === 4) cls = ct <= 21 * eps * Math.sqrt(kSig) ? 3 : 4;
+    } else {
+      lim3 = 21 * eps * Math.sqrt(kSig);
+      const l1 = tipComp ? 9 * eps / (psi >= 0.999 ? 1 : 1) : 9 * eps, l2 = 10 * eps;
+      cls = ct <= (psi >= 0.999 ? l1 : 9 * eps) ? 1 : ct <= l2 ? 2 : ct <= (psi >= 0.999 ? 14 * eps : lim3) ? 3 : 4;
+    }
+    if (cls < 4) return { cls, ct, lim: lim3, rho: 1, kSig, psi };
+    // effective width, EN 1993-1-5 4.4 (outstand)
+    const c = el.cFull ? el.cFull : Math.abs(el.tip - el.root);
+    const lamp = (c / el.t) / (28.4 * eps * Math.sqrt(kSig));
+    const rho = lamp <= 0.748 ? 1 : Math.min(1, (lamp - 0.188) / (lamp * lamp));
+    if (rho >= 1) return { cls: 3, ct, lim: lim3, rho: 1, kSig, psi, lamp };
+    // compressed width bc
+    const L = el.tip - el.root, dirSign = Math.sign(L), Lab = Math.abs(L);
+    let bc = Lab;
+    if (sA * sB < 0) bc = Lab * Math.abs(tipComp ? sB : sA) / (Math.abs(sA) + Math.abs(sB));
+    let from, to;
+    if (tipComp) { // ineffective at the tip end: (1-rho) bc
+      from = el.tip - dirSign * (1 - rho) * bc; to = el.tip;
+    } else { // compression at root: effective rho*bc from the root, ineffective up to the end of the compressed zone
+      from = el.root + dirSign * rho * bc; to = el.root + dirSign * bc;
+    }
+    return { cls: 4, ct, lim: lim3, rho, kSig, psi, lamp, remove: { part: el.part, axis: el.axis, from, to } };
+  }
+
+  /** elastic cross-section check with effective section for Class 4 (EN 1993-1-1 6.2.1(5) / 6.2.9.3 Eq 6.44) */
+  function stressCheck(P, info, N, M) {
+    const s = info.s, g = info.g;
+    const removes = [], els = [];
+    let cls = 1, internal4 = false;
+    s.els.forEach(el => {
+      const part = s.parts[el.part], eps = Math.sqrt(235 / fyOf(P, part.mat, part.t));
+      let sA, sB;
+      if (el.axis === 'y') { sA = sig(N, M, g, el.root); sB = sig(N, M, g, el.tip); }
+      else { const yc = info.partY[el.part]; sA = sB = sig(N, M, g, yc); }
+      const r = elementClass(P, s, el, sA, sB, eps);
+      r.name = el.name; els.push(r);
+      cls = Math.max(cls, r.cls); if (r.internal4) internal4 = true;
+      if (r.remove) removes.push(r.remove);
+    });
+    const e = removes.length ? effProps(s, removes, info.scale) : g;
+    const Mp = M - N * (g.yc - e.yc);
+    let util = 0, smax = 0, smin = 0, at = '';
+    e.polys.forEach(q => {
+      const fy = fyOf(P, q.mat, q.t) / P.settings.gM0;
+      q.poly.forEach(v => { const sv = N / e.A - Mp * (v[1] - e.yc) / e.Iy; const u = Math.abs(sv) / fy; if (sv > smax) smax = sv; if (sv < smin) smin = sv; if (u > util) { util = u; at = q.mat; } });
+    });
+    return { util, smax, smin, cls, els, e, removes, eN: e.yc - g.yc, internal4, matAt: at };
+  }
+
+  /** stress check of a staged member: stage 1 on the existing section, stage 2 on the strengthened one */
+  function stagedStress(P, infoE, infoS, f1, f2) {
+    const c1 = stressCheck(P, infoE, f1.N, f1.M), c2 = stressCheck(P, infoS, f2.N, f2.M);
+    const e1 = c1.e, e2 = c2.e;
+    const M1p = f1.M - f1.N * (infoE.g.yc - e1.yc), M2p = f2.M - f2.N * (infoS.g.yc - e2.yc);
+    let util = 0, smax = 0, smin = 0, at = '';
+    e2.polys.forEach(q => {
+      const fy = fyOf(P, q.mat, q.t) / P.settings.gM0;
+      q.poly.forEach(v => {
+        let sv = f2.N / e2.A - M2p * (v[1] - e2.yc) / e2.Iy;
+        if (q.mat === 'exist') sv += f1.N / e1.A - M1p * (v[1] - e1.yc) / e1.Iy;
+        const u = Math.abs(sv) / fy; if (sv > smax) smax = sv; if (sv < smin) smin = sv; if (u > util) { util = u; at = q.mat === 'new' ? 'added steel' : 'existing steel'; }
+      });
+    });
+    return { util, smax, smin, cls: Math.max(c1.cls, c2.cls), s1: c1, s2: c2, e: e2, eN: c2.eN, matAt: at };
+  }
+
+  const infoCache = new Map();
+  function secInfo(P, s, loss) {
+    // the result depends on the steel grades in settings, so they are part of the key (rule 19: no stale results)
+    const key = s.des + '|' + s.flip + '|' + loss + '|' + JSON.stringify(P.settings);
+    let v = infoCache.get(key); if (v) return v;
+    const scale = 1 - loss;
+    const g = scale === 1 ? s.g : TR.sectionProps(s, null, scale);
+    const partY = s.parts.map(p => { const q = TR.sectionProps({ parts: [p] }, null); return q.yc; });
+    const sc = TR.shearCentre(s, g);
+    let fyA = 0; s.parts.forEach(p => { const a = Math.abs(TR.sectionProps({ parts: [p] }).A); fyA += a * fyOf(P, p.mat, p.t); });
+    v = { s, g, scale, partY, sc, fyMean: fyA / s.g.A, It: s.It * scale, Iw: sc.Iw * scale, Av: s.Av * scale };
+    v.pureC = stressCheck(P, v, -1000, 0);
+    v.bendPos = stressCheck(P, v, 0, 1e6);
+    v.bendNeg = stressCheck(P, v, 0, -1e6);
+    // effective resistance to pure compression and Weff for each sign of moment
+    v.NRk = v.pureC.e.polys.reduce((a, q) => a + Math.abs(TR.sectionProps({ parts: [{ poly: q.poly }] }).A) * fyOf(P, q.mat, q.t), 0) * (v.pureC.removes.length ? scale : scale);
+    v.Aeff = v.pureC.e.A; v.eN = v.pureC.eN;
+    const Wc = (c, sign) => { const e = c.e; return sign > 0 ? e.Iy / Math.max(1e-9, e.ymax - e.yc) : e.Iy / Math.max(1e-9, e.yc - e.ymin); };
+    v.WcPos = Wc(v.bendPos, 1); v.WcNeg = Wc(v.bendNeg, -1); // compression fibre (top for sagging, bottom for hogging)
+    v.WtPos = Wc(v.bendPos, -1); v.WtNeg = Wc(v.bendNeg, 1);
+    v.WelMin = Math.min(g.Wtop, g.Wbot);
+    infoCache.set(key, v);
+    return v;
+  }
+  TR.secInfo = secInfo;
+  TR.stressCheck = stressCheck;
+
+  function Mcr(P, info, L, sign) {
+    const E = +P.settings.E, G = +P.settings.G, g = info.g, Iz = g.Iz, It = info.It, Iw = info.Iw;
+    const ys = info.sc.y0 * sign, wag = (g.Y3 + g.YZ2) * sign;
+    const zj = ys - wag / (2 * g.Iy);
+    const a = Math.PI ** 2 * E * Iz / (L * L);
+    return a * (Math.sqrt(Iw / Iz + L * L * G * It / (Math.PI ** 2 * E * Iz) + zj * zj) + zj);
+  }
+
+  // ---------------- member checks ----------------
+  TR.memberGeometry = function (P, mo) {
+    const s = P.settings, m = mo.m, role = mo.role, L = mo.L;
+    const num = (v) => v === '' || v === undefined || v === null ? null : +v;
+    let Lin = num(m.Lin), Lout = num(m.Lout);
+    const k = role === 'web' ? +s.kWeb || 1 : +s.kIn || 1;
+    if (Lin === null) Lin = L * k;
+    if (Lout === null) {
+      if (role === 'top') Lout = +s.topLout > 0 ? Math.min(+s.topLout, 1e9) : L;
+      else if (role === 'bot') Lout = +s.botLout > 0 ? +s.botLout : L;
+      else Lout = L;
+      Lout *= role === 'web' ? (+s.kWeb || 1) : (+s.kOut || 1);
+    }
+    return { Lin, Lout, LLT: Lout };
+  };
+
+  /** check one physical member in one combination */
+  TR.mem = { BOLT_AS, BOLT_GRADE, Mcr, chi, fuOf, fyOf, holeD0, secInfo, sig, stagedStress, stressCheck };
 })(typeof window !== 'undefined' ? window : globalThis);
 
 /* ASC-Truss import helpers: CSV geometry (nodes / members), node loads, and the 2638 section mapping. */
@@ -1409,175 +1724,8 @@ https://github.com/nodeca/pako/blob/main/LICENSE
   const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
   const D = ASC.data;
   const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> CHECK (rule 5)
-  const ALPHA = { a0: 0.13, a: 0.21, b: 0.34, c: 0.49, d: 0.76 };
-  const BOLT_AS = D.get('codes/en1993-1-8_uk.bolt_As');
-  const holeD0 = TR.holeD0 = (s) => (D.isMissing(s.d0) ? D.holeDia((s.bolt || {}).d) : num(s.d0)); // d0 from bolt size (rule 6)
-  const BOLT_GRADE = {}; Object.entries(D.get('codes/en1993-1-8_uk.bolt_grades')).forEach(([k, g]) => { BOLT_GRADE[k] = { fub: g.fub, av: g.alpha_v }; });
+  const { BOLT_AS, BOLT_GRADE, Mcr, chi, fuOf, fyOf, holeD0, secInfo, sig, stagedStress, stressCheck } = TR.mem; // members.js
 
-  function fyOf(P, mat, t) {
-    const s = P.settings;
-    return D.fyAtThickness(mat === 'new' ? num(s.fyN) : num(s.fyE), t);
-  }
-  const fuOf = (P, mat) => mat === 'new' ? +P.settings.fuN : +P.settings.fuE;
-  function chi(lam, curve) {
-    if (lam <= 0.2) return 1;
-    const a = ALPHA[curve] !== undefined ? ALPHA[curve] : 0.49;
-    const ph = 0.5 * (1 + a * (lam - 0.2) + lam * lam);
-    return Math.min(1, 1 / (ph + Math.sqrt(Math.max(0, ph * ph - lam * lam))));
-  }
-  TR.chi = chi;
-
-  // ---------------- section data per member ----------------
-  const effCache = new Map();
-  function effProps(s, removes, scale) {
-    const key = s.des + '|' + s.flip + '|' + (scale || 1).toFixed(3) + '|' + removes.map(r => r.part + r.axis + r.from.toFixed(0) + ':' + r.to.toFixed(0)).join(',');
-    let v = effCache.get(key);
-    if (!v) { v = TR.sectionProps(s, removes, scale); effCache.set(key, v); if (effCache.size > 20000) effCache.clear(); }
-    return v;
-  }
-  // stress at a point for gross / effective props
-  const sig = (N, M, p, y) => N / p.A - M * (y - p.yc) / p.Iy;
-
-  /** classify one element under a stress pattern; returns {cls, rho, remove, ct, lim, kSig, psi} */
-  function elementClass(P, s, el, sA, sB, eps) {
-    // sA = stress at root (supported edge), sB = at tip; compression negative
-    const ct = Math.abs(el.tip - el.root) / el.t;
-    if (el.kind === 'internal') {
-      if (sA >= 0 && sB >= 0) return { cls: 1, ct, rho: 1 };
-      const s1 = Math.min(sA, sB), s2 = Math.max(sA, sB), psi = s2 / s1; // compression positive ratio
-      const lim3 = psi > -1 ? 42 * eps / (0.67 + 0.33 * psi) : 62 * eps * (1 - psi) * Math.sqrt(-psi);
-      const lim1 = psi >= 1 ? 33 * eps : 396 * eps / 13; // simplified
-      const cls = ct <= lim1 ? 1 : ct <= lim3 ? 3 : 4;
-      return { cls, ct, lim: lim3, rho: 1, psi, internal4: cls === 4 };
-    }
-    if (sA >= 0 && sB >= 0) return { cls: 1, ct, rho: 1 };
-    // outstand: σ1 = max compression
-    let kSig, psi, tipComp = sB < sA;
-    if (tipComp) { psi = sA / sB; kSig = psi >= -3 ? 0.57 - 0.21 * psi + 0.07 * psi * psi : 0.57 - 0.21 * -3 + 0.07 * 9; }
-    else { psi = sB / sA; kSig = psi >= 0 ? 0.578 / (psi + 0.34) : psi >= -1 ? 1.7 - 5 * psi + 17.1 * psi * psi : 23.8; }
-    let cls, lim3;
-    if (el.kind === 'leg' && s.angle && tipComp !== null) {
-      // EN 1993-1-1 Table 5.2 sheet 3 (angles in compression)
-      const a = s.angle; lim3 = 15 * eps;
-      cls = (a.h / a.t <= 15 * eps && (a.b + a.h) / (2 * a.t) <= 11.5 * eps) ? 3 : 4;
-      if (psi < 0.5 && cls === 4) cls = ct <= 21 * eps * Math.sqrt(kSig) ? 3 : 4;
-    } else {
-      lim3 = 21 * eps * Math.sqrt(kSig);
-      const l1 = tipComp ? 9 * eps / (psi >= 0.999 ? 1 : 1) : 9 * eps, l2 = 10 * eps;
-      cls = ct <= (psi >= 0.999 ? l1 : 9 * eps) ? 1 : ct <= l2 ? 2 : ct <= (psi >= 0.999 ? 14 * eps : lim3) ? 3 : 4;
-    }
-    if (cls < 4) return { cls, ct, lim: lim3, rho: 1, kSig, psi };
-    // effective width, EN 1993-1-5 4.4 (outstand)
-    const c = el.cFull ? el.cFull : Math.abs(el.tip - el.root);
-    const lamp = (c / el.t) / (28.4 * eps * Math.sqrt(kSig));
-    const rho = lamp <= 0.748 ? 1 : Math.min(1, (lamp - 0.188) / (lamp * lamp));
-    if (rho >= 1) return { cls: 3, ct, lim: lim3, rho: 1, kSig, psi, lamp };
-    // compressed width bc
-    const L = el.tip - el.root, dirSign = Math.sign(L), Lab = Math.abs(L);
-    let bc = Lab;
-    if (sA * sB < 0) bc = Lab * Math.abs(tipComp ? sB : sA) / (Math.abs(sA) + Math.abs(sB));
-    let from, to;
-    if (tipComp) { // ineffective at the tip end: (1-rho) bc
-      from = el.tip - dirSign * (1 - rho) * bc; to = el.tip;
-    } else { // compression at root: effective rho*bc from the root, ineffective up to the end of the compressed zone
-      from = el.root + dirSign * rho * bc; to = el.root + dirSign * bc;
-    }
-    return { cls: 4, ct, lim: lim3, rho, kSig, psi, lamp, remove: { part: el.part, axis: el.axis, from, to } };
-  }
-
-  /** elastic cross-section check with effective section for Class 4 (EN 1993-1-1 6.2.1(5) / 6.2.9.3 Eq 6.44) */
-  function stressCheck(P, info, N, M) {
-    const s = info.s, g = info.g;
-    const removes = [], els = [];
-    let cls = 1, internal4 = false;
-    s.els.forEach(el => {
-      const part = s.parts[el.part], eps = Math.sqrt(235 / fyOf(P, part.mat, part.t));
-      let sA, sB;
-      if (el.axis === 'y') { sA = sig(N, M, g, el.root); sB = sig(N, M, g, el.tip); }
-      else { const yc = info.partY[el.part]; sA = sB = sig(N, M, g, yc); }
-      const r = elementClass(P, s, el, sA, sB, eps);
-      r.name = el.name; els.push(r);
-      cls = Math.max(cls, r.cls); if (r.internal4) internal4 = true;
-      if (r.remove) removes.push(r.remove);
-    });
-    const e = removes.length ? effProps(s, removes, info.scale) : g;
-    const Mp = M - N * (g.yc - e.yc);
-    let util = 0, smax = 0, smin = 0, at = '';
-    e.polys.forEach(q => {
-      const fy = fyOf(P, q.mat, q.t) / P.settings.gM0;
-      q.poly.forEach(v => { const sv = N / e.A - Mp * (v[1] - e.yc) / e.Iy; const u = Math.abs(sv) / fy; if (sv > smax) smax = sv; if (sv < smin) smin = sv; if (u > util) { util = u; at = q.mat; } });
-    });
-    return { util, smax, smin, cls, els, e, removes, eN: e.yc - g.yc, internal4, matAt: at };
-  }
-
-  /** stress check of a staged member: stage 1 on the existing section, stage 2 on the strengthened one */
-  function stagedStress(P, infoE, infoS, f1, f2) {
-    const c1 = stressCheck(P, infoE, f1.N, f1.M), c2 = stressCheck(P, infoS, f2.N, f2.M);
-    const e1 = c1.e, e2 = c2.e;
-    const M1p = f1.M - f1.N * (infoE.g.yc - e1.yc), M2p = f2.M - f2.N * (infoS.g.yc - e2.yc);
-    let util = 0, smax = 0, smin = 0, at = '';
-    e2.polys.forEach(q => {
-      const fy = fyOf(P, q.mat, q.t) / P.settings.gM0;
-      q.poly.forEach(v => {
-        let sv = f2.N / e2.A - M2p * (v[1] - e2.yc) / e2.Iy;
-        if (q.mat === 'exist') sv += f1.N / e1.A - M1p * (v[1] - e1.yc) / e1.Iy;
-        const u = Math.abs(sv) / fy; if (sv > smax) smax = sv; if (sv < smin) smin = sv; if (u > util) { util = u; at = q.mat === 'new' ? 'added steel' : 'existing steel'; }
-      });
-    });
-    return { util, smax, smin, cls: Math.max(c1.cls, c2.cls), s1: c1, s2: c2, e: e2, eN: c2.eN, matAt: at };
-  }
-
-  const infoCache = new Map();
-  function secInfo(P, s, loss) {
-    const key = s.des + '|' + s.flip + '|' + loss;
-    let v = infoCache.get(key); if (v) return v;
-    const scale = 1 - loss;
-    const g = scale === 1 ? s.g : TR.sectionProps(s, null, scale);
-    const partY = s.parts.map(p => { const q = TR.sectionProps({ parts: [p] }, null); return q.yc; });
-    const sc = TR.shearCentre(s, g);
-    let fyA = 0; s.parts.forEach(p => { const a = Math.abs(TR.sectionProps({ parts: [p] }).A); fyA += a * fyOf(P, p.mat, p.t); });
-    v = { s, g, scale, partY, sc, fyMean: fyA / s.g.A, It: s.It * scale, Iw: sc.Iw * scale, Av: s.Av * scale };
-    v.pureC = stressCheck(P, v, -1000, 0);
-    v.bendPos = stressCheck(P, v, 0, 1e6);
-    v.bendNeg = stressCheck(P, v, 0, -1e6);
-    // effective resistance to pure compression and Weff for each sign of moment
-    v.NRk = v.pureC.e.polys.reduce((a, q) => a + Math.abs(TR.sectionProps({ parts: [{ poly: q.poly }] }).A) * fyOf(P, q.mat, q.t), 0) * (v.pureC.removes.length ? scale : scale);
-    v.Aeff = v.pureC.e.A; v.eN = v.pureC.eN;
-    const Wc = (c, sign) => { const e = c.e; return sign > 0 ? e.Iy / Math.max(1e-9, e.ymax - e.yc) : e.Iy / Math.max(1e-9, e.yc - e.ymin); };
-    v.WcPos = Wc(v.bendPos, 1); v.WcNeg = Wc(v.bendNeg, -1); // compression fibre (top for sagging, bottom for hogging)
-    v.WtPos = Wc(v.bendPos, -1); v.WtNeg = Wc(v.bendNeg, 1);
-    v.WelMin = Math.min(g.Wtop, g.Wbot);
-    infoCache.set(key, v);
-    return v;
-  }
-  TR.secInfo = secInfo;
-  TR.stressCheck = stressCheck;
-
-  function Mcr(P, info, L, sign) {
-    const E = +P.settings.E, G = +P.settings.G, g = info.g, Iz = g.Iz, It = info.It, Iw = info.Iw;
-    const ys = info.sc.y0 * sign, wag = (g.Y3 + g.YZ2) * sign;
-    const zj = ys - wag / (2 * g.Iy);
-    const a = Math.PI ** 2 * E * Iz / (L * L);
-    return a * (Math.sqrt(Iw / Iz + L * L * G * It / (Math.PI ** 2 * E * Iz) + zj * zj) + zj);
-  }
-
-  // ---------------- member checks ----------------
-  TR.memberGeometry = function (P, mo) {
-    const s = P.settings, m = mo.m, role = mo.role, L = mo.L;
-    const num = (v) => v === '' || v === undefined || v === null ? null : +v;
-    let Lin = num(m.Lin), Lout = num(m.Lout);
-    const k = role === 'web' ? +s.kWeb || 1 : +s.kIn || 1;
-    if (Lin === null) Lin = L * k;
-    if (Lout === null) {
-      if (role === 'top') Lout = +s.topLout > 0 ? Math.min(+s.topLout, 1e9) : L;
-      else if (role === 'bot') Lout = +s.botLout > 0 ? +s.botLout : L;
-      else Lout = L;
-      Lout *= role === 'web' ? (+s.kWeb || 1) : (+s.kOut || 1);
-    }
-    return { Lin, Lout, LLT: Lout };
-  };
-
-  /** check one physical member in one combination */
   function checkMember(P, R, mo, sc, combo, cres, staged) {
     const s = P.settings, T = R.topo, E = +s.E, gM1 = +s.gM1, gM0 = +s.gM0, gM2 = +s.gM2;
     const geo = TR.memberGeometry(P, mo);
@@ -1910,7 +2058,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     const codes = {};
     Object.keys(R.codes || {}).forEach(code => {
       const C = codes[code] = {};
-      Object.keys(R.codes[code]).forEach(sc => { try { C[sc] = TR.checkScenario(P, R, sc, code); } catch (e) { (R.errs = R.errs || []).push({ sev: 'error', id: 'R00', msg: 'Check failed in ' + sc + ' (' + TR.CODE_SHORT[code] + '): ' + e.message }); if (root.TR_DEBUG) throw e; } });
+      Object.keys(R.codes[code]).forEach(sc => { C[sc] = TR.checkScenario(P, R, sc, code); }); // a failing check stops the calc (rule 12)
     });
     const out = { R, codes, compare: TR.compareCodes(codes) };
     return TR.selectCode(P, out, R.code || 'EC3');
@@ -1984,49 +2132,6 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     return pE * py / (phi + Math.sqrt(phi * phi - pE * py));
   }
   TR.bs5950pb = bs5950pb;
-
-  // ---------- combinations ----------
-  /** BS 5950-1 Table 2 and BS 449 working-load combinations */
-  TR.combinationsOld = function (P, scenario, present, code) {
-    const has = (c) => present[c], state1 = scenario === 'state1';
-    const imp = ['Qa', 'Qr', 'S'].filter(c => has(c) && !(state1 && c === 'Qa'));
-    const wind = has('W');
-    const isets = [[]];
-    for (let mask = 1; mask < (1 << imp.length); mask++) { const set = imp.filter((v, i) => mask & (1 << i)); if (set.includes('Qr') && set.includes('S')) continue; isets.push(set); }
-    const out = [], seen = new Set();
-    const G = (f) => state1 ? { G1: f, G2: 0 } : { G1: f, G2: f };
-    const add = (type, eq, f, allow) => {
-      const full = Object.assign({ G1: 0, G2: 0, Gt: 0, Qa: 0, Qr: 0, S: 0, W: 0 }, f);
-      const variants = state1 && has('Gt') ? [Object.assign({}, full, { Gt: full.G1 }), full] : [full];
-      for (const v of variants) {
-        const key = type + TR.CASES.map(c => (+v[c]).toFixed(4)).join(',');
-        if (seen.has(key)) continue; seen.add(key);
-        out.push({ type, eq, f: v, allow: allow || 1, name: TR.comboName(v, state1) + (allow > 1 ? ' (stresses +25%)' : '') });
-      }
-    };
-    if (code === 'BS5950') {
-      const F = D.get('codes/bs5950-1');
-      isets.forEach(set => { const f = G(F.dead); set.forEach(c => { f[c] = F.imposed; }); add('ULS', 'D + I', f); });
-      if (wind) {
-        add('ULS', 'D + W', Object.assign(G(F.dead), { W: F.wind }));
-        add('ULS', 'D + W (uplift)', Object.assign(G(F.dead_restoring), { W: F.wind }));
-        isets.forEach(set => { if (!set.length || set.includes('Qr')) return; const f = G(F.combined); set.forEach(c => { f[c] = F.combined; }); f.W = F.combined; add('ULS', 'D + I + W', f); });
-      }
-    } else {
-      isets.forEach(set => { const f = G(1); set.forEach(c => { f[c] = 1; }); add('ULS', 'D + I', f, 1); });
-      if (wind) isets.forEach(set => { if (set.includes('Qr')) return; const f = G(1); set.forEach(c => { f[c] = 1; }); f.W = 1; add('ULS', set.length ? 'D + I + W' : 'D + W', f, D.get('codes/bs449-2.wind_overstress')); });
-    }
-    // serviceability: unfactored
-    isets.forEach(set => { const f = G(1); set.forEach(c => { f[c] = 1; }); add('SLS', 'service', f); });
-    if (wind) isets.forEach(set => { if (set.includes('Qr')) return; const f = G(1); set.forEach(c => { f[c] = 1; }); f.W = 1; add('SLS', 'service', f); });
-    (P.combos && P.combos.custom || []).forEach(cu => {
-      if (cu.code !== code) return; if (cu.scenario && cu.scenario !== 'all' && cu.scenario !== scenario) return; // custom combinations apply to the code they name
-      const f = {}; TR.CASES.forEach(c => { f[c] = +((cu.f || {})[c] ?? ((c === 'G1' || c === 'G2') ? (cu.f || {}).G : 0)) || 0; });
-      const al = code === 'BS449' && f.W ? D.get('codes/bs449-2.wind_overstress') : 1; out.push({ type: cu.type || 'ULS', eq: 'custom', f, allow: al, name: (cu.name || TR.comboName(f, state1)) + (al > 1 ? ' (stresses +25%)' : ''), custom: true });
-    });
-    let u = 0, sl = 0; out.forEach(c => { c.id = c.type === 'ULS' ? (code === 'BS449' ? 'W' : 'F') + (++u) : 'S' + (++sl); });
-    return out;
-  };
 
   // ---------- member checks ----------
   const sig = (N, M, g, y) => N / g.A - M * (y - g.yc) / g.Iy;
@@ -2335,20 +2440,11 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 
   // ---------------- state ----------------
   function load() {
-    try { const s = localStorage.getItem(KEY); if (s) { P = migrate(JSON.parse(s)); return; } } catch (e) { /* storage unavailable */ }
+    let s = null; try { s = localStorage.getItem(KEY); } catch (e) { /* storage unavailable */ }
+    if (s) { try { P = migrate(JSON.parse(s)); return; } catch (e) { setTimeout(() => toast('The autosaved truss could not be loaded, so the example was opened instead. ' + esc(e.message), 12000), 500); } }
     P = migrate(JSON.parse(JSON.stringify(TR.sample)));
   }
-  function migrate(p) {
-    const d = TR.newProject();
-    const ds = TR.defaultSettings();
-    p.settings = Object.assign(ds, p.settings || {});
-    ['psi', 'purlin', 'bolt', 'rules'].forEach(k => { p.settings[k] = Object.assign({}, ds[k], (p.settings || {})[k] || {}); });
-    p.meta = Object.assign(d.meta, p.meta || {});
-    p.loads = Object.assign({ top: [], bot: [], points: [], nodal: [] }, p.loads || {});
-    p.combos = Object.assign({ custom: [] }, p.combos || {});
-    p.nodes = p.nodes || []; p.members = p.members || []; p.sections = p.sections || [];
-    return p;
-  }
+  function migrate(p) { return TR.loadProject(p); } // typed model, schema-checked (rule 13)
   let saveTimer = null, calcTimer = null;
   function snap() { history.push(JSON.stringify(P)); if (history.length > 60) history.shift(); future = []; }
   function recalc() {

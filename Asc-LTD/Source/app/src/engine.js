@@ -4,6 +4,7 @@
   // all numbers come from data/ through the shared loader (rules 1-4)
   const ASC = root.ASC && root.ASC.data ? root.ASC : require('../../../../shared/data.js');
   const D = ASC.data;
+  const M = (ASC.model || require('../../../../shared/model.js').model);
   const num = (v) => (D.isMissing(v) ? NaN : +v); // missing input -> NaN -> shown as CHECK (rule 5)
 
   const uid = (p) => (p || 'id') + Math.random().toString(36).slice(2, 9);
@@ -24,6 +25,13 @@
       keyplan: null,
       legacy: null
     };
+  }
+
+  /** The one way a project enters the tool (rule 13): checked against data/schemas/ltd.project.json. */
+  function loadProject(raw) {
+    const p = M.load('ltd', raw, newProject);
+    if (!p.levels.length) p.levels = newProject().levels;
+    return p;
   }
 
   // ---- geometry helpers ----
@@ -172,67 +180,87 @@
   };
   function defaultRules() { return D.get('standards/asc.ltd.audit'); }
 
+  // ---- one function per audit rule (rule 16). Each adds its findings through ctx.add. ----
+  // Member rules run per member, row rules per floor of the member's run, in this fixed order.
+  const placed = (m) => m.x !== undefined && m.x !== null && m.x !== '';
+  const MEMBER_RULES = [
+    function R01(c, m) { if (c.refs[m.ref]) c.add('error', 'R01', m, '', `Duplicate member reference "${m.ref}"`); c.refs[m.ref] = 1; },
+    function R02(c, m) { if (m.sw !== false && (!(+m.b) || (!(+m.d) && m.shape !== 'circ'))) c.add('warn', 'R02', m, '', 'No section size, so self-weight is zero'); },
+    function R22(c, m) { if (m.sw === false && m.type === 'column') c.add('info', 'R22', m, '', 'Self-weight switched off for this column'); },
+    function R03(c, m) { if (m.type === 'wall' && !(+m.d)) c.add('error', 'R03', m, '', 'Wall length missing, so kN/m cannot be calculated'); },
+    function R16(c, m) { if (c.anyPlaced && !placed(m)) c.add('info', 'R16', m, '', 'Not placed on the keyplan'); },
+    function R17(c, m) {
+      if (!placed(m)) return;
+      const k = Math.round(m.x / c.T.samePositionGrid) + ',' + Math.round(m.y / c.T.samePositionGrid);
+      if (c.pos[k]) c.add('warn', 'R17', m, '', `Same position as ${c.pos[k]}`); else c.pos[k] = m.ref;
+    },
+    function R20(c, m) {
+      const [top, bot] = memberRange(c.project, m, c.li), L = c.project.loads[m.id] || {}, lv = c.project.levels;
+      lv.forEach((l, i) => { const v = L[l.id]; if ((i < top || i > bot) && v && (+v.g || +v.q)) c.add('warn', 'R20', m, l.name, `Load entered at ${l.name} but the member runs ${lv[top].name} to ${lv[bot].name}, so it is ignored`); });
+    },
+  ];
+  const ROW_RULES = [
+    function R04_R12(c, m, r, x) {
+      const g = x.gIn, q = x.qIn, T = c.T;
+      if (q > g * T.qgMax && g > 0 && q > T.swapMinQ) c.add('warn', 'R04', m, x.level, `Imposed ${fmt(q)} kN is more than ${T.qgMax === 1 ? '' : T.qgMax + 'x '}dead ${fmt(g)} kN. Check for swapped values.`);
+      else if (g > T.lowQgMinG && q > 0 && q < g * T.qgMin) c.add('info', 'R12', m, x.level, `Qk/Gk = ${fmt(q / g, 2)} is unusually low`);
+    },
+    function R05(c, m, r, x) { if (x.gIn === 1 || x.qIn === 1) c.add('warn', 'R05', m, x.level, 'Value of exactly 1 kN looks like a placeholder'); },
+    function R06(c, m, r, x) { const g = x.gIn, med = r.med; if (r.gs.length >= 3 && med > c.T.outlierMinMedianHigh && g > c.T.outlierHigh * med) c.add(x.gEx ? 'info' : 'warn', 'R06', m, x.level, `Dead ${fmt(g)} kN is ${fmt(g / med, 1)}x this member's typical floor (${fmt(med)} kN). If it is a transfer or plant load, record it as a named extra load.`); },
+    function R07(c, m, r, x) { const g = x.gIn, med = r.med; if (r.gs.length >= 3 && med > c.T.outlierMinMedianLow && g > 0 && g < c.T.outlierLow * med) c.add('warn', 'R07', m, x.level, `Dead ${fmt(g)} kN is much lower than this member's typical floor (${fmt(med)} kN)`); },
+    function R08(c, m, r, x) { if (x.gIn < 0 || x.qIn < 0) c.add('warn', 'R08', m, x.level, 'Negative (uplift) reaction entered'); },
+    function R10(c, m, r, x, k) { if (r.any && k > r.firstLoaded && k < r.lastLoaded && !x.gIn && !x.qIn && !x.gEx && !x.qEx) c.add('warn', 'R10', m, x.level, `No load at ${x.level} although floors above and below are loaded`); },
+    function R11(c, m, r, x, k) {
+      if (k === 0) return; const rows = r.res.rows, p = rows[k - 1].gIn, g = x.gIn;
+      if (p > c.T.jumpMinG && g > c.T.jumpMinG && (g / p > c.T.jump || p / g > c.T.jump)) c.add('info', 'R11', m, x.level, `Dead load changes from ${fmt(p)} kN at ${rows[k - 1].level} to ${fmt(g)} kN (${fmt(Math.max(g / p, p / g), 1)}x)`);
+    },
+  ];
+  const RESULT_RULES = [
+    function R09(c, m, r) { if (!r.any) c.add('info', 'R09', m, '', 'No loads entered'); },
+    function R13(c, m, r) {
+      if (m.type !== 'column') return; const last = r.res.rows[r.res.rows.length - 1]; if (!last) return;
+      const A = sectionArea(m, last.size); if (!(A > 0)) return;
+      const sig = r.res.baseULS / (A * 1e6) * 1000;
+      if (sig > c.T.colStressMax) c.add('warn', 'R13', m, last.level, `Base ULS stress ${fmt(sig, 1)} N/mm² on ${fmt(A * 1e6, 0)} mm² is high for a concrete column (limit set at ${fmt(c.T.colStressMax, 0)} N/mm²)`);
+    },
+    function R14(c, m, r) { if (r.res.perM && r.res.perM.SLS > c.T.wallMax) c.add('info', 'R14', m, '', `Wall SLS line load ${fmt(r.res.perM.SLS)} kN/m exceeds ${c.T.wallMax} kN/m`); },
+    function R15(c, m, r) { r.res.piles.forEach(pl => { if (pl.n > c.T.pileMax) c.add('info', 'R15', m, '', `${pl.n} no. ${pl.name} needed`); }); },
+  ];
+  function R18(c) { (c.project.extras || []).forEach(x => { const m = c.project.members.find(mm => mm.id === x.memberId); if (!String(x.desc || '').trim()) c.add('warn', 'R18', m, (c.project.levels[c.li[x.levelId]] || {}).name, 'Extra load has no description'); }); }
+  function R19(c) {
+    const L = c.project.levels;
+    L.forEach((l, i) => {
+      if (i >= L.length - 1) return;
+      const a = +l.datum, b = +L[i + 1].datum;
+      if (a < b) c.checks.push({ sev: 'error', rule: 'R19', level: l.name, msg: `Level ${l.name} datum is below ${L[i + 1].name}. Levels must be listed top to bottom.` });
+      else if (a === b) c.checks.push({ sev: 'info', rule: 'R19', level: l.name, msg: `Level ${l.name} has the same datum as ${L[i + 1].name}, so no self-weight is added for the lift between them` });
+    });
+  }
+  function R00(c) { // rule 5: missing project inputs are flagged, never guessed
+    D.missing('ltd', c.project.settings).forEach(x => c.checks.unshift({ sev: 'error', rule: 'R00', level: '', msg: `CHECK: ${x.label} not entered` }));
+    c.project.levels.forEach(l => { if (D.isMissing(l.datum)) c.checks.unshift({ sev: 'error', rule: 'R00', level: l.name, msg: `CHECK: datum of ${l.name} not entered` }); });
+  }
+  function R19names(c) { const names = {}; c.project.levels.forEach(l => { if (names[l.name]) c.checks.push({ sev: 'error', rule: 'R19', level: l.name, msg: `Level name ${l.name} is used twice` }); names[l.name] = 1; }); }
+
+  /** Rule-based input audit. Each finding: {sev, rule, memberId, ref, level, msg}. Thresholds: data/standards (settings.rules overrides). */
   function runChecks(project, out) {
     const checks = [];
-    const T = Object.assign(defaultRules(), project.settings.rules || {});
-    const li = levelIndex(project);
-    const add = (sev, rule, m, level, msg) => checks.push({ sev, rule, memberId: m && m.id, ref: m && m.ref, level: level || '', msg });
-    const refs = {};
-    const pos = {};
-    const anyPlaced = project.members.some(m => m.x !== undefined && m.x !== null && m.x !== '');
+    const c = {
+      project, checks, refs: {}, pos: {}, li: levelIndex(project),
+      T: Object.assign(defaultRules(), project.settings.rules || {}),
+      anyPlaced: project.members.some(placed),
+      add: (sev, rule, m, level, msg) => checks.push({ sev, rule, memberId: m && m.id, ref: m && m.ref, level: level || '', msg }),
+    };
     project.members.forEach(m => {
-      if (refs[m.ref]) add('error', 'R01', m, '', `Duplicate member reference "${m.ref}"`);
-      refs[m.ref] = 1;
-      if (m.sw !== false && (!(+m.b) || (!(+m.d) && m.shape !== 'circ'))) add('warn', 'R02', m, '', 'No section size, so self-weight is zero');
-      if (m.sw === false && m.type === 'column') add('info', 'R22', m, '', 'Self-weight switched off for this column');
-      if (m.type === 'wall' && !(+m.d)) add('error', 'R03', m, '', 'Wall length missing, so kN/m cannot be calculated');
-      if (anyPlaced && (m.x === undefined || m.x === null || m.x === '')) add('info', 'R16', m, '', 'Not placed on the keyplan');
-      if (m.x !== undefined && m.x !== null && m.x !== '') {
-        const k = Math.round(m.x / 50) + ',' + Math.round(m.y / 50);
-        if (pos[k]) add('warn', 'R17', m, '', `Same position as ${pos[k]}`); else pos[k] = m.ref;
-      }
-      // loads outside run
-      const [top, bot] = memberRange(project, m, li);
-      const L = project.loads[m.id] || {};
-      project.levels.forEach((lv, i) => { const v = L[lv.id]; if ((i < top || i > bot) && v && (+v.g || +v.q)) add('warn', 'R20', m, lv.name, `Load entered at ${lv.name} but the member runs ${project.levels[top].name} to ${project.levels[bot].name}, so it is ignored`); });
-      const r = out.members[m.id]; if (!r) return;
-      const gs = r.rows.map(x => x.gIn).filter(v => v > 0);
-      const med = median(gs);
-      let any = false; let firstLoaded = -1, lastLoaded = -1;
-      r.rows.forEach((x, k) => {
-        if (x.gIn || x.qIn || x.gEx || x.qEx) { any = true; if (firstLoaded < 0) firstLoaded = k; lastLoaded = k; }
-      });
-      r.rows.forEach((x, k) => {
-        const g = x.gIn, q = x.qIn;
-        if (q > g * T.qgMax && g > 0 && q > 5) add('warn', 'R04', m, x.level, `Imposed ${fmt(q)} kN is more than ${T.qgMax === 1 ? '' : T.qgMax + 'x '}dead ${fmt(g)} kN. Check for swapped values.`);
-        else if (g > 50 && q > 0 && q < g * T.qgMin) add('info', 'R12', m, x.level, `Qk/Gk = ${fmt(q / g, 2)} is unusually low`);
-        if (g === 1 || q === 1) add('warn', 'R05', m, x.level, 'Value of exactly 1 kN looks like a placeholder');
-        if (gs.length >= 3 && med > 5 && g > T.outlierHigh * med) add(x.gEx ? 'info' : 'warn', 'R06', m, x.level, `Dead ${fmt(g)} kN is ${fmt(g / med, 1)}x this member's typical floor (${fmt(med)} kN). If it is a transfer or plant load, record it as a named extra load.`);
-        if (gs.length >= 3 && med > 20 && g > 0 && g < T.outlierLow * med) add('warn', 'R07', m, x.level, `Dead ${fmt(g)} kN is much lower than this member's typical floor (${fmt(med)} kN)`);
-        if (g < 0 || q < 0) add('warn', 'R08', m, x.level, 'Negative (uplift) reaction entered');
-        if (any && k > firstLoaded && k < lastLoaded && !g && !q && !x.gEx && !x.qEx) add('warn', 'R10', m, x.level, `No load at ${x.level} although floors above and below are loaded`);
-        if (k > 0) { const p = r.rows[k - 1].gIn; if (p > 20 && g > 20 && (g / p > T.jump || p / g > T.jump)) add('info', 'R11', m, x.level, `Dead load changes from ${fmt(p)} kN at ${r.rows[k - 1].level} to ${fmt(g)} kN (${fmt(Math.max(g / p, p / g), 1)}x)`); }
-      });
-      if (!any) add('info', 'R09', m, '', 'No loads entered');
-      if (m.type === 'column') {
-        const last = r.rows[r.rows.length - 1];
-        if (last) { const A = sectionArea(m, last.size); if (A > 0) { const sig = r.baseULS / (A * 1e6) * 1000; if (sig > T.colStressMax) add('warn', 'R13', m, last.level, `Base ULS stress ${fmt(sig, 1)} N/mm² on ${fmt(A * 1e6, 0)} mm² is high for a concrete column (limit set at ${fmt(T.colStressMax, 0)} N/mm²)`); } }
-      }
-      if (r.perM && r.perM.SLS > T.wallMax) add('info', 'R14', m, '', `Wall SLS line load ${fmt(r.perM.SLS)} kN/m exceeds ${T.wallMax} kN/m`);
-      r.piles.forEach(pl => { if (pl.n > T.pileMax) add('info', 'R15', m, '', `${pl.n} no. ${pl.name} needed`); });
+      MEMBER_RULES.forEach(f => f(c, m));
+      const res = out.members[m.id]; if (!res) return;
+      const gs = res.rows.map(x => x.gIn).filter(v => v > 0);
+      const r = { res, gs, med: median(gs), any: false, firstLoaded: -1, lastLoaded: -1 };
+      res.rows.forEach((x, k) => { if (x.gIn || x.qIn || x.gEx || x.qEx) { r.any = true; if (r.firstLoaded < 0) r.firstLoaded = k; r.lastLoaded = k; } });
+      res.rows.forEach((x, k) => ROW_RULES.forEach(f => f(c, m, r, x, k)));
+      RESULT_RULES.forEach(f => f(c, m, r));
     });
-    (project.extras || []).forEach(x => { const m = project.members.find(mm => mm.id === x.memberId); if (!String(x.desc || '').trim()) add('warn', 'R18', m, (project.levels[li[x.levelId]] || {}).name, 'Extra load has no description'); });
-    project.levels.forEach((l, i) => {
-      if (i < project.levels.length - 1) {
-        const a = +l.datum, b = +project.levels[i + 1].datum;
-        if (a < b) checks.push({ sev: 'error', rule: 'R19', level: l.name, msg: `Level ${l.name} datum is below ${project.levels[i + 1].name}. Levels must be listed top to bottom.` });
-        else if (a === b) checks.push({ sev: 'info', rule: 'R19', level: l.name, msg: `Level ${l.name} has the same datum as ${project.levels[i + 1].name}, so no self-weight is added for the lift between them` });
-      }
-    });
-    // rule 5: missing project inputs are flagged, never guessed
-    D.missing('ltd', project.settings).forEach(x => checks.unshift({ sev: 'error', rule: 'R00', level: '', msg: `CHECK: ${x.label} not entered` }));
-    project.levels.forEach(l => { if (D.isMissing(l.datum)) checks.unshift({ sev: 'error', rule: 'R00', level: l.name, msg: `CHECK: datum of ${l.name} not entered` }); });
-    const names = {}; project.levels.forEach(l => { if (names[l.name]) checks.push({ sev: 'error', rule: 'R19', level: l.name, msg: `Level name ${l.name} is used twice` }); names[l.name] = 1; });
+    R18(c); R19(c); R00(c); R19names(c);
     return checks;
   }
 
@@ -354,7 +382,7 @@
     return sites;
   }
 
-  const api = { RULES, defaultRules, uid, defaultSettings, newProject, calculate, liftBelow, levelIndex, memberRange, sizeAt, sectionArea, alphaN, uls, fmt, tributary, tributarySites, polyArea, median, sourceLevel, loadAt };
+  const api = { RULES, defaultRules, uid, defaultSettings, newProject, loadProject, calculate, liftBelow, levelIndex, memberRange, sizeAt, sectionArea, alphaN, uls, fmt, tributary, tributarySites, polyArea, median, sourceLevel, loadAt };
   root.LTD = Object.assign(root.LTD || {}, api);
   if (typeof module !== 'undefined') module.exports = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);
