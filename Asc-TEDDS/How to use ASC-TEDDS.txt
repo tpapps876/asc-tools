@@ -52,7 +52,8 @@ KNOWN LIMITS
   - PDFs have no title block. Open the .ted in Tedds and print from there to get one.
   - Columns: link spacing and crack width are not checked by the Tedds RC column calc used.
   - Beams: span is not used (section design only).
-  - Walls: quasi-permanent (crack width) actions = 0.65 x ULS unless set otherwise.
+  - Walls: crack-width actions are the quasi-permanent combination G + psi2 x Q from the wall's
+    characteristic loads and load category (EN 1990 6.5.3). Walls need a version 2 job file.
   - Units: mm, m (spans/heights), kN, kNm; walls per metre run.
 
 © 2026 TPS Structures Ltd. Licensed for use by Ascenditur Ltd, see LICENCE.txt.

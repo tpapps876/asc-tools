@@ -4,5 +4,21 @@
  "gamma_G_inf": 1.0,
  "gamma_Q": 1.5,
  "xi": 0.925,
- "psi0": { "imposed_A_to_D": 0.7, "roof_H": 0.7, "snow_below_1000m": 0.5, "wind": 0.5 }
+ "psi0": {
+  "imposed_A_to_D": 0.7,
+  "roof_H": 0.7,
+  "snow_below_1000m": 0.5,
+  "wind": 0.5
+ },
+ "psi2": {
+  "A_domestic": 0.3,
+  "B_office": 0.3,
+  "C_congregation": 0.6,
+  "D_shopping": 0.6,
+  "E_storage": 0.8,
+  "H_roof": 0.0,
+  "snow_below_1000m": 0.0,
+  "wind": 0.0
+ },
+ "_psi2_source": "psi2: BS EN 1990 UK NA Table NA.A1.1"
 }

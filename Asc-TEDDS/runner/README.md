@@ -57,9 +57,10 @@ message boxes (their text goes into the calc's message). Tedds settings are not 
   entered directly: `l_{0y} = betaY·L`, `l_{0z} = betaZ·L`. The axial load must go in `N_{Ed1}`
   (setting `N_{Ed}` alone is ignored); all of `N_{Ed1}, N_{Ed2}, N_{Ed.max}, N_{Ed.min}, N_{Ed}` are set.
   **Not mapped:** `linkS` (no link-spacing input/shear check in this item), `wk`.
-- **Wall** (`Calcs`, RC wall EN1992): per metre run. The app sends ULS actions only, so the
-  crack-width (quasi-permanent) actions are taken as `0.65 × ULS` (the template's ratio). Override
-  per calc with `inputs.qpRatio`. The ratio is stated in each wall's message.
+- **Wall** (`Calcs`, RC wall EN1992): per metre run. Crack-width actions are the quasi-permanent
+  combination `G + ψ2·Q` (EN 1990 6.5.3) from the wall's characteristic `NGk/NQk`, `MTopGk/MTopQk`,
+  `MBotGk/MBotQk` and its load category `qCategory` (ψ2 from `data/codes/en1990_uk.json`).
+  Needs job contract version 2; a version 1 job with walls is refused.
 
 ## Standalone exe (what is sent out)
 

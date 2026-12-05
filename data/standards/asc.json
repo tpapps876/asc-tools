@@ -32,9 +32,5 @@
    "slenderC": 180,
    "slenderT": 350
   }
- },
- "tedds": {
-  "_wall_qp_note": "Quasi-permanent / ULS ratio for RC wall crack-width actions when the job gives no qpRatio. Engineering assumption carried over from the original wall template: confirm.",
-  "wall_qp_ratio": 0.65
  }
 }

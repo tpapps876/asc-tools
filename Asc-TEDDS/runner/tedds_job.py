@@ -40,8 +40,10 @@ def data_value(name, *keys):
     return v
 
 
-def qp_ratio(i):
-    return float(i["qpRatio"]) if i.get("qpRatio") is not None else float(WALL_QP_RATIO)
+def qp(i, g_key, q_key):
+    """Quasi-permanent action G + psi2 Q (EN 1990 6.5.3(2c), eq 6.16b), psi2 from data/ by load category."""
+    psi2 = data_value("codes/en1990_uk", "psi2", i["qCategory"])
+    return float(i[g_key]) + float(psi2) * float(i[q_key])
 
 
 STALE_RESULT_VARS = re.compile(r"^(_CalcResult.*|_Result.*|_Utilisation|_Preview\d+.*|_TableSubs\d+.*|"
@@ -169,8 +171,6 @@ COLUMN_UNMAPPED = {"linkS": "the RC column design item has no link-spacing input
                    "wk": "no crack-width check in the RC column design item"}
 
 # Quasi-permanent / ULS ratio for the wall crack-width actions (the app sends ULS only).
-# One home: data/standards/asc.json tedds.wall_qp_ratio. Override per calc with inputs.qpRatio.
-WALL_QP_RATIO = data_value("standards/asc", "tedds", "wall_qp_ratio")
 WALL_MAP = {
     **COMMON,
     "h": lambda i: mm(i["t"]),                             # wall thickness
@@ -189,9 +189,9 @@ WALL_MAP = {
     "N_{Ed}": lambda i: kn(i["NEd"]),                      # per metre run
     "M_{top}": lambda i: knm(i["MTop"]),
     "M_{btm}": lambda i: knm(i["MBot"]),
-    "N_{Ed_SLS}": lambda i: kn(i["NEd"]) * qp_ratio(i),
-    "M_{top_SLS}": lambda i: knm(i["MTop"]) * qp_ratio(i),
-    "M_{btm_SLS}": lambda i: knm(i["MBot"]) * qp_ratio(i),
+    "N_{Ed_SLS}": lambda i: kn(qp(i, "NGk", "NQk")),
+    "M_{top_SLS}": lambda i: knm(qp(i, "MTopGk", "MTopQk")),
+    "M_{btm_SLS}": lambda i: knm(qp(i, "MBotGk", "MBotQk")),
 }
 
 KIND_MAPS = {"beam": BEAM_MAP, "column": COLUMN_MAP, "wall": WALL_MAP}
@@ -210,7 +210,7 @@ RESULT_VARS = {
 #  Job contract (rule 18)
 # ═════════════════════════════════════════════════════════════════════════════════════════════
 JOB_APP = "asc-tedds-job"
-SUPPORTED_VERSIONS = (1,)
+SUPPORTED_VERSIONS = (1, 2)
 
 
 def _check(schema, value, path, errs):
@@ -245,6 +245,10 @@ def validate_job(job):
     _check(schema, job, "job", errs)
     for n, c in enumerate(job.get("calcs") or []):
         kind = c.get("kind") if isinstance(c, dict) else None
+        if v == 1 and kind == "wall":   # v1 walls carry ULS actions only: crack width needs real G and Q
+            errs.append(f"job.calcs[{n}] ({c.get('id')}): wall in a version 1 job has no characteristic G and Q, "
+                        "so its quasi-permanent actions cannot be worked out. Re-export the job as version 2.")
+            continue
         sub = schema.get("kinds", {}).get(kind)
         if sub and isinstance(c.get("inputs"), dict):
             _check(sub, c["inputs"], f"job.calcs[{n}].inputs", errs)
@@ -346,7 +350,8 @@ def build_overrides(calc_def, block):
     if kind == "column":
         notes += [f"{k} not mapped ({why})" for k, why in COLUMN_UNMAPPED.items() if k in inp]
     if kind == "wall":
-        notes.append(f"crack-width (quasi-permanent) actions taken as {qp_ratio(inp):g} x ULS")
+        psi2 = data_value("codes/en1990_uk", "psi2", inp["qCategory"])
+        notes.append(f"crack-width actions: quasi-permanent G + {psi2:g} Q (category {inp['qCategory']})")
     values = {}
     for var, fn in mapping.items():
         try:
