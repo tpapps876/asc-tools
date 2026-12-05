@@ -32,10 +32,5 @@
    "slenderC": 180,
    "slenderT": 350
   }
- },
- "tedds": {
-  "_wall_qp_note": "Quasi-permanent / ULS load ratio for RC wall crack-width actions (EN 1990 6.5.3(2c) quasi-permanent combination vs 6.10 ULS), used when the job gives no qpRatio. Not the wind peak velocity pressure qp(h).",
-  "_status": "UNREFERENCED: no code or project source found. Carried over from the original wall template. Awaiting Tom to confirm the source or replace it.",
-  "wall_qp_ratio": 0.65
  }
 }

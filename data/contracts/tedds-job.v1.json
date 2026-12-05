@@ -375,9 +375,6 @@
     "MBot": {
      "type": "number"
     },
-    "qpRatio": {
-     "type": "number"
-    },
     "conc": {
      "type": "string"
     },

@@ -68,15 +68,25 @@ def canon(xml):
     return walk(ET.fromstring(xml))
 
 
-job = json.load(open(os.path.join(ROOT, "tests", "fixtures", "tedds-job.v1.json")))
-ok(T.validate_job(job) == [], "sample job meets contract v1")
+job1 = json.load(open(os.path.join(ROOT, "tests", "fixtures", "tedds-job.v1.json")))
+e1 = T.validate_job(job1)
+ok(len(e1) == 1 and "version 1 job has no characteristic G and Q" in e1[0], "v1 job with a wall is refused: crack width needs real G and Q")
+job = json.load(open(os.path.join(ROOT, "tests", "fixtures", "tedds-job.v2.json")))
+ok(T.validate_job(job) == [], "sample job meets contract v2")
+wall = next(c for c in job["calcs"] if c["kind"] == "wall")
+psi2 = T.data_value("codes/en1990_uk", "psi2", "B_office")
+want = (180 + psi2 * 60) * 1000
+got = T.WALL_MAP["N_{Ed_SLS}"](wall["inputs"])
+ok(psi2 == 0.3 and abs(got - want) < 1e-9, f"wall quasi-permanent N = G + psi2 Q = 180 + {psi2} x 60 = {got / 1000:g} kN/m (EN 1990 6.5.3)")
+nq = dict(wall["inputs"]); nq.pop("NQk")
+ok(any("NQk: missing" in e for e in T.validate_job(dict(job, calcs=[dict(wall, inputs=nq)]))), "a wall without Q is refused, not estimated")
 bad = copy.deepcopy(job)
 bad["calcs"][2]["inputs"].pop("fireMins")
 bad["calcs"][3]["inputs"]["NEd"] = "350"
 errs = T.validate_job(bad)
 ok(any("fireMins: missing" in e for e in errs) and any("NEd: expected number" in e for e in errs),
    "missing / mistyped inputs are reported, not defaulted: " + "; ".join(errs))
-ok(T.validate_job(dict(job, version=2)) and T.validate_job({"app": "x"}), "unknown contract version or app is refused")
+ok(T.validate_job(dict(job, version=3)) and T.validate_job({"app": "x"}), "unknown contract version or app is refused")
 
 tdir = os.path.join(ROOT, "Asc-TEDDS", "TEDDS Templates")
 by_kind = {c["kind"]: c for c in job["calcs"]}
